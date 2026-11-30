@@ -1999,7 +1999,7 @@
     "gatotv.com@2": 1,
     "nzxmltv.com@2": 3
   },
-  "complete": false,
+  "complete": true,
   "skipped": [
     "alexastream.kanal8.mk@0",
     "dstv.com@0",
@@ -2039,5 +2039,6 @@
       "strikes": 2,
       "done": 0
     }
-  }
+  },
+  "completed_at": "2026-11-30T23:59:46.856732+00:00"
 }
