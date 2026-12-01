@@ -41,3 +41,5 @@ jobs:
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
         run: |
           python -B -m scripts.epg_v2.r2_recovery
+
+# Trigger independent R2 recovery.
