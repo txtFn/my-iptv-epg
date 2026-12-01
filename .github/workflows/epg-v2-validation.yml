@@ -1,0 +1,41 @@
+name: EPG V2 Isolated Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/rolling-epg-refresh-v2
+
+permissions:
+  contents: read
+
+concurrency:
+  group: epg-v2-validation
+  cancel-in-progress: false
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run deterministic regression tests
+        shell: bash
+        run: |
+          set -e -o pipefail
+          python3 -B -m unittest discover \
+            -s tests/epg_v2 \
+            -p 'test_*.py' -v 2>&1 | tee epg-v2-tests.log
+
+      - name: Upload regression report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: epg-v2-regression-report
+          path: epg-v2-tests.log
