@@ -187,7 +187,7 @@ function parseItems(content, channel, date) {
     return data.programs
       .filter(
         p =>
-          p.channel === site_id && dayjs(p.start, 'YYYYMMDDHHmmss ZZ').isBetween(curr_day, next_day)
+          p.channel === site_id && dayjs(p.start, 'YYYYMMDDHHmmss ZZ').isBetween(curr_day, next_day, null, '[)')
       )
       .map(p => {
         if (Array.isArray(p.date) && p.date.length) {

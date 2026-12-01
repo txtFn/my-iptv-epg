@@ -33,6 +33,19 @@ jobs:
             -s tests/epg_v2 \
             -p 'test_*.py' -v 2>&1 | tee epg-v2-tests.log
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Node.js test dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Run provider boundary regression test
+        shell: bash
+        run: |
+          set -e -o pipefail
+          node tests/epg_v2/test_provider_boundary.cjs 2>&1 | tee -a epg-v2-tests.log
+
       - name: Upload regression report
         if: always()
         uses: actions/upload-artifact@v4

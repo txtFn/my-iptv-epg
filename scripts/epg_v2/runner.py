@@ -1,5 +1,6 @@
 """Budget-controlled rolling EPG download runner."""
 
+import datetime as dt
 import os
 import signal
 import subprocess
@@ -23,6 +24,23 @@ from scripts.epg_v2.state import (
     record_failure,
     save_state
 )
+
+
+def download_window(site, now):
+    """Return provider-specific days and environment overrides."""
+    if site != "i.mjh.nz":
+        return 3, {}
+
+    if now.tzinfo is None or now.utcoffset() is None:
+        raise ValueError("Timezone-aware timestamp required")
+
+    anchor = (
+        now.astimezone(dt.timezone.utc)
+        .replace(hour=0, minute=0, second=0, microsecond=0)
+        - dt.timedelta(days=1)
+    )
+
+    return 4, {"CURR_DATE": anchor.isoformat()}
 
 
 class DownloadError(RuntimeError):
@@ -80,11 +98,12 @@ def grab_command(help_text, chunk, output,
     return command
 
 
-def execute(command, cwd, timeout):
+def execute(command, cwd, timeout, env=None):
     process = subprocess.Popen(
         command,
         cwd=cwd,
-        start_new_session=True
+        start_new_session=True,
+        env=env
     )
 
     try:
@@ -127,13 +146,25 @@ class Grabber:
             self.chunk_size
         )
 
+        days, overrides = download_window(
+            metadata["site"],
+            dt.datetime.now(dt.timezone.utc)
+        )
+
+        if overrides and "--days" not in self.help_text:
+            raise DownloadError("Required day selection unavailable")
+
+        env = os.environ.copy()
+        env.update(overrides)
+
         command = grab_command(
             self.help_text,
             chunk,
-            candidate
+            candidate,
+            days=days
         )
 
-        execute(command, self.repo, timeout)
+        execute(command, self.repo, timeout, env=env)
 
         if (
             not candidate.is_file()
