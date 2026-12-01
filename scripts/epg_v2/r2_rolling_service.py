@@ -15,6 +15,8 @@ from scripts.epg_v2.aliases import PRIORITY_CHANNEL_ALIASES
 from scripts.epg_v2.chunk_pilot import FilteredGrabber
 from scripts.epg_v2.coordinator import parser_revision
 from scripts.epg_v2.runner import DownloadError
+from scripts.epg_v2.state import load_state
+from scripts.epg_v2.scheduler import select_units
 from scripts.epg_v2.freshness import analyze
 from scripts.epg_v2.r2_storage import R2Storage
 from scripts.epg_v2.r2_manager import R2Manager
@@ -33,7 +35,7 @@ SITES = (
 RULES = PRIORITY_CHANNEL_ALIASES
 PREFIX = "validation/rolling-six-v1/"
 
-UNIT_LIMIT = 3
+UNIT_LIMIT = 6
 MAX_CANDIDATE = 32 * 1024**2
 MAX_WORKSPACE = 128 * 1024**2
 BUDGET_SECONDS = 900
@@ -206,6 +208,8 @@ def main(mode):
     with tempfile.TemporaryDirectory() as temporary:
         workspace = Path(temporary) / "workspace"
 
+        started = time.monotonic()
+
         result = run_persistent_cycle(
             manager,
             inventory,
@@ -230,7 +234,54 @@ def main(mode):
 
         coverage = inspect_guide(workspace, targets)
 
+        state = load_state(
+            workspace / "state.json"
+        )
+
+        now = int(time.time())
+
+        tracked = {
+            unit: state["units"][unit]
+            for unit in inventory
+        }
+
+        recent = {
+            unit
+            for unit, entry in tracked.items()
+            if entry["last_success"] is not None
+            and now - entry["last_success"] < 12 * 3600
+        }
+
+        attempted = {
+            unit
+            for unit, entry in tracked.items()
+            if entry["last_attempt"] is not None
+        }
+
+        pending = select_units(
+            inventory,
+            state["units"],
+            now,
+            limit=len(inventory)
+        )
+
         summary = {
+            "cycle_seconds": round(
+                time.monotonic() - started, 2
+            ),
+            "historically_attempted_units": len(attempted),
+            "never_attempted_units":
+                len(inventory) - len(attempted),
+            "recent_successful_units": len(recent),
+            "currently_due_units": len(pending),
+            "units_with_failures": sum(
+                entry["failures"] > 0
+                for entry in tracked.values()
+            ),
+            "retained_archive_bytes": sum(
+                record["bytes"]
+                for record in result["retained_snapshots"]
+            ),
             "publication_status": refresh["status"],
             "restored_previous_snapshot":
                 result["restored_snapshot"] is not None,
@@ -271,6 +322,25 @@ def main(mode):
 
                     stream.write(
                         f"| {label} | {value} |\n"
+                    )
+
+                stream.write("\n### Priority channels\n\n")
+
+                for cid, current in coverage[
+                    "priority_channels"
+                ].items():
+                    status = "Current" if current else "Missing"
+
+                    stream.write(
+                        f"- {cid}: {status}\n"
+                    )
+
+                stream.write("\n### Refresh results\n\n")
+
+                for item in summary["refresh_results"]:
+                    stream.write(
+                        f"- {item['unit']}: "
+                        f"{item['status']}\n"
                     )
 
         print("BOUNDED ROLLING REFRESH COMPLETED")
