@@ -20,7 +20,9 @@ from scripts.epg_v2.inventory import (
 )
 
 from scripts.epg_v2.coordinator import parser_revision
-from scripts.epg_v2.runner import Grabber
+from scripts.epg_v2.chunk_pilot import (
+    chunk_plan, FilteredGrabber
+)
 from scripts.epg_v2.freshness import analyze
 from scripts.epg_v2.r2_storage import R2Storage
 from scripts.epg_v2.r2_manager import R2Manager
@@ -38,7 +40,7 @@ if not 3 <= LIMIT <= 100:
     raise ValueError("Invalid pilot unit limit")
 
 
-def plan(repo, ids):
+def plan_single(repo, ids):
     inventory = build_inventory(
         repo / "sites",
         SITES,
@@ -127,7 +129,15 @@ def plan(repo, ids):
     return selected
 
 
-def validate(workspace, ids, targets):
+def plan(repo, ids):
+    anchors = plan_single(repo, ids)
+
+    return chunk_plan(
+        repo, ids, anchors, RULES
+    )
+
+
+def validate(workspace, ids, targets, unit_count):
     size = sum(
         p.stat().st_size
         for p in workspace.rglob("*")
@@ -165,7 +175,7 @@ def validate(workspace, ids, targets):
         with open(summary, "a", encoding="utf-8") as stream:
             stream.write(
                 "## EPG coverage validation\n\n"
-                f"- Download unit limit: {LIMIT}\n"
+                f"- Selected catalog chunks: {unit_count}\n"
                 f"- Expected channels: {len(targets)}\n"
                 f"- Current channels: {len(current)}\n"
                 f"- Required current channels: {required}\n"
@@ -240,7 +250,7 @@ def main(mode):
 
     manager = R2Manager(
         storage,
-        f"validation/expanded-{run}-{attempt}/"
+        f"validation/chunk-pilot-{run}-{attempt}/"
     )
 
     if mode == "seed":
@@ -255,10 +265,11 @@ def main(mode):
             timeout=60
         )
 
-        grabber = Grabber(
+        grabber = FilteredGrabber(
             repo,
             help_result.stdout + help_result.stderr,
-            chunk_size=1
+            ids,
+            RULES
         )
 
         def download(metadata, candidate, timeout):
@@ -288,9 +299,11 @@ def main(mode):
             download,
             aliases=RULES,
             budget_seconds=1200,
-            limit=LIMIT,
+            limit=len(inventory),
             cache_revision=parser_revision(repo, SITES),
-            validate_publication=lambda p: validate(p, ids, targets),
+            validate_publication=lambda p: validate(
+                p, ids, targets, len(inventory)
+            ),
             skip_unchanged=True
         )
 
