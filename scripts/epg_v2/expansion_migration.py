@@ -268,7 +268,30 @@ def migrate(
     }
 
 
-def main():
+EXPANDED_PREFIX = "validation/rolling-full-v1/"
+
+
+def require_empty_namespace(manager):
+    records, etag = manager.read_index()
+
+    if records or etag is not None or manager.keys():
+        raise ValueError(
+            "Expanded namespace already contains data"
+        )
+
+
+def seed_expanded(manager, workspace):
+    require_empty_namespace(manager)
+
+    records = manager.save(workspace)
+
+    if len(records) != 1:
+        raise ValueError("Unexpected seed snapshot count")
+
+    return records[0]
+
+
+def main(commit=False):
     from scripts.epg_v2.r2_storage import R2Storage
 
     from scripts.epg_v2.r2_manager import (
@@ -325,7 +348,16 @@ def main():
 
     assert old_revision == LEGACY_CACHE_REVISION
 
-    manager = R2Manager(R2Storage(), PREFIX)
+    storage = R2Storage()
+    manager = R2Manager(storage, PREFIX)
+
+    expanded_manager = R2Manager(
+        storage, EXPANDED_PREFIX
+    )
+
+    if commit:
+        assert PREFIX != EXPANDED_PREFIX
+        require_empty_namespace(expanded_manager)
 
     before, etag = manager.read_index()
     keys_before = manager.keys()
@@ -427,6 +459,89 @@ def main():
             "remote_writes": 0
         })
 
+        if commit:
+            print("=== COMMITTING EXPANDED SNAPSHOT ===")
+
+            seed = seed_expanded(
+                expanded_manager,
+                destination
+            )
+
+            remote_restore = root / "remote-restore"
+
+            restored_seed = (
+                expanded_manager.restore_latest(
+                    remote_restore
+                )
+            )
+
+            assert restored_seed == seed
+
+            for name in (
+                "state.json",
+                "context.json",
+                "guide.xml.gz"
+            ):
+                assert checksum(
+                    destination / name
+                ) == checksum(
+                    remote_restore / name
+                ), name
+
+            remote_cache = cache_path(
+                remote_restore, new_revision
+            )
+
+            for unit, expected in hashes.items():
+                path = guide_path(
+                    remote_cache,
+                    unit,
+                    expanded[unit]
+                )
+
+                assert checksum(path) == expected, unit
+
+            remote_state = load_state(
+                remote_restore / "state.json"
+            )
+
+            assert len(remote_state["units"]) == 376
+
+            assert sum(
+                entry["last_attempt"] is not None
+                for entry in remote_state["units"].values()
+            ) == 56
+
+            assert current_ids(
+                destination / "guide.xml.gz", now
+            ) == current_ids(
+                remote_restore / "guide.xml.gz", now
+            )
+
+            final_index, final_etag = manager.read_index()
+
+            assert final_index == before
+            assert final_etag == etag
+            assert manager.keys() == keys_before
+
+            records, _ = expanded_manager.read_index()
+
+            assert records == [seed]
+
+            result.pop("remote_writes", None)
+
+            result.update({
+                "expanded_namespace": EXPANDED_PREFIX,
+                "expanded_snapshot_committed": True,
+                "independent_remote_restore": True,
+                "remote_cache_files_verified": len(hashes),
+                "expanded_retained_snapshots": len(records),
+                "expanded_remote_objects":
+                    len(expanded_manager.keys()),
+                "expanded_archive_bytes": seed["bytes"],
+                "original_namespace_preserved": True
+            })
+
         print(json.dumps(result, indent=2))
 
         import os
@@ -436,6 +551,8 @@ def main():
         if summary:
             with open(summary, "a") as stream:
                 stream.write(
+                    "## Expanded inventory seed\n\n"
+                    if commit else
                     "## Expanded inventory migration trial\n\n"
                 )
                 stream.write("| Metric | Result |\n")
@@ -446,8 +563,19 @@ def main():
                         f"| {key} | {value} |\n"
                     )
 
-    print("READ-ONLY EXPANSION MIGRATION PASSED")
+    print(
+        "EXPANDED SNAPSHOT SEED PASSED"
+        if commit else
+        "READ-ONLY EXPANSION MIGRATION PASSED"
+    )
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--commit", action="store_true"
+    )
+
+    main(commit=parser.parse_args().commit)
