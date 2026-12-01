@@ -1,0 +1,91 @@
+name: EPG V2 Durable Storage Validation
+
+on:
+  push:
+    branches:
+      - feature/rolling-epg-refresh-v2
+    paths:
+      - '.github/workflows/epg-v2-durable-storage.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-v2-durable-storage-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate durable branch storage
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          REF="refs/heads/epg-v2-state-validation"
+          STATE="$RUNNER_TEMP/epg-v2-durable"
+          mkdir "$STATE"
+
+          if git ls-remote --exit-code --heads origin "$REF"; then
+
+            echo "=== RESTORING PREVIOUS WORKFLOW STATE ==="
+
+            git fetch --no-tags --depth=1 origin "$REF"
+
+            git archive FETCH_HEAD | tar -x -C "$STATE"
+
+            SEED_RUN="$(cat "$STATE/seed-run.txt")"
+
+            test "$SEED_RUN" != "$GITHUB_RUN_ID"
+
+            python -B -m scripts.epg_v2.cloud_validation \
+              resume "$STATE/workspace"
+
+            echo "Original workflow: $SEED_RUN"
+            echo "Current workflow: $GITHUB_RUN_ID"
+
+            echo "DURABLE CROSS-WORKFLOW RECOVERY PASSED"
+
+          else
+
+            STATUS=$?
+            test "$STATUS" = "2"
+
+            echo "=== INITIALIZING SYNTHETIC STATE ==="
+
+            python -B -m scripts.epg_v2.cloud_validation \
+              seed "$STATE/workspace"
+
+            printf '%s\n' "$GITHUB_RUN_ID" > "$STATE/seed-run.txt"
+
+            export GIT_INDEX_FILE="$RUNNER_TEMP/epg-v2-state.index"
+
+            git -C "$STATE" \
+              --git-dir="$GITHUB_WORKSPACE/.git" \
+              --work-tree="$STATE" \
+              add -f --all
+
+            TREE="$(git write-tree)"
+
+            COMMIT="$(git \
+              -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit-tree "$TREE" \
+              -m 'Initialize synthetic EPG V2 validation state')"
+
+            git push origin "$COMMIT:$REF"
+
+            unset GIT_INDEX_FILE
+
+            echo "DURABLE STATE INITIALIZATION PASSED"
+
+          fi
