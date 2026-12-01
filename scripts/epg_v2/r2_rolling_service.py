@@ -90,6 +90,22 @@ def main(mode):
     )
 
     assert inventory
+
+    priorities = (
+        ("tvinsider.com", "MeTVToons.us@SD", 0),
+        ("starhubtvplus.com", "CartoonNetworkAsia.sg@HD", 1),
+        ("singtel.com", "CartoonNetworkAsia.sg@HD", 2)
+    )
+
+    for metadata in inventory.values():
+        metadata["report_details"] = True
+
+        for site, target, rank in priorities:
+            if (
+                metadata["site"] == site
+                and target in metadata["matched_ids"]
+            ):
+                metadata["priority_rank"] = rank
     assert all(
         report["priority_channels_available"].values()
     )
@@ -342,6 +358,26 @@ def main(mode):
                         f"- {item['unit']}: "
                         f"{item['status']}\n"
                     )
+
+                    if "expected_channels" in item:
+                        stream.write(
+                            f"  - Current schedules: "
+                            f"{item['current_matched_channels']}/"
+                            f"{item['expected_channels']}\n"
+                        )
+
+                        stream.write(
+                            f"  - Protected old schedules: "
+                            f"{item['preserved_channels']}\n"
+                        )
+
+                        missing = item["missing_ids"]
+
+                        stream.write(
+                            "  - Missing: "
+                            + (", ".join(missing) or "None")
+                            + "\n"
+                        )
 
         print("BOUNDED ROLLING REFRESH COMPLETED")
 

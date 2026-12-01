@@ -79,7 +79,7 @@ def priority(unit, state, now):
     )
 
 
-def select_units(units, states, now, limit=300):
+def _select_units_by_freshness(units, states, now, limit=300):
     if limit < 0:
         raise ValueError("Negative batch limit")
 
@@ -100,3 +100,42 @@ def select_units(units, states, now, limit=300):
     )
 
     return pending[:limit]
+
+
+def select_units(units, states, now, limit=300):
+    """Reserve bounded slots for due priority units."""
+
+    if limit <= 0 or not isinstance(units, dict):
+        return _select_units_by_freshness(
+            units, states, now, limit
+        )
+
+    if not any(
+        "priority_rank" in metadata
+        for metadata in units.values()
+    ):
+        return _select_units_by_freshness(
+            units, states, now, limit
+        )
+
+    due = _select_units_by_freshness(
+        units, states, now, len(units)
+    )
+
+    priority = sorted(
+        (
+            unit for unit in due
+            if "priority_rank" in units[unit]
+        ),
+        key=lambda unit: units[unit]["priority_rank"]
+    )
+
+    reserved = priority[:min(2, limit)]
+    reserved_set = set(reserved)
+
+    remaining = [
+        unit for unit in due
+        if unit not in reserved_set
+    ]
+
+    return (reserved + remaining)[:limit]

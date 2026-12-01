@@ -306,10 +306,34 @@ def run_batch(
                 playlist_ids=playlist_ids
             )
 
-            results.append({
+            item = {
                 "unit": unit,
                 "status": result["status"]
-            })
+            }
+
+            if (
+                inventory[unit].get("report_details")
+                and "missing_ids" in result
+            ):
+                expected = set(
+                    inventory[unit]["matched_ids"]
+                )
+
+                missing = set(result["missing_ids"])
+
+                item["expected_channels"] = len(expected)
+
+                item["current_matched_channels"] = len(
+                    expected - missing
+                )
+
+                item["missing_ids"] = sorted(missing)
+
+                item["preserved_channels"] = (
+                    result["protection"]["preserved_channels"]
+                )
+
+            results.append(item)
 
     return {
         "selected": selection["selected"],
