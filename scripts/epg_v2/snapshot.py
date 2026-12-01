@@ -70,7 +70,12 @@ def write_manifest(path, manifest):
     )
 
 
-def pack(workspace, destination, history_bytes=0):
+def pack(
+    workspace,
+    destination,
+    history_bytes=0,
+    allow_retained=False
+):
     workspace = Path(workspace)
     destination = Path(destination)
 
@@ -84,7 +89,12 @@ def pack(workspace, destination, history_bytes=0):
         (workspace / "refresh-report.json").read_text()
     )
 
-    if report["status"] != "published":
+    accepted = {"published"}
+
+    if allow_retained:
+        accepted.add("previous_guide_retained")
+
+    if report["status"] not in accepted:
         raise ValueError("Workspace publication unavailable")
 
     revision = report.get("cache_revision")

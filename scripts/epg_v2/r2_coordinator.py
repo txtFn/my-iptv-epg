@@ -15,6 +15,7 @@ def run_persistent_cycle(
     grab,
     validate_publication=None,
     skip_unchanged=False,
+    persist_failure_state=False,
     **options
 ):
     workspace = Path(workspace)
@@ -43,7 +44,9 @@ def run_persistent_cycle(
 
     before = (
         signature()
-        if restored and skip_unchanged
+        if restored and (
+            skip_unchanged or persist_failure_state
+        )
         else None
     )
 
@@ -57,6 +60,7 @@ def run_persistent_cycle(
 
     records = None
     reused = False
+    failure_state_saved = False
 
     if refresh["status"] == "published":
 
@@ -79,10 +83,44 @@ def run_persistent_cycle(
         if records is None:
             records = manager.save(workspace)
 
+    elif (
+        persist_failure_state
+        and restored is not None
+        and refresh["status"] == "previous_guide_retained"
+    ):
+        after = signature()
+
+        if before is None or after[-1] != before[-1]:
+            raise ValueError(
+                "Previous guide integrity violation"
+            )
+
+        current, _ = manager.read_index()
+
+        if not current:
+            raise ValueError("Missing committed snapshot")
+
+        if (
+            skip_unchanged
+            and before == after
+            and current[0] == restored
+        ):
+            records = current
+            reused = True
+
+        else:
+            records = manager.save(
+                workspace,
+                allow_retained=True
+            )
+
+            failure_state_saved = True
+
     return {
         "restored_snapshot": restored,
         "refresh": refresh,
         "remote_saved": records is not None,
         "remote_reused": reused,
+        "remote_failure_state_saved": failure_state_saved,
         "retained_snapshots": records
     }

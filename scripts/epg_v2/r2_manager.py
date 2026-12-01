@@ -259,7 +259,7 @@ class R2Manager:
         ):
             raise ValueError("Snapshot checksum mismatch")
 
-    def save(self, workspace):
+    def save(self, workspace, allow_retained=False):
         records, etag = self.read_index()
         keys = self.keys()
 
@@ -296,7 +296,12 @@ class R2Manager:
             archive = root / "snapshot.zip"
 
             # R2 uses bounded retention, not Git history.
-            pack(workspace, snapshot, history_bytes=0)
+            pack(
+                workspace,
+                snapshot,
+                history_bytes=0,
+                allow_retained=allow_retained
+            )
 
             make_archive(snapshot, archive)
 
