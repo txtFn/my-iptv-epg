@@ -1,0 +1,99 @@
+name: EPG V2 Compressed Snapshot Validation
+
+on:
+  push:
+    branches:
+      - feature/rolling-epg-refresh-v2
+    paths:
+      - '.github/workflows/epg-v2-snapshot-validation.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-v2-snapshot-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate compressed persistent storage
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          REF="refs/heads/epg-v2-snapshot-validation"
+          NEXT="$RUNNER_TEMP/epg-v2-next"
+          PREVIOUS="$RUNNER_TEMP/epg-v2-previous"
+
+          mkdir "$NEXT"
+          PARENT=()
+
+          if git ls-remote --exit-code --heads origin "$REF"; then
+
+            git fetch --no-tags --depth=1 origin "$REF"
+
+            OLD_COMMIT="$(git rev-parse FETCH_HEAD)"
+            PARENT=(-p "$OLD_COMMIT")
+
+            mkdir "$PREVIOUS"
+
+            git archive "$OLD_COMMIT" | tar -x -C "$PREVIOUS"
+
+            OLD_RUN="$(cat "$PREVIOUS/run-id.txt")"
+
+            if [ "$OLD_RUN" = "$GITHUB_RUN_ID" ]; then
+              echo "Snapshot already saved by this workflow run"
+              exit 0
+            fi
+
+            python -B -m scripts.epg_v2.cloud_snapshot_validation \
+              "$NEXT/snapshot" \
+              "$PREVIOUS/snapshot"
+
+            echo "INDEPENDENT COMPRESSED RECOVERY PASSED"
+
+          else
+
+            STATUS=$?
+            test "$STATUS" = "2"
+
+            python -B -m scripts.epg_v2.cloud_snapshot_validation \
+              "$NEXT/snapshot"
+
+            echo "INITIAL COMPRESSED SNAPSHOT PASSED"
+
+          fi
+
+          printf '%s\n' "$GITHUB_RUN_ID" > "$NEXT/run-id.txt"
+
+          export GIT_INDEX_FILE="$RUNNER_TEMP/epg-v2-snapshot.index"
+
+          git -C "$NEXT" \
+            --git-dir="$GITHUB_WORKSPACE/.git" \
+            --work-tree="$NEXT" \
+            add -f --all
+
+          TREE="$(git write-tree)"
+
+          COMMIT="$(git \
+            -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit-tree "$TREE" \
+            "${PARENT[@]}" \
+            -m "Save validated EPG V2 compressed snapshot")"
+
+          git push origin "$COMMIT:$REF"
+
+          unset GIT_INDEX_FILE
+
+          echo "DURABLE COMPRESSED SNAPSHOT SAVED"
