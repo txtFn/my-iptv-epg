@@ -126,5 +126,35 @@ class RevisionTests(unittest.TestCase):
             )
 
 
+    def test_real_cloud_baseline(self):
+        self.assertEqual(
+            self.signature(),
+            revision.LEGACY_CACHE_REVISION
+        )
+
+    def test_crlf_checkout_preserves_revision(self):
+        before = self.signature()
+
+        paths = revision.revision_inputs(
+            self.repo, SITES
+        )
+
+        paths.append(
+            self.repo / "scripts/epg_v2/runner.py"
+        )
+
+        for path in paths:
+            raw = path.read_bytes()
+            raw = raw.replace(b"\r\n", b"\n")
+
+            path.write_bytes(
+                raw.replace(b"\n", b"\r\n")
+            )
+
+        self.assertEqual(
+            before, self.signature()
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

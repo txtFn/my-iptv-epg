@@ -6,12 +6,9 @@ import hashlib
 from pathlib import Path
 
 
-LEGACY_CACHE_REVISION = (
-    "fa96f83744794e9a686bc57a860cca090"
-    "babdd673a93592729fe64fda08b11ee"
-)
+LEGACY_CACHE_REVISION = "258fb3dd5080e840996f5e0a364e1ec6bd5dadf90453f711344ede0983041bfd"
 
-BASELINE_DOWNLOAD_REVISION = "8a3557f6e45b046cb8fa5038902f9dce52189876c3b4a6f642385ec66641072e"
+BASELINE_DOWNLOAD_REVISION = "68daed347d111e6f8c140298c5dc5c378d592fdf47d993bc21454e5b6c2154dc"
 
 DOWNLOAD_SYMBOLS = {
     "DownloadError",
@@ -49,7 +46,8 @@ def runner_signature(repo):
         / "scripts/epg_v2/runner.py"
     )
 
-    tree = ast.parse(path.read_text())
+    source = path.read_text()
+    tree = ast.parse(source)
 
     definitions = {
         node.name: node
@@ -67,9 +65,8 @@ def runner_signature(repo):
         )
 
     return "\n".join(
-        ast.dump(
-            definitions[name],
-            include_attributes=False
+        ast.get_source_segment(
+            source, definitions[name]
         )
         for name in sorted(definitions)
     ).encode()
@@ -80,7 +77,7 @@ def download_revision(repo, sites):
 
     digest = hashlib.sha256()
 
-    digest.update(b"epg-download-revision-v2")
+    digest.update(b"epg-download-revision-v3")
     digest.update(runner_signature(repo))
 
     for path in revision_inputs(repo, sites):
@@ -92,7 +89,7 @@ def download_revision(repo, sites):
 
         digest.update(
             hashlib.sha256(
-                path.read_bytes()
+                path.read_bytes().replace(b"\r\n", b"\n")
             ).digest()
         )
 

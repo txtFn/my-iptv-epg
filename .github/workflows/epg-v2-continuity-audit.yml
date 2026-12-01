@@ -39,3 +39,5 @@ jobs:
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
         run: |
           python -B -u -m scripts.epg_v2.r2_continuity_audit
+
+# Verify canonical cross-platform revisions.

@@ -52,6 +52,10 @@ def main():
     print("Expected cache revision:", revision)
     print("Retained snapshots:", len(records))
 
+    latest_compatible = False
+
+    known_revisions = ['258fb3dd5080e840996f5e0a364e1ec6bd5dadf90453f711344ede0983041bfd', '517f37f475ebe4a95234d1255bfb973a80a9ca3a907dfa200b69cf7c73793dbc']
+
     now = int(time.time())
 
     for index, record in enumerate(records, 1):
@@ -112,6 +116,13 @@ def main():
                 "snapshot": index,
                 "cache_revision": saved_revision,
                 "compatible_with_new_code": compatible,
+                "known_download_compatible":
+                    saved_revision in known_revisions,
+                "stored_context_valid":
+                    saved_context == hashlib.sha256(
+                        f"{matching_context(ids, RULES)}:"
+                        f"{saved_revision}".encode()
+                    ).hexdigest(),
                 "historically_attempted_units": attempted,
                 "cached_guide_files": len(
                     list(cache.glob("*.xml"))
@@ -122,9 +133,11 @@ def main():
             }, indent=2))
 
             if index == 1:
-                assert compatible, (
-                    "Latest snapshot context mismatch"
-                )
+                latest_compatible = compatible
+
+    assert latest_compatible, (
+        "Latest snapshot context mismatch"
+    )
 
     print("LATEST SNAPSHOT COMPATIBILITY PASSED")
     print("READ-ONLY R2 RECOVERY AUDIT COMPLETE")
