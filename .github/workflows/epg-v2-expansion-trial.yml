@@ -1,0 +1,40 @@
+name: EPG V2 Expansion Migration Trial
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/rolling-epg-refresh-v2
+    paths:
+      - .github/workflows/epg-v2-expansion-trial.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: epg-v2-rolling-six-v1
+  cancel-in-progress: false
+
+jobs:
+  migration-trial:
+    if: github.ref == 'refs/heads/feature/rolling-epg-refresh-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install storage dependency
+        run: python -m pip install boto3
+
+      - name: Validate expanded inventory migration
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python -B -m scripts.epg_v2.expansion_migration
