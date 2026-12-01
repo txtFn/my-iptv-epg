@@ -4,6 +4,7 @@ import gzip
 import hashlib
 import json
 import shutil
+import sys
 import tempfile
 import time
 
@@ -72,7 +73,7 @@ def verify_context(workspace, ids, revision):
         raise ValueError("Snapshot matching context mismatch")
 
 
-def main():
+def main(commit=False):
     repo = Path(__file__).resolve().parents[2]
 
     ids = set(json.loads(
@@ -92,6 +93,10 @@ def main():
     records, _ = manager.read_index()
 
     assert records, "No retained snapshots"
+
+    original_index = json.dumps(
+        records, sort_keys=True
+    )
 
     now = int(time.time())
 
@@ -297,8 +302,165 @@ def main():
         assert len(combined) > len(latest_current)
 
         print("READ-ONLY SNAPSHOT MERGE TRIAL PASSED")
-        print("No R2 objects modified")
+        assert not lost_older, (
+            "Historical coverage regression"
+        )
+
+        if not commit:
+            print("No R2 objects modified")
+            return
+
+        print("=== PREPARING RECOVERED SNAPSHOT ===")
+
+        current_records, _ = manager.read_index()
+
+        assert json.dumps(
+            current_records, sort_keys=True
+        ) == original_index, (
+            "Remote snapshots changed during recovery"
+        )
+
+        shutil.copyfile(
+            output,
+            latest / "guide.xml.gz"
+        )
+
+        report_path = latest / "refresh-report.json"
+
+        report = json.loads(
+            report_path.read_text()
+        )
+
+        report.update({
+            "status": "published",
+            "publication": publication,
+            "publication_error": None,
+            "matching_context_changed": False,
+            "quarantined_units": [],
+            "cache_revision": revision,
+            "refresh": {
+                "selected": [],
+                "reset_units": [],
+                "results": [],
+                "deferred": []
+            },
+            "recovery": {
+                "imported_units": imported,
+                "current_channels": len(combined),
+                "provider_downloads": 0
+            }
+        })
+
+        report_path.write_text(
+            json.dumps(report, indent=2)
+        )
+
+        def checksum(path):
+            return hashlib.sha256(
+                path.read_bytes()
+            ).hexdigest()
+
+        expected_files = {}
+
+        for name in (
+            "state.json",
+            "context.json",
+            "refresh-report.json",
+            "guide.xml.gz"
+        ):
+            expected_files[name] = checksum(
+                latest / name
+            )
+
+        for cached in latest_cache.glob("*.xml"):
+            relative = str(
+                cached.relative_to(latest)
+            )
+
+            expected_files[relative] = checksum(
+                cached
+            )
+
+        print("Files to verify:", len(expected_files))
+        print("Current channels:", len(combined))
+        print("Recovered units:", len(imported))
+
+        print("=== COMMITTING RECOVERED SNAPSHOT ===")
+
+        saved = manager.save(latest)
+
+        assert saved, "Snapshot commit failed"
+
+        print("=== INDEPENDENT REMOTE RESTORATION ===")
+
+        restored = root / "committed-recovery"
+
+        fresh_manager = R2Manager(
+            R2Storage(), PREFIX
+        )
+
+        recovered_record = fresh_manager.restore_latest(
+            restored
+        )
+
+        assert recovered_record == saved[0], (
+            "Unexpected restored snapshot"
+        )
+
+        for relative, expected in expected_files.items():
+            actual = checksum(
+                restored / relative
+            )
+
+            assert actual == expected, (
+                f"Checksum mismatch: {relative}"
+            )
+
+        restored_state = load_state(
+            restored / "state.json"
+        )
+
+        restored_channels, restored_programmes = (
+            current_channels(
+                restored / "guide.xml.gz",
+                now
+            )
+        )
+
+        assert restored_channels == combined
+        assert restored_programmes == programmes
+
+        verify_context(
+            restored, ids, revision
+        )
+
+        final = {
+            "recovery_committed": True,
+            "remote_restoration_verified": True,
+            "verified_files": len(expected_files),
+            "current_channels": len(restored_channels),
+            "programmes": restored_programmes,
+            "historically_attempted_units": sum(
+                entry["last_attempt"] is not None
+                for entry in restored_state["units"].values()
+            ),
+            "priority_channels": priority,
+            "retained_snapshots": len(saved),
+            "retained_archive_bytes": sum(
+                record["bytes"] for record in saved
+            ),
+            "provider_downloads": 0
+        }
+
+        print(json.dumps(final, indent=2))
+
+        print("RECOVERED SNAPSHOT COMMIT PASSED")
+        print("REMOTE CHECKSUM VERIFICATION PASSED")
+        print("PERSISTENT RECOVERY COMPLETE")
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] not in ([], ["--commit"]):
+        raise ValueError("Invalid recovery arguments")
+
+    main(commit=sys.argv[1:] == ["--commit"])
