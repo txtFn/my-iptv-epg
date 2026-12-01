@@ -28,7 +28,11 @@ from scripts.epg_v2.r2_coordinator import run_persistent_cycle
 
 
 LIMIT = int(os.environ.get("EPG_PILOT_LIMIT", "10"))
-MAX_WORKSPACE = 64 * 1024**2
+MAX_WORKSPACE = 128 * 1024**2
+
+SITES = sorted(
+    set(SITES) | {"plex.tv", "pluto.tv"}
+)
 
 if not 3 <= LIMIT <= 100:
     raise ValueError("Invalid pilot unit limit")
@@ -106,7 +110,11 @@ def plan(repo, ids):
         if not added:
             break
 
-    assert len(selected) == LIMIT
+    if len(selected) != LIMIT:
+        raise ValueError(
+            f"Only {len(selected)} of {LIMIT} "
+            "distinct download units available"
+        )
 
     print("\n=== EXPANSION INVENTORY ===")
     print("Global playlist IDs:", len(ids))
@@ -156,19 +164,19 @@ def validate(workspace, ids, targets):
     if summary:
         with open(summary, "a", encoding="utf-8") as stream:
             stream.write(
-                "## EPG coverage validation\\n\\n"
-                f"- Download unit limit: {LIMIT}\\n"
-                f"- Expected channels: {len(targets)}\\n"
-                f"- Current channels: {len(current)}\\n"
-                f"- Required current channels: {required}\\n"
-                f"- Programmes: {report['total_programmes']}\\n"
-                f"- Workspace bytes: {size}\\n"
+                "## EPG coverage validation\n\n"
+                f"- Download unit limit: {LIMIT}\n"
+                f"- Expected channels: {len(targets)}\n"
+                f"- Current channels: {len(current)}\n"
+                f"- Required current channels: {required}\n"
+                f"- Programmes: {report['total_programmes']}\n"
+                f"- Workspace bytes: {size}\n"
             )
 
             stream.write(
-                "\\nMissing current schedules: "
+                "\nMissing current schedules: "
                 + (", ".join(missing) or "None")
-                + "\\n"
+                + "\n"
             )
 
     refresh_report = json.loads(
@@ -247,11 +255,19 @@ def main(mode):
             timeout=60
         )
 
-        download = Grabber(
+        grabber = Grabber(
             repo,
             help_result.stdout + help_result.stderr,
             chunk_size=1
         )
+
+        def download(metadata, candidate, timeout):
+            time.sleep(1)
+            grabber(
+                metadata,
+                candidate,
+                max(1, timeout - 1)
+            )
 
     else:
         assert manager.read_index()[0]
@@ -271,7 +287,7 @@ def main(mode):
             workspace,
             download,
             aliases=RULES,
-            budget_seconds=600,
+            budget_seconds=1200,
             limit=LIMIT,
             cache_revision=parser_revision(repo, SITES),
             validate_publication=lambda p: validate(p, ids, targets),

@@ -13,7 +13,7 @@ permissions:
   contents: read
 
 env:
-  EPG_PILOT_LIMIT: '25'
+  EPG_PILOT_LIMIT: '100'
 
 concurrency:
   group: epg-v2-integrated-r2-expanded-pilot
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   seed:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - uses: actions/checkout@v4
@@ -54,7 +54,7 @@ jobs:
   resume:
     needs: seed
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - uses: actions/checkout@v4
