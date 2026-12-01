@@ -13,15 +13,15 @@
       "sha256": "6cc90fc1e50cf5c8ac55f99930547ca4deadc9a31a6f44664e1db32003a15d52"
     },
     "refresh-report.json": {
-      "bytes": 750,
-      "sha256": "3e39712ad382f3a9ae477a14f0e0d4f3ce6526e258374e073a60d1e6ae2ebc15"
+      "bytes": 642,
+      "sha256": "0de4928df5e53cb3531d8f3cdc4fe71e9fd910401b36294e023df4b1c7d4a0ac"
     },
     "state.json": {
       "bytes": 326,
       "sha256": "02671de70e269a354935bbc515f0f4925d18bdaf7efc6d18fa317c73d013c6e7"
     }
   },
-  "history_after": "00000000000000002745",
-  "history_before": "00000000000000000000",
+  "history_after": "00000000000000005448",
+  "history_before": "00000000000000002745",
   "version": 1
 }
