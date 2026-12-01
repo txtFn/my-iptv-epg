@@ -1,5 +1,7 @@
 """Playlist-filtered production-sized catalog chunks."""
 
+import datetime as dt
+import os
 import tempfile
 import xml.etree.ElementTree as ET
 
@@ -10,7 +12,8 @@ from scripts.epg_v2.inventory import (
     build_inventory, read_channels, make_matcher
 )
 from scripts.epg_v2.runner import (
-    build_chunk, grab_command, execute
+    build_chunk, grab_command, execute,
+    download_window, DownloadError
 )
 
 
@@ -340,6 +343,27 @@ def chunk_plan(repo, ids, anchors, rules):
     return selected
 
 
+def filtered_download_options(
+    site, help_text, now, environ=None
+):
+    days, overrides = download_window(site, now)
+
+    if overrides and "--days" not in help_text:
+        raise DownloadError(
+            "Provider requires explicit download window"
+        )
+
+    env = dict(
+        os.environ if environ is None else environ
+    )
+
+    # Never inherit an accidental historical date.
+    env.pop("CURR_DATE", None)
+    env.update(overrides)
+
+    return days, env
+
+
 class FilteredGrabber:
 
     def __init__(self, repo, help_text, ids, rules):
@@ -384,16 +408,23 @@ class FilteredGrabber:
                 xml_declaration=True
             )
 
+            days, env = filtered_download_options(
+                metadata["site"],
+                self.help_text,
+                dt.datetime.now(dt.timezone.utc)
+            )
+
             command = grab_command(
                 self.help_text,
                 chunk,
                 candidate,
-                days=3,
+                days=days,
                 connections=3
             )
 
             execute(
                 command,
                 self.repo,
-                timeout
+                timeout,
+                env=env
             )
