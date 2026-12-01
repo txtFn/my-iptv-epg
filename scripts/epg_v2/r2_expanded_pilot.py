@@ -27,8 +27,11 @@ from scripts.epg_v2.r2_manager import R2Manager
 from scripts.epg_v2.r2_coordinator import run_persistent_cycle
 
 
-LIMIT = 10
-MAX_WORKSPACE = 32 * 1024**2
+LIMIT = int(os.environ.get("EPG_PILOT_LIMIT", "10"))
+MAX_WORKSPACE = 64 * 1024**2
+
+if not 3 <= LIMIT <= 100:
+    raise ValueError("Invalid pilot unit limit")
 
 
 def plan(repo, ids):
@@ -116,7 +119,7 @@ def plan(repo, ids):
     return selected
 
 
-def validate(workspace, ids):
+def validate(workspace, ids, targets):
     size = sum(
         p.stat().st_size
         for p in workspace.rglob("*")
@@ -131,6 +134,7 @@ def validate(workspace, ids):
         report = analyze(stream, int(time.time()))
 
     assert set(report["channels"]).issubset(ids)
+    assert set(report["channels"]).issubset(targets)
     assert report["invalid_programmes"] == 0
     assert report["orphan_programmes"] == 0
     assert report["duplicate_programmes"] == 0
@@ -140,8 +144,45 @@ def validate(workspace, ids):
         if info["has_current_schedule"]
     }
 
+    required = (3 * len(targets) + 3) // 4
+    missing = sorted(targets - current)
+
+    print("Expected target channels:", len(targets))
+    print("Minimum current channels:", required)
+    print("Missing current schedules:", missing)
+
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+
+    if summary:
+        with open(summary, "a", encoding="utf-8") as stream:
+            stream.write(
+                "## EPG coverage validation\\n\\n"
+                f"- Download unit limit: {LIMIT}\\n"
+                f"- Expected channels: {len(targets)}\\n"
+                f"- Current channels: {len(current)}\\n"
+                f"- Required current channels: {required}\\n"
+                f"- Programmes: {report['total_programmes']}\\n"
+                f"- Workspace bytes: {size}\\n"
+            )
+
+            stream.write(
+                "\\nMissing current schedules: "
+                + (", ".join(missing) or "None")
+                + "\\n"
+            )
+
+    refresh_report = json.loads(
+        (workspace / "refresh-report.json").read_text()
+    )
+
+    assert not refresh_report["refresh"]["deferred"], (
+        "Refresh budget exhausted before completion"
+    )
+
     assert PRIORITY_IDS.issubset(current)
-    assert len(current) >= 3, "No expansion demonstrated"
+    assert len(current) >= required, (
+        "Current schedule coverage below 75%"
+    )
 
     print("Published channels:", len(report["channels"]))
     print("Current channels:", len(current))
@@ -160,6 +201,12 @@ def main(mode):
     ))
 
     inventory = plan(repo, ids)
+
+    targets = {
+        cid
+        for metadata in inventory.values()
+        for cid in metadata["matched_ids"]
+    }
 
     if mode == "plan":
         return
@@ -227,7 +274,7 @@ def main(mode):
             budget_seconds=600,
             limit=LIMIT,
             cache_revision=parser_revision(repo, SITES),
-            validate_publication=lambda p: validate(p, ids),
+            validate_publication=lambda p: validate(p, ids, targets),
             skip_unchanged=True
         )
 

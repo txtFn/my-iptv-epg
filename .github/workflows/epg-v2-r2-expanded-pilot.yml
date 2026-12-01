@@ -12,6 +12,9 @@ on:
 permissions:
   contents: read
 
+env:
+  EPG_PILOT_LIMIT: '25'
+
 concurrency:
   group: epg-v2-integrated-r2-expanded-pilot
   cancel-in-progress: false
