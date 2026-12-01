@@ -60,6 +60,14 @@ def validate(state):
                     f"Invalid {key}: {unit}"
                 )
 
+        if "channel_refresh" in entry:
+            from scripts.epg_v2.channel_retry import (
+                validate_observations
+            )
+            validate_observations(
+                entry["channel_refresh"]
+            )
+
     return state
 
 

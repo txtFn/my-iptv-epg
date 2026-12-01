@@ -50,8 +50,31 @@ def due_at(state, now):
     return due
 
 
-def priority(unit, state, now):
-    due = due_at(state, now)
+def unit_due_at(metadata, state, now):
+    if metadata.get("channel_retry_enabled"):
+        from scripts.epg_v2.channel_retry import (
+            channel_due_at
+        )
+
+        observations = state.get("channel_refresh", {})
+        expected = metadata.get("matched_ids", [])
+
+        if expected:
+            deadlines = [
+                channel_due_at(observations[cid])
+                if cid in observations
+                else due_at(state, now)
+                for cid in expected
+            ]
+
+            return min(deadlines)
+
+    return due_at(state, now)
+
+
+def priority(unit, state, now, due=None):
+    if due is None:
+        due = due_at(state, now)
     coverage = state.get("coverage_until")
     relevant = state.get("playlist_matches", 0)
 
@@ -84,18 +107,31 @@ def _select_units_by_freshness(units, states, now, limit=300):
         raise ValueError("Negative batch limit")
 
     pending = []
+    deadlines = {}
 
     for unit in set(units):
         state = states.get(unit, {})
 
-        if due_at(state, now) <= now:
+        metadata = (
+            units[unit]
+            if isinstance(units, dict)
+            else {}
+        )
+
+        deadline = unit_due_at(
+            metadata, state, now
+        )
+
+        if deadline <= now:
             pending.append(unit)
+            deadlines[unit] = deadline
 
     pending.sort(
         key=lambda unit: priority(
             unit,
             states.get(unit, {}),
-            now
+            now,
+            due=deadlines[unit]
         )
     )
 

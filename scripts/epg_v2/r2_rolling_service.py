@@ -13,12 +13,13 @@ from pathlib import Path
 
 from scripts.epg_v2.full_inventory import plan_full_inventory
 from scripts.epg_v2.aliases import PRIORITY_CHANNEL_ALIASES
-from scripts.epg_v2.chunk_pilot import FilteredGrabber
+from scripts.epg_v2.targeted_grabber import TargetedGrabber
 from scripts.epg_v2.coordinator import (
     parser_revision, matching_context
 )
 from scripts.epg_v2.runner import DownloadError
 from scripts.epg_v2.state import load_state
+from scripts.epg_v2.channel_retry import select_targets
 from scripts.epg_v2.scheduler import select_units
 from scripts.epg_v2.freshness import analyze
 from scripts.epg_v2.r2_storage import R2Storage
@@ -37,6 +38,10 @@ SITES = (
 
 RULES = PRIORITY_CHANNEL_ALIASES
 PREFIX = "validation/rolling-six-v1/"
+
+CHANNEL_RETRY = os.environ.get(
+    "EPG_CHANNEL_RETRY", "0"
+) == "1"
 
 UNIT_LIMIT = 6
 MAX_CANDIDATE = 32 * 1024**2
@@ -146,6 +151,9 @@ def main(mode):
     for metadata in inventory.values():
         metadata["report_details"] = True
 
+        if CHANNEL_RETRY:
+            metadata["channel_retry_enabled"] = True
+
         for site, target, rank in priorities:
             if (
                 metadata["site"] == site
@@ -171,6 +179,7 @@ def main(mode):
     print(json.dumps(report, indent=2))
 
     if mode == "plan":
+        print("Channel-aware scheduling:", CHANNEL_RETRY)
         print("ROLLING SERVICE PREFLIGHT PASSED")
         return
 
@@ -195,20 +204,15 @@ def main(mode):
     grabber = None
     attempted_units = 0
     attempted_entries = 0
+    full_entry_equivalent = 0
 
-    def download(metadata, candidate, timeout):
+    def download(metadata, candidate, timeout, targets=None):
         nonlocal grabber
         nonlocal attempted_units
         nonlocal attempted_entries
+        nonlocal full_entry_equivalent
 
-        attempted_units += 1
-        attempted_entries += metadata["download_channels"]
-
-        if (
-            attempted_units > UNIT_LIMIT
-            or attempted_entries > UNIT_LIMIT * 200
-        ):
-            raise RuntimeError("Download budget exceeded")
+        full_entries = metadata["download_channels"]
 
         if grabber is None:
             help_result = subprocess.run(
@@ -220,12 +224,27 @@ def main(mode):
                 timeout=60
             )
 
-            grabber = FilteredGrabber(
+            grabber = TargetedGrabber(
                 repo,
                 help_result.stdout + help_result.stderr,
                 ids,
                 RULES
             )
+
+        if targets is not None:
+            metadata = grabber.narrow_metadata(
+                metadata, targets
+            )
+
+        attempted_units += 1
+        attempted_entries += metadata["download_channels"]
+        full_entry_equivalent += full_entries
+
+        if (
+            attempted_units > UNIT_LIMIT
+            or attempted_entries > UNIT_LIMIT * 200
+        ):
+            raise RuntimeError("Download budget exceeded")
 
         print(
             "Refreshing:",
@@ -273,6 +292,23 @@ def main(mode):
             current_channel_ids(baseline, comparison_time),
             current_channel_ids(workspace, comparison_time)
         )
+
+        if CHANNEL_RETRY:
+            state = load_state(workspace / "state.json")
+
+            for unit, metadata in inventory.items():
+                observations = state["units"][unit].get(
+                    "channel_refresh", {}
+                )
+
+                if set(observations) != set(
+                    metadata["matched_ids"]
+                ):
+                    raise ValueError(
+                        f"Incomplete channel tracking: {unit}"
+                    )
+
+            print("CHANNEL STATE VALIDATION PASSED")
 
         print("HISTORICAL STATE CONTINUITY PASSED")
         print("CURRENT COVERAGE CONTINUITY PASSED")
@@ -379,6 +415,38 @@ def main(mode):
         )
 
         summary = {
+            "channel_retry_enabled": CHANNEL_RETRY,
+            "tracked_channel_records": sum(
+                len(entry.get("channel_refresh", {}))
+                for entry in tracked.values()
+            ),
+            "expected_channel_records": sum(
+                len(item["matched_ids"])
+                for item in inventory.values()
+            ),
+            "bootstrap_only_records": sum(
+                item["last_attempt"] is None
+                for entry in tracked.values()
+                for item in entry.get(
+                    "channel_refresh", {}
+                ).values()
+            ),
+            "due_channel_records": sum(
+                len(select_targets(
+                    tracked[unit], metadata, now
+                ))
+                for unit, metadata in inventory.items()
+            ) if CHANNEL_RETRY else None,
+            "full_chunk_equivalent_entries":
+                full_entry_equivalent,
+            "catalog_entries_avoided":
+                full_entry_equivalent - attempted_entries,
+            "catalog_entry_reduction_percent": round(
+                100 * (
+                    full_entry_equivalent - attempted_entries
+                ) / full_entry_equivalent,
+                2
+            ) if full_entry_equivalent else 0,
             "cycle_seconds": round(
                 time.monotonic() - started, 2
             ),

@@ -197,13 +197,85 @@ def run_batch(
 
     deadline = monotonic() + budget_seconds
 
-    selection = plan(
-        state,
-        inventory,
-        cache_dir,
-        int(clock()),
-        limit
+    from scripts.epg_v2.channel_retry import (
+        bootstrap_observations,
+        cached_report,
+        record_observations,
+        select_targets
     )
+
+    from scripts.epg_v2.pipeline import (
+        reconcile, guide_path
+    )
+
+    from scripts.epg_v2.scheduler import select_units
+
+    channel_aware = any(
+        item.get("channel_retry_enabled")
+        for item in inventory.values()
+    )
+
+    if channel_aware:
+        now = int(clock())
+
+        reset = reconcile(
+            state, inventory, cache_dir, now
+        )
+
+        for unit, metadata in inventory.items():
+            if not metadata.get("channel_retry_enabled"):
+                continue
+
+            path = guide_path(
+                cache_dir, unit, metadata
+            )
+
+            bootstrap_observations(
+                state["units"][unit],
+                metadata,
+                cached_report(path, now),
+                now,
+                aliases,
+                playlist_ids
+            )
+
+        selection = {
+            "selected": select_units(
+                inventory, state["units"], now, limit
+            ),
+            "reset_units": reset
+        }
+
+    else:
+        selection = plan(
+            state,
+            inventory,
+            cache_dir,
+            int(clock()),
+            limit
+        )
+
+    def note_failure(unit, reason, targets):
+        now = int(clock())
+        metadata = inventory[unit]
+
+        if targets is not None:
+            path = guide_path(
+                cache_dir, unit, metadata
+            )
+
+            record_observations(
+                state["units"][unit],
+                metadata,
+                {"channels": {}},
+                cached_report(path, now),
+                now,
+                aliases,
+                playlist_ids,
+                attempted_ids=targets
+            )
+
+        record_failure(state, unit, now, reason)
 
     save_state(state_path, state)
 
@@ -236,14 +308,30 @@ def run_batch(
 
         capped = timeout < requested
 
+        metadata = inventory[unit]
+        targets = None
+
+        if metadata.get("channel_retry_enabled"):
+            targets = select_targets(
+                entry, metadata, int(clock())
+            )
+
+            if not targets:
+                continue
+
         with tempfile.TemporaryDirectory() as temp:
             candidate = Path(temp) / "candidate.xml"
 
             try:
                 grab(
-                    inventory[unit],
+                    metadata,
                     candidate,
-                    timeout
+                    timeout,
+                    **(
+                        {"targets": targets}
+                        if targets is not None
+                        else {}
+                    )
                 )
 
                 if (
@@ -261,11 +349,8 @@ def run_batch(
                     )
                     break
 
-                record_failure(
-                    state,
-                    unit,
-                    int(clock()),
-                    "Download timeout"
+                note_failure(
+                    unit, "Download timeout", targets
                 )
 
                 save_state(state_path, state)
@@ -278,11 +363,8 @@ def run_batch(
                 continue
 
             except DownloadError as exc:
-                record_failure(
-                    state,
-                    unit,
-                    int(clock()),
-                    str(exc)
+                note_failure(
+                    unit, str(exc), targets
                 )
 
                 save_state(state_path, state)
@@ -303,13 +385,40 @@ def run_batch(
                 int(clock()),
                 state_path,
                 aliases,
-                playlist_ids=playlist_ids
+                playlist_ids=playlist_ids,
+                **(
+                    {"attempted_ids": targets}
+                    if targets is not None
+                    else {}
+                )
             )
 
             item = {
                 "unit": unit,
                 "status": result["status"]
             }
+
+            if targets is not None:
+                observations = entry["channel_refresh"]
+
+                observed = sum(
+                    observations[cid]["misses"] == 0
+                    for cid in targets
+                )
+
+                item["attempted_target_count"] = len(targets)
+                item["observed_target_count"] = observed
+
+                if result["status"] == "rejected":
+                    outcome = "rejected"
+                elif observed == len(targets):
+                    outcome = "all_requested_current"
+                elif observed:
+                    outcome = "productive_partial"
+                else:
+                    outcome = "no_current_targets"
+
+                item["download_outcome"] = outcome
 
             if (
                 inventory[unit].get("report_details")

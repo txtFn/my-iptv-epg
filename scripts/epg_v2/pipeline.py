@@ -152,7 +152,8 @@ def apply_candidate(
     now,
     state_path,
     aliases=(),
-    playlist_ids=None
+    playlist_ids=None,
+    attempted_ids=None
 ):
     metadata = inventory[unit]
     entry = state["units"][unit]
@@ -163,10 +164,53 @@ def apply_candidate(
     path = guide_path(cache_dir, unit, metadata)
     path.parent.mkdir(parents=True, exist_ok=True)
 
+    from scripts.epg_v2.channel_retry import (
+        inspect_candidate, record_observations,
+        bootstrap_observations, cached_report,
+        validate_targeted_candidate, current_coverage
+    )
+
+    expected = set(metadata["matched_ids"])
+    targeted = attempted_ids is not None
+
+    attempted = (
+        expected if not targeted
+        else set(attempted_ids)
+    )
+
+    if targeted:
+        if not attempted or not attempted <= expected:
+            raise ValueError("Invalid targeted retry identities")
+
+        bootstrap_observations(
+            entry, metadata, cached_report(path, now),
+            now, aliases, playlist_ids
+        )
+
     try:
+        candidate_freshness = inspect_candidate(
+            candidate, now
+        )
+        if targeted:
+            validate_targeted_candidate(
+                candidate_freshness,
+                metadata,
+                attempted,
+                aliases,
+                playlist_ids
+            )
+
         report = replace_guide(path, candidate, now)
 
     except (ValueError, ET.ParseError) as exc:
+        record_observations(
+            entry, metadata,
+            {"channels": {}},
+            cached_report(path, now),
+            now, aliases, playlist_ids,
+            attempted_ids=attempted
+        )
+
         record_failure(
             state, unit, now, str(exc)
         )
@@ -186,11 +230,29 @@ def apply_candidate(
         playlist_ids=playlist_ids
     )
 
-    partial = (
-        coverage <= now
-        or bool(missing)
-        or report["preserved_channels"] > 0
+    record_observations(
+        entry, metadata, candidate_freshness,
+        freshness, now, aliases, playlist_ids,
+        attempted_ids=attempted
     )
+
+    if targeted:
+        fresh_targets = current_coverage(
+            candidate_freshness, metadata, now,
+            aliases, playlist_ids
+        )
+
+        partial = (
+            coverage <= now
+            or bool(missing)
+            or bool(attempted - set(fresh_targets))
+        )
+    else:
+        partial = (
+            coverage <= now
+            or bool(missing)
+            or report["preserved_channels"] > 0
+        )
 
     if partial:
         record_failure(
@@ -206,9 +268,14 @@ def apply_candidate(
         status = "partial"
 
     else:
+        previous_success = entry.get("last_success")
+
         record_success(
             state, unit, now, coverage
         )
+
+        if targeted and attempted != expected:
+            entry["last_success"] = previous_success
 
         status = "success"
 
