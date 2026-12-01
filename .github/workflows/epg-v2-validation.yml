@@ -45,6 +45,7 @@ jobs:
         run: |
           set -e -o pipefail
           node tests/epg_v2/test_provider_boundary.cjs 2>&1 | tee -a epg-v2-tests.log
+          node tests/epg_v2/test_tvinsider_timezone.cjs 2>&1 | tee -a epg-v2-tests.log
 
       - name: Upload regression report
         if: always()

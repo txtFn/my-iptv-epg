@@ -3,6 +3,7 @@ const axios = require('axios')
 const dayjs = require('dayjs')
 const utc = require('dayjs/plugin/utc')
 const timezone = require('dayjs/plugin/timezone')
+dayjs.extend(require('dayjs/plugin/customParseFormat'))
 dayjs.extend(utc)
 dayjs.extend(timezone)
 
@@ -118,7 +119,7 @@ function parseStart($item, date) {
   let time = $item('time').text().trim()
   time = `${date.format('YYYY-MM-DD')} ${time}`
 
-  return dayjs.tz(time, 'YYYY-MM-DD h:mm A', 'EST').utc()
+  return dayjs.tz(time, 'YYYY-MM-DD h:mm A', 'America/New_York').utc()
 }
 
 function parseItems(content, date) {
