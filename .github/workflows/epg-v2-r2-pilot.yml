@@ -1,0 +1,67 @@
+name: EPG V2 Integrated R2 Refresh Pilot
+
+on:
+  push:
+    branches:
+      - feature/rolling-epg-refresh-v2
+    paths:
+      - '.github/workflows/epg-v2-r2-pilot.yml'
+      - 'scripts/epg_v2/r2_pilot.py'
+      - 'scripts/epg_v2/r2_coordinator.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: epg-v2-integrated-r2-pilot
+  cancel-in-progress: false
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install R2 client
+        run: python -m pip install 'boto3>=1.40,<2'
+
+      - name: Initial persistent refresh
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python -B -m scripts.epg_v2.r2_pilot seed
+
+  resume:
+    needs: seed
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install R2 client
+        run: python -m pip install 'boto3>=1.40,<2'
+
+      - name: Restore and refresh persistent workspace
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python -B -m scripts.epg_v2.r2_pilot resume
