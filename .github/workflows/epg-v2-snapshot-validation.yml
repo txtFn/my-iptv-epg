@@ -97,3 +97,5 @@ jobs:
           unset GIT_INDEX_FILE
 
           echo "DURABLE COMPRESSED SNAPSHOT SAVED"
+
+# Independent compressed snapshot recovery.
