@@ -79,5 +79,70 @@ class PersistentCoordinatorTests(unittest.TestCase):
             )
 
 
+    def test_unchanged_remote_snapshot_reused(self):
+        storage = FakeStorage()
+        manager = R2Manager(storage)
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+
+            options = {
+                "budget_seconds": 60,
+                "clock": lambda: NOW,
+                "cache_revision": "stable",
+                "skip_unchanged": True
+            }
+
+            run_persistent_cycle(
+                manager, INVENTORY, IDS,
+                root / "first", grab, **options
+            )
+
+            previous = dict(storage.objects)
+
+            def forbidden(*args):
+                raise AssertionError("Unexpected download")
+
+            result = run_persistent_cycle(
+                manager, INVENTORY, IDS,
+                root / "second", forbidden, **options
+            )
+
+            self.assertTrue(result["remote_reused"])
+            self.assertEqual(storage.objects, previous)
+
+    def test_invalid_publication_not_committed(self):
+        storage = FakeStorage()
+        manager = R2Manager(storage)
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+
+            run_persistent_cycle(
+                manager, INVENTORY, IDS,
+                root / "first", grab,
+                budget_seconds=60,
+                clock=lambda: NOW,
+                cache_revision="first"
+            )
+
+            previous = dict(storage.objects)
+
+            def reject(workspace):
+                raise ValueError("Invalid guide")
+
+            with self.assertRaises(ValueError):
+                run_persistent_cycle(
+                    manager, INVENTORY, IDS,
+                    root / "second", grab,
+                    budget_seconds=60,
+                    clock=lambda: NOW,
+                    cache_revision="second",
+                    validate_publication=reject
+                )
+
+            self.assertEqual(storage.objects, previous)
+
+
 if __name__ == "__main__":
     unittest.main()
