@@ -64,29 +64,11 @@ def matching_context(ids, aliases):
 
 
 def parser_revision(repo, sites):
-    """Identify changes to provider parsing inputs."""
-    digest = hashlib.sha256()
+    from scripts.epg_v2.revision import (
+        parser_revision as stable_revision
+    )
 
-    paths = [
-        repo / "package-lock.json",
-        repo / "scripts/epg_v2/runner.py"
-    ]
-
-    for site in sorted(set(sites)):
-        paths.append(
-            repo / "sites" / site / f"{site}.config.js"
-        )
-
-    for path in paths:
-        digest.update(
-            str(path.relative_to(repo)).encode()
-        )
-        digest.update(b"\\0")
-        digest.update(
-            hashlib.sha256(path.read_bytes()).digest()
-        )
-
-    return digest.hexdigest()
+    return stable_revision(repo, sites)
 
 
 def quarantine_invalid_caches(
