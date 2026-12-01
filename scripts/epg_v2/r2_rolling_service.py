@@ -1,6 +1,7 @@
 """Bounded multi-provider rolling EPG service."""
 
 import gzip
+import hashlib
 import json
 import os
 import subprocess
@@ -13,7 +14,9 @@ from pathlib import Path
 from scripts.epg_v2.full_inventory import plan_full_inventory
 from scripts.epg_v2.aliases import PRIORITY_CHANNEL_ALIASES
 from scripts.epg_v2.chunk_pilot import FilteredGrabber
-from scripts.epg_v2.coordinator import parser_revision
+from scripts.epg_v2.coordinator import (
+    parser_revision, matching_context
+)
 from scripts.epg_v2.runner import DownloadError
 from scripts.epg_v2.state import load_state
 from scripts.epg_v2.scheduler import select_units
@@ -73,6 +76,49 @@ def inspect_guide(workspace, targets):
             for rule in RULES
         }
     }
+
+
+def attempted_ids(workspace):
+    state = load_state(workspace / "state.json")
+
+    return {
+        unit
+        for unit, entry in state["units"].items()
+        if entry["last_attempt"] is not None
+    }
+
+
+def current_channel_ids(workspace, now):
+    with gzip.open(
+        workspace / "guide.xml.gz", "rb"
+    ) as stream:
+        report = analyze(stream, now)
+
+    return {
+        cid
+        for cid, entry in report["channels"].items()
+        if entry["has_current_schedule"]
+    }
+
+
+def check_continuity(
+    previous_units,
+    current_units,
+    previous_channels,
+    current_channels
+):
+    lost_units = previous_units - current_units
+    lost_channels = previous_channels - current_channels
+
+    if lost_units:
+        raise ValueError(
+            f"Historical state regression: {sorted(lost_units)}"
+        )
+
+    if lost_channels:
+        raise ValueError(
+            f"Current coverage regression: {sorted(lost_channels)}"
+        )
 
 
 def main(mode):
@@ -219,10 +265,61 @@ def main(mode):
         if not coverage["current_channels"]:
             raise ValueError("No current EPG schedules")
 
+        comparison_time = int(time.time())
+
+        check_continuity(
+            attempted_ids(baseline),
+            attempted_ids(workspace),
+            current_channel_ids(baseline, comparison_time),
+            current_channel_ids(workspace, comparison_time)
+        )
+
+        print("HISTORICAL STATE CONTINUITY PASSED")
+        print("CURRENT COVERAGE CONTINUITY PASSED")
         print("PRE-COMMIT VALIDATION PASSED")
 
     with tempfile.TemporaryDirectory() as temporary:
         workspace = Path(temporary) / "workspace"
+        baseline = Path(temporary) / "baseline"
+
+        restored_baseline = manager.restore_latest(
+            baseline
+        )
+
+        if restored_baseline is None:
+            raise RuntimeError("Recovered snapshot unavailable")
+
+        expected_context = hashlib.sha256(
+            f"{matching_context(ids, RULES)}:{revision}"
+            .encode()
+        ).hexdigest()
+
+        stored_context = json.loads(
+            (baseline / "context.json").read_text()
+        )["matching_context"]
+
+        if stored_context != expected_context:
+            raise RuntimeError(
+                "Cache context mismatch before refresh"
+            )
+
+        previous_attempted = attempted_ids(baseline)
+
+        if len(previous_attempted) < 20:
+            raise RuntimeError(
+                "Recovered historical state missing"
+            )
+
+        print("=== RECOVERED BASELINE ===")
+        print("Previously attempted units:", len(previous_attempted))
+        print(
+            "Current channels:",
+            len(current_channel_ids(
+                baseline, int(time.time())
+            ))
+        )
+
+        print("RECOVERED BASELINE VERIFIED")
 
         started = time.monotonic()
 
