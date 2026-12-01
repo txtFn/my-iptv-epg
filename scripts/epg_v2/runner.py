@@ -189,8 +189,12 @@ def run_batch(
     limit=300,
     aliases=(),
     clock=time.time,
-    monotonic=time.monotonic
+    monotonic=time.monotonic,
+    playlist_ids=None
 ):
+    if playlist_ids is not None:
+        playlist_ids = set(playlist_ids)
+
     deadline = monotonic() + budget_seconds
 
     selection = plan(
@@ -298,7 +302,8 @@ def run_batch(
                 candidate,
                 int(clock()),
                 state_path,
-                aliases
+                aliases,
+                playlist_ids=playlist_ids
             )
 
             results.append({

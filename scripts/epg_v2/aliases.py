@@ -93,3 +93,27 @@ class AliasMatcher:
         return self.resolve(
             self.emitted.get((site, source_id))
         )
+
+
+# Verified broadcast mappings.
+# Explicit opt-in; not enabled in APPROVED_ALIASES.
+PRIORITY_CHANNEL_ALIASES = (
+    AliasRule(
+        "singtel.com",
+        "5226",
+        "CartoonNetworkAsia.sg@SD",
+        "CartoonNetworkAsia.sg@HD"
+    ),
+    AliasRule(
+        "starhubtvplus.com",
+        "753cf54a-a4a2-4723-8709-c8ce14ec8254",
+        "CartoonNetworkAsia.sg@SD",
+        "CartoonNetworkAsia.sg@HD"
+    ),
+    AliasRule(
+        "tvinsider.com",
+        "metv-toons",
+        "metv-toons",
+        "MeTVToons.us@SD"
+    )
+)

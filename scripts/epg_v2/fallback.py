@@ -9,6 +9,7 @@ from pathlib import Path
 
 from scripts.epg_v2.freshness import analyze
 from scripts.epg_v2.inventory import make_matcher
+from scripts.epg_v2.aliases import AliasMatcher
 from scripts.epg_v2.pipeline import guide_path
 from scripts.epg_v2.protection import read_guide
 from scripts.epg_v2.publisher import publish, GuideTooLarge
@@ -29,10 +30,12 @@ def publish_with_fallback(
     ids,
     output,
     now,
-    horizons=(48, 24, 12, 6)
+    horizons=(48, 24, 12, 6),
+    aliases=()
 ):
     ids = set(ids)
     match = make_matcher(ids)
+    alias_matcher = AliasMatcher(ids, aliases)
 
     stats = Counter()
     live_current = set()
@@ -58,7 +61,12 @@ def publish_with_fallback(
                 report = analyze(stream, now)
 
             for cid, info in report["channels"].items():
-                target = match(cid)
+                target = (
+                    match(cid)
+                    or alias_matcher.match_emitted(
+                        metadata["site"], cid
+                    )
+                )
 
                 if (
                     target
@@ -85,6 +93,10 @@ def publish_with_fallback(
 
             if metadata is None:
                 stats["obsolete_units"] += 1
+                continue
+
+            if metadata["site"] == "tvinsider.com":
+                stats["legacy_timezone_unverified"] += 1
                 continue
 
             expected_name = (
@@ -179,7 +191,8 @@ def publish_with_fallback(
                     ids,
                     output,
                     now,
-                    hours=hours
+                    hours=hours,
+                    aliases=aliases
                 )
 
                 return {

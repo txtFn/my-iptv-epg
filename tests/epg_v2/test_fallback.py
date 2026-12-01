@@ -11,6 +11,10 @@ from scripts.epg_v2.fallback import (
     publish_with_fallback
 )
 from scripts.epg_v2.pipeline import guide_path
+from scripts.epg_v2.aliases import (
+    AliasRule, PRIORITY_CHANNEL_ALIASES,
+    APPROVED_ALIASES
+)
 
 
 class FallbackTests(unittest.TestCase):
@@ -85,7 +89,7 @@ class FallbackTests(unittest.TestCase):
 
         return path
 
-    def build(self, ids=None):
+    def build(self, ids=None, aliases=()):
         return publish_with_fallback(
             self.inventory,
             self.live,
@@ -93,7 +97,8 @@ class FallbackTests(unittest.TestCase):
             self.provenance,
             ids or {"a"},
             self.output,
-            self.now
+            self.now,
+            aliases=aliases
         )
 
     def titles(self):
@@ -221,6 +226,71 @@ class FallbackTests(unittest.TestCase):
         self.provenance[self.unit][
             "successful_v2_refresh"
         ] = True
+
+        with self.assertRaises(ValueError):
+            self.build()
+
+
+    def test_priority_profile_is_opt_in(self):
+        self.assertEqual(len(PRIORITY_CHANNEL_ALIASES), 3)
+        self.assertEqual(APPROVED_ALIASES, ())
+
+    def test_live_alias_priority(self):
+        rules = (
+            AliasRule(
+                "example.com", "station",
+                "raw-a", "a"
+            ),
+        )
+
+        self.guide(
+            self.live,
+            [("raw-a", -60, 1800, "Live alias")]
+        )
+
+        self.guide(
+            self.legacy,
+            [("a", -60, 7200, "Legacy")]
+        )
+
+        self.build(aliases=rules)
+
+        self.assertEqual(
+            self.titles(), {"a": "Live alias"}
+        )
+
+    def test_legacy_alias_not_activated(self):
+        rules = (
+            AliasRule(
+                "example.com", "station",
+                "raw-a", "a"
+            ),
+        )
+
+        self.guide(
+            self.legacy,
+            [("raw-a", -60, 3600, "Old alias")]
+        )
+
+        with self.assertRaises(ValueError):
+            self.build(aliases=rules)
+
+    def test_old_tvinsider_cache_rejected(self):
+        self.unit = "tvinsider.com@0"
+        self.metadata["site"] = "tvinsider.com"
+
+        self.inventory = {
+            self.unit: self.metadata
+        }
+
+        self.guide(
+            self.legacy,
+            [("a", -60, 3600, "Old schedule")]
+        )
+
+        self.provenance[self.unit]["source"] = (
+            "tvinsider.com__0.xml"
+        )
 
         with self.assertRaises(ValueError):
             self.build()

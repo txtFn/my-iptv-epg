@@ -85,12 +85,18 @@ def plan(state, inventory, cache_dir, now, limit=300):
 
 
 def measure_coverage(
-    report, metadata, now, aliases=()
+    report, metadata, now, aliases=(),
+    playlist_ids=None
 ):
     expected = set(metadata["matched_ids"])
 
-    match = make_matcher(expected)
-    alias_matcher = AliasMatcher(expected, aliases)
+    global_ids = (
+        expected if playlist_ids is None
+        else set(playlist_ids)
+    )
+
+    match = make_matcher(global_ids)
+    alias_matcher = AliasMatcher(global_ids, aliases)
 
     coverage = {}
 
@@ -108,7 +114,7 @@ def measure_coverage(
                 metadata["site"], cid
             )
 
-        if target:
+        if target in expected:
             coverage[target] = max(
                 coverage.get(target, now),
                 entry["coverage_until"]
@@ -145,7 +151,8 @@ def apply_candidate(
     candidate,
     now,
     state_path,
-    aliases=()
+    aliases=(),
+    playlist_ids=None
 ):
     metadata = inventory[unit]
     entry = state["units"][unit]
@@ -175,7 +182,8 @@ def apply_candidate(
         freshness = analyze(stream, now)
 
     coverage, missing = measure_coverage(
-        freshness, metadata, now, aliases
+        freshness, metadata, now, aliases,
+        playlist_ids=playlist_ids
     )
 
     partial = (
