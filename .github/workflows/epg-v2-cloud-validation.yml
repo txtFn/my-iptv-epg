@@ -1,0 +1,61 @@
+name: EPG V2 Cloud Persistence Validation
+
+on:
+  push:
+    branches:
+      - feature/rolling-epg-refresh-v2
+    paths:
+      - '.github/workflows/epg-v2-cloud-validation.yml'
+      - 'scripts/epg_v2/**'
+
+permissions:
+  contents: read
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Create synthetic workspace
+        run: |
+          python -B -m scripts.epg_v2.cloud_validation \
+            seed cloud-workspace
+
+      - name: Upload synthetic workspace
+        uses: actions/upload-artifact@v4
+        with:
+          name: epg-v2-cloud-workspace
+          path: cloud-workspace/
+          retention-days: 3
+          if-no-files-found: error
+          overwrite: true
+
+  resume:
+    needs: seed
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore synthetic workspace
+        uses: actions/download-artifact@v5
+        with:
+          name: epg-v2-cloud-workspace
+          path: cloud-workspace
+
+      - name: Validate restored refresh state
+        run: |
+          python -B -m scripts.epg_v2.cloud_validation \
+            resume cloud-workspace
