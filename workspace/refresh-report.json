@@ -1,0 +1,38 @@
+{
+  "cache_revision": "cloud-fixture-v1",
+  "matching_context_changed": true,
+  "playlist_ids": 1,
+  "publication": {
+    "fallback": {
+      "live_files": 1
+    },
+    "live_current_channels": 1,
+    "publication": {
+      "cache_files": 1,
+      "current_channels": 1,
+      "guide_hours": 48,
+      "gzip_bytes": 589,
+      "playlist_ids": 1,
+      "programmes": 48,
+      "published_channels": 1,
+      "xml_bytes": 7377
+    }
+  },
+  "publication_error": null,
+  "quarantined_units": [],
+  "refresh": {
+    "deferred": [],
+    "reset_units": [],
+    "results": [
+      {
+        "status": "success",
+        "unit": "example.com@0"
+      }
+    ],
+    "selected": [
+      "example.com@0"
+    ]
+  },
+  "relevant_units": 1,
+  "status": "published"
+}
