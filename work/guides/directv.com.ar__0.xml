@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261125">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261202">
 <channel id="120#AME2"><display-name>América TV (ARG)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/120.png"/></channel>
 <channel id="121#CAN7"><display-name>La TV Pública (ARG)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/121.png"/></channel>
 <channel id="122#CAN9"><display-name>Canal 9 (ARG)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/122.png"/></channel>
@@ -199,4 +199,44 @@
 <channel id="1528#HBOSHD"><display-name>HBO Signature HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/528.png"/></channel>
 <channel id="1534#HBOFHD"><display-name>HBO Family HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/534.png"/></channel>
 <channel id="1535#TMIAHD"><display-name>Tierra Mia HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/1266.png"/></channel>
+<programme start="20261203233000 +0000" stop="20261204040000 +0000" channel="1312#DISNHD"><title lang="es">La cita, la cena y el primate</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204040000 +0000" stop="20261204060000 +0000" channel="1312#DISNHD"><title lang="es">Entrenando a Dae; Jovencitos y dragones</title></programme>
+<programme start="20261204060000 +0000" stop="20261204090400 +0000" channel="1312#DISNHD"><title lang="es">Taxi a la riqueza</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204090400 +0000" stop="20261204093400 +0000" channel="1312#DISNHD"><title lang="es">Los malos momentos de antaño; Datos sobre la mantis</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204093400 +0000" stop="20261204100000 +0000" channel="1312#DISNHD"><title lang="es">Baile en mis pantalones</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204100000 +0000" stop="20261204102400 +0000" channel="1312#DISNHD"><title lang="es">Claro como el cristal; El modo difícil</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204102400 +0000" stop="20261204105100 +0000" channel="1312#DISNHD"><title lang="es">Doofenclaus and the Curse of the Pirate Santa</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204105100 +0000" stop="20261204110500 +0000" channel="1312#DISNHD"><title lang="es">The Haberdasher</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204110500 +0000" stop="20261204113000 +0000" channel="1312#DISNHD"><title lang="es">La Leyenda del Monstruo del Lago</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204113000 +0000" stop="20261204115800 +0000" channel="1312#DISNHD"><title lang="es">Problemas en el agua; La cabra de Tilly</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204115800 +0000" stop="20261204122600 +0000" channel="1312#DISNHD"><title lang="es">Entregas especial / Papá está perdido</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204122600 +0000" stop="20261204125700 +0000" channel="1312#DISNHD"><title lang="es">El Toro de Piedra</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204125700 +0000" stop="20261204132800 +0000" channel="1312#DISNHD"><title lang="es">La Regla</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204132800 +0000" stop="20261204135800 +0000" channel="1312#DISNHD"><title lang="es">El señor x; El cumpleaños de Sprig</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204135800 +0000" stop="20261204142700 +0000" channel="1312#DISNHD"><title lang="es">Si la vida te da limones / ¡Auto-AYUDA!</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204142700 +0000" stop="20261204145900 +0000" channel="1312#DISNHD"><title lang="es">Cuando Bucky conoció a Barky; Entre más lo entierres, menos sentirás</title></programme>
+<programme start="20261204145900 +0000" stop="20261204153000 +0000" channel="1312#DISNHD"><title lang="es">Phineas y Ferb</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204153000 +0000" stop="20261204155900 +0000" channel="1312#DISNHD"><title lang="es">Manageman</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204155900 +0000" stop="20261204162500 +0000" channel="1312#DISNHD"><title lang="es">A cantar</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204162500 +0000" stop="20261204165100 +0000" channel="1312#DISNHD"><title lang="es">La mamá de Lily</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204165100 +0000" stop="20261204171700 +0000" channel="1312#DISNHD"><title lang="es">Campamento Kikiwaka</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204171700 +0000" stop="20261204172900 +0000" channel="1312#DISNHD"><title lang="es">Out Of Toon</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204172900 +0000" stop="20261204180000 +0000" channel="1312#DISNHD"><title lang="es">Solo vibras mortales</title></programme>
+<programme start="20261204180000 +0000" stop="20261204182900 +0000" channel="1312#DISNHD"><title lang="es">Hoy tienes cabello, mañana quién sabe</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204182900 +0000" stop="20261204185900 +0000" channel="1312#DISNHD"><title lang="es">No Thank You; Love Ed</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204185900 +0000" stop="20261204192800 +0000" channel="1312#DISNHD"><title lang="es">La invasión de los Buckys / La cena</title></programme>
+<programme start="20261204192800 +0000" stop="20261204195900 +0000" channel="1312#DISNHD"><title lang="es">Dipper vs. Hombría</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204195900 +0000" stop="20261204203000 +0000" channel="1312#DISNHD"><title lang="es">Visita al veterinario; Más que un pasante</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261204203000 +0000" stop="20261204203300 +0000" channel="1312#DISNHD"><title lang="es">The smile</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204203300 +0000" stop="20261204210000 +0000" channel="1312#DISNHD"><title lang="es">Marinette Dupain-Cheng</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204210000 +0000" stop="20261204212600 +0000" channel="1312#DISNHD"><title lang="es">Grillo Versus; La papa azul</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204212600 +0000" stop="20261204212700 +0000" channel="1312#DISNHD"><title lang="es">Lotus Daatura</title></programme>
+<programme start="20261204212700 +0000" stop="20261204215700 +0000" channel="1312#DISNHD"><title lang="es">The Sum of Its Parts</title><rating system="MPA"><value>TVY7</value></rating></programme>
+<programme start="20261204215700 +0000" stop="20261204233500 +0000" channel="1312#DISNHD"><title lang="es">Camp Rock 3</title></programme>
+<programme start="20261204233500 +0000" stop="20261205010700 +0000" channel="1312#DISNHD"><title lang="es">ZOMBIES 4: El origen de los vampiros</title></programme>
+<programme start="20261205010700 +0000" stop="20261205013000 +0000" channel="1312#DISNHD"><title lang="es">La venta loca de diez minutos</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261205013000 +0000" stop="20261205015900 +0000" channel="1312#DISNHD"><title lang="es">Cómo tratamos a una visita inesperada</title></programme>
+<programme start="20261205015900 +0000" stop="20261205022700 +0000" channel="1312#DISNHD"><title lang="es">Yes, Lies and Tower Escape</title><rating system="MPA"><value>TVG</value></rating></programme>
+<programme start="20261205022700 +0000" stop="20261205025500 +0000" channel="1312#DISNHD"><title lang="es">First Parents Day</title></programme>
+<programme start="20261205025500 +0000" stop="20261205032000 +0000" channel="1312#DISNHD"><title lang="es">Salida de pesca en familia; Bazar bizarro</title><rating system="MPA"><value>TVY7</value></rating></programme>
 </tv>
