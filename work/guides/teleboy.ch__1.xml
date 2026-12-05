@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261127">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261205">
 <channel id="RaiStoria.it@SD"><display-name>Rai Storia</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png"/></channel>
 <channel id="RaiYoyo.it@SD"><display-name>Rai Yoyo</display-name><icon src="https://i.imgur.com/9gCxiDy.png"/></channel>
 <channel id="rbbFernsehen.de@SD"><display-name>rbb Berlin</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png"/></channel>
@@ -79,7 +79,7 @@
 <channel id="Quest.uk@SD"><display-name>Quest</display-name><icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb6761.png"/></channel>
 <channel id="FoodNetwork.it@SD"><display-name>Food Network Italia HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png"/></channel>
 <channel id="MotorTrend.it@SD"><display-name>Motor Trend HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Motor_Trend_logo.svg/960px-Motor_Trend_logo.svg.png"/></channel>
-<channel id="WedoBigStories.ch@SD"><display-name>Wedo Big Stories</display-name><icon src="https://provider-static.plex.tv/epg/cms/production/49cf6309-0a4a-4d39-bdcc-fa48e4ef84a7/WEDOBIGSTORIES_LIGHTTHEME_-_Sorin_Stoian.png"/></channel>
+<channel id="WedoBigStories.ch@SD"><display-name>Wedo Big Stories</display-name></channel>
 <channel id="TOPSERIEN.de@HD"><display-name>Top Serien</display-name></channel>
 <channel id="Naruto.us@Germany"><display-name>Naruto</display-name><icon src="https://i.imgur.com/M8X3Kvc.png"/></channel>
 <channel id="TOPTRUECRIME.de@HD"><display-name>Top True Crime</display-name></channel>
