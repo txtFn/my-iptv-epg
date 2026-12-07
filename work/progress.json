@@ -1980,7 +1980,8 @@
     "content.astro.com.my@0",
     "freeview.co.uk@0",
     "horizon.tv@0",
-    "mncvision.id@0"
+    "mncvision.id@0",
+    "reportv.com.ar@0"
   ],
   "attempts": {
     "alexastream.kanal8.mk@0": 2,
@@ -2000,6 +2001,7 @@
   },
   "complete": false,
   "skipped": [
+    "alexastream.kanal8.mk@0",
     "dstv.com@0",
     "dstv.com@1",
     "dstv.com@10",
@@ -2015,6 +2017,7 @@
     "dstv.com@7",
     "dstv.com@8",
     "dstv.com@9",
+    "port.hu@0",
     "programtv.onet.pl@0",
     "programtv.onet.pl@1",
     "programtv.onet.pl@2"
@@ -2025,6 +2028,14 @@
       "done": 0
     },
     "programtv.onet.pl": {
+      "strikes": 2,
+      "done": 0
+    },
+    "alexastream.kanal8.mk": {
+      "strikes": 2,
+      "done": 0
+    },
+    "port.hu": {
       "strikes": 2,
       "done": 0
     }
