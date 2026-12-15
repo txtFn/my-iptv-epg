@@ -1986,7 +1986,7 @@
   "attempts": {
     "alexastream.kanal8.mk@0": 2,
     "dstv.com@0": 1,
-    "mncvision.id@0": 1,
+    "mncvision.id@0": 2,
     "port.hu@0": 1,
     "programtv.onet.pl@0": 1,
     "reportv.com.ar@0": 1,
@@ -1998,6 +1998,7 @@
   },
   "complete": false,
   "skipped": [
+    "alexastream.kanal8.mk@0",
     "dstv.com@0",
     "dstv.com@1",
     "dstv.com@10",
@@ -2023,6 +2024,10 @@
       "done": 0
     },
     "programtv.onet.pl": {
+      "strikes": 2,
+      "done": 0
+    },
+    "alexastream.kanal8.mk": {
       "strikes": 2,
       "done": 0
     }
