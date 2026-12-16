@@ -1981,7 +1981,8 @@
     "sat.tv@148",
     "sat.tv@149",
     "sat.tv@150",
-    "sat.tv@151"
+    "sat.tv@151",
+    "reportv.com.ar@0"
   ],
   "attempts": {
     "alexastream.kanal8.mk@0": 2,
@@ -2014,6 +2015,7 @@
     "dstv.com@7",
     "dstv.com@8",
     "dstv.com@9",
+    "port.hu@0",
     "programtv.onet.pl@0",
     "programtv.onet.pl@1",
     "programtv.onet.pl@2"
@@ -2028,6 +2030,10 @@
       "done": 0
     },
     "alexastream.kanal8.mk": {
+      "strikes": 2,
+      "done": 0
+    },
+    "port.hu": {
       "strikes": 2,
       "done": 0
     }
