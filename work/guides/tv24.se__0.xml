@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261210">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261218">
 <channel id="DR1.dk@SD"><display-name>DR1</display-name><icon src="https://i.imgur.com/OETzsOI.png"/></channel>
 <channel id="DR2.dk@SD"><display-name>DR2</display-name><icon src="https://i.imgur.com/7bYtukP.png"/></channel>
 <channel id="Kanal4.dk@SD"><display-name>Kanal 4</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Kanal_4_Logo_2024.svg/960px-Kanal_4_Logo_2024.svg.png"/></channel>
@@ -41,7 +41,7 @@
 <channel id="SkyHistory2.uk@SD"><display-name>Sky History 2 HD</display-name><icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1879.png"/></channel>
 <channel id="SkyNews.uk@SD"><display-name>Sky News</display-name><icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png"/></channel>
 <channel id="StingrayDJAZZ.ca@SD"><display-name>Djazz HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png"/></channel>
-<channel id="TravelChannelEMEA.uk@SD"><display-name>Travel Channel</display-name></channel>
+<channel id="TravelChannelEMEA.uk@SD"><display-name>Travel Channel</display-name><icon src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail"/></channel>
 <channel id="24Horas.es@SD"><display-name>Canal 24H</display-name><icon src="https://i.ibb.co/21sXZ3GT/24h.png"/></channel>
 <channel id="LasEstrellasEuropa.mx@SD"><display-name>Las Estrellas</display-name><icon src="https://i.imgur.com/g5ShxZ7.png"/></channel>
 <channel id="TVEInternacionalEuropeAsia.es@SD"><display-name>TVE Internacional</display-name></channel>
