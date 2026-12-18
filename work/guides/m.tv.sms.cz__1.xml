@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261211">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261218">
 <channel id="Current+time"><display-name>Current time</display-name></channel>
 <channel id="Dacha"><display-name>Dacha</display-name></channel>
 <channel id="Dance+Radio"><display-name>Dance Radio</display-name></channel>
@@ -152,7 +152,7 @@
 <channel id="Gulli"><display-name>Gulli</display-name></channel>
 <channel id="Gulli+Girl"><display-name>Gulli Girl</display-name></channel>
 <channel id="HirTV.hu@SD"><display-name>Hr TV</display-name><icon src="https://i.imgur.com/xmIUDRN.png"/></channel>
-<channel id="HAHATV.sk@SD"><display-name>HaHa TV</display-name></channel>
+<channel id="HAHATV.sk@SD"><display-name>HaHa TV</display-name><icon src="https://web02.antik.sk/assets/img/channels/b4297a00f6ff2fcb10b7274078550272.svg"/></channel>
 <channel id="Happy+Radio"><display-name>Happy Radio</display-name></channel>
 <channel id="HBOCentralEurope.hu@HD"><display-name>HBO</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"/></channel>
 <channel id="HBO2CentralEurope.hu@HD"><display-name>HBO2</display-name><icon src="https://i.imgur.com/JiWBsLQ.png"/></channel>
