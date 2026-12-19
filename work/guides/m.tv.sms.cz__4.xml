@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261212">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261219">
 <channel id="TVSLO2.si@SD"><display-name>Slovenija 2</display-name><icon src="https://i.imgur.com/OPlzjjv.png"/></channel>
 <channel id="Slovenija+3"><display-name>Slovenija 3</display-name></channel>
 <channel id="Viasat2.hu@SD"><display-name>Sony Max</display-name><icon src="https://i.imgur.com/lEAhKPa.png"/></channel>
@@ -88,7 +88,7 @@
 <channel id="Toon+Kids+%28hr%29"><display-name>Toon Kids (hr)</display-name></channel>
 <channel id="Top+Kids+%28pl%29"><display-name>Top Kids (pl)</display-name></channel>
 <channel id="TraceSportStars.fr@HD"><display-name>Trace Sports</display-name><icon src="https://i.imgur.com/FabFP5A.png"/></channel>
-<channel id="TravelChannelEMEA.uk@SD"><display-name>Travel Channel</display-name></channel>
+<channel id="TravelChannelEMEA.uk@SD"><display-name>Travel Channel</display-name><icon src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail"/></channel>
 <channel id="Travelxp+4K"><display-name>Travelxp 4K</display-name></channel>
 <channel id="Travelxp.in@SD"><display-name>Travelxp HD</display-name><icon src="https://i.imgur.com/HUWEnc5.png"/></channel>
 <channel id="Trend+TV"><display-name>Trend TV</display-name></channel>
