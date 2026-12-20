@@ -2005,7 +2005,7 @@
     "programtv.onet.pl@1": 1,
     "nzxmltv.com@2": 1
   },
-  "complete": false,
+  "complete": true,
   "skipped": [
     "alexastream.kanal8.mk@0",
     "dstv.com@0",
@@ -2027,7 +2027,8 @@
     "programtv.onet.pl@0",
     "programtv.onet.pl@1",
     "programtv.onet.pl@2",
-    "riahstudio.github.io@0"
+    "riahstudio.github.io@0",
+    "tcm.com@0"
   ],
   "skipped_sites": {
     "dstv.com": {
@@ -2049,6 +2050,11 @@
     "riahstudio.github.io": {
       "strikes": 2,
       "done": 0
+    },
+    "tcm.com": {
+      "strikes": 2,
+      "done": 0
     }
-  }
+  },
+  "completed_at": "2026-12-20T01:00:57.229187+00:00"
 }
