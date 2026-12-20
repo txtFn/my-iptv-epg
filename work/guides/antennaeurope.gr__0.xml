@@ -1,48 +1,47 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261217">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261220">
 <channel id="ANT1Europe.gr@SD"><display-name>ANT1 Europe</display-name><icon src="https://i.imgur.com/DTfwJGM.png"/></channel>
-<programme start="20261217040000 +0000" stop="20261217075000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
-<programme start="20261217075000 +0000" stop="20261217110000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261217110000 +0000" stop="20261217120000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261217120000 +0000" stop="20261217143000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
-<programme start="20261217143000 +0000" stop="20261217153000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261217153000 +0000" stop="20261217164500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261217164500 +0000" stop="20261217180000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261217180000 +0000" stop="20261217193000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261217193000 +0000" stop="20261217214500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
-<programme start="20261217214500 +0000" stop="20261217224500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261217224500 +0000" stop="20261218000000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261218040000 +0000" stop="20261218075000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
-<programme start="20261218075000 +0000" stop="20261218110000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261218120000 +0000" stop="20261218143000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
-<programme start="20261218143000 +0000" stop="20261218153000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261218153000 +0000" stop="20261218164500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261218164500 +0000" stop="20261218180000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261218190000 +0000" stop="20261218211500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
-<programme start="20261218211500 +0000" stop="20261218230000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">THE 2NIGHT SHOW - BEST OF</title></programme>
-<programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261219000000 +0000" stop="20261219004500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261219004500 +0000" stop="20261219013000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261219060000 +0000" stop="20261219064500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">5 X 5</title></programme>
-<programme start="20261219064500 +0000" stop="20261219075000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΘΑ ΒΡΕΙΣ ΤΟ ΔΑΣΚΑΛΟ ΣΟΥ</title></programme>
-<programme start="20261219075000 +0000" stop="20261219110000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">FOR YOU</title></programme>
-<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΑ ΝΕΑ ΤΟΥ ΑΝΤΕΝΝΑ ΚΥΠΡΟΥ</title></programme>
-<programme start="20261219130000 +0000" stop="20261219134500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANTENNA EUROPE TOP 10</title></programme>
-<programme start="20261219134500 +0000" stop="20261219151500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
-<programme start="20261219151500 +0000" stop="20261219160000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΕΤΑ ΤΗ ΦΡΙΤΕΖΑ</title></programme>
-<programme start="20261219160000 +0000" stop="20261219164500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΥΓΕΙΑ ΠΑΝΩ ΑΠ’ ΟΛΑ</title></programme>
-<programme start="20261219164500 +0000" stop="20261219180000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261219190000 +0000" stop="20261219203000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">THE ROADSHOW</title></programme>
-<programme start="20261219203000 +0000" stop="20261219223000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
-<programme start="20261219223000 +0000" stop="20261219231500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΕΤΑ ΤΗ ΦΡΙΤΕΖΑ</title></programme>
-<programme start="20261219231500 +0000" stop="20261220003000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
-<programme start="20261220003000 +0000" stop="20261220011500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">5 X 5</title></programme>
-<programme start="20261220011500 +0000" stop="20261220014500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">FOR YOU</title></programme>
+<programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261220060000 +0000" stop="20261220064500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">5 X 5</title></programme>
+<programme start="20261220064500 +0000" stop="20261220075000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΘΑ ΒΡΕΙΣ ΤΟ ΔΑΣΚΑΛΟ ΣΟΥ</title></programme>
+<programme start="20261220075000 +0000" stop="20261220110000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">FOR YOU</title></programme>
+<programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261220113000 +0000" stop="20261220130000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΗΛΙΟΣ</title></programme>
+<programme start="20261220130000 +0000" stop="20261220134500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">NON STOP MUSIC - GOLDEN EDITION</title></programme>
+<programme start="20261220134500 +0000" stop="20261220151500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
+<programme start="20261220151500 +0000" stop="20261220160000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΕΤΑ ΤΗ ΦΡΙΤΕΖΑ</title></programme>
+<programme start="20261220160000 +0000" stop="20261220164500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΥΓΕΙΑ ΠΑΝΩ ΑΠ’ ΟΛΑ</title></programme>
+<programme start="20261220164500 +0000" stop="20261220180000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261220190000 +0000" stop="20261220203000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">THE ROADSHOW</title></programme>
+<programme start="20261220203000 +0000" stop="20261220223000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
+<programme start="20261220223000 +0000" stop="20261220231500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΕΤΑ ΤΗ ΦΡΙΤΕΖΑ</title></programme>
+<programme start="20261220231500 +0000" stop="20261221003000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
+<programme start="20261221003000 +0000" stop="20261221011500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">5 X 5</title></programme>
+<programme start="20261221011500 +0000" stop="20261221014500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">FOR YOU</title></programme>
+<programme start="20261221040000 +0000" stop="20261221075000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261221075000 +0000" stop="20261221110000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261221120000 +0000" stop="20261221143000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261221143000 +0000" stop="20261221153000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261221153000 +0000" stop="20261221164500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
+<programme start="20261221164500 +0000" stop="20261221180000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261221190000 +0000" stop="20261221213000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">EXTREME MAKEOVER HOME EDITION</title></programme>
+<programme start="20261221213000 +0000" stop="20261222000000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
+<programme start="20261222000000 +0000" stop="20261222004500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261222004500 +0000" stop="20261222013000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261222013000 +0000" stop="20261222020000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261222040000 +0000" stop="20261222075000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261222075000 +0000" stop="20261222110000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261222120000 +0000" stop="20261222143000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261222143000 +0000" stop="20261222153000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261222153000 +0000" stop="20261222164500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
+<programme start="20261222164500 +0000" stop="20261222180000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261222190000 +0000" stop="20261222213000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">MOMENTS</title></programme>
+<programme start="20261222213000 +0000" stop="20261223000000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
+<programme start="20261223000000 +0000" stop="20261223004500 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261223004500 +0000" stop="20261223013000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="ANT1Europe.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
 </tv>
