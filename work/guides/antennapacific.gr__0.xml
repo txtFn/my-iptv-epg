@@ -1,54 +1,53 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261217">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261220">
 <channel id="ANT1Pacific.gr@SD"><display-name>ANT1 PACIFIC</display-name><icon src="https://i.imgur.com/IssYNSL.png"/></channel>
-<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261217060000 +0000" stop="20261217064500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
-<programme start="20261217064500 +0000" stop="20261217073000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261217073000 +0000" stop="20261217100000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261217100000 +0000" stop="20261217105000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
-<programme start="20261217105000 +0000" stop="20261217130000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
-<programme start="20261217130000 +0000" stop="20261217164500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
-<programme start="20261217164500 +0000" stop="20261217174500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261217174500 +0000" stop="20261217184500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
-<programme start="20261217184500 +0000" stop="20261217210000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ</title></programme>
-<programme start="20261217210000 +0000" stop="20261217213000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261217213000 +0000" stop="20261218000000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΝΥΧΤΑ ΑΠΟΚΑΛΥΨΕΩΝ</title></programme>
-<programme start="20261218000000 +0000" stop="20261218005000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
-<programme start="20261218005000 +0000" stop="20261218014500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261218014500 +0000" stop="20261218030000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261218030000 +0000" stop="20261218033000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
-<programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261218060000 +0000" stop="20261218064500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
-<programme start="20261218064500 +0000" stop="20261218073000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261218073000 +0000" stop="20261218100000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261218100000 +0000" stop="20261218105000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
-<programme start="20261218105000 +0000" stop="20261218130000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
-<programme start="20261218130000 +0000" stop="20261218164500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
-<programme start="20261218164500 +0000" stop="20261218174500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261218174500 +0000" stop="20261218184500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
-<programme start="20261218184500 +0000" stop="20261218200000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ</title></programme>
-<programme start="20261218200000 +0000" stop="20261218203000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261218203000 +0000" stop="20261218213000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
-<programme start="20261218213000 +0000" stop="20261219000000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261219000000 +0000" stop="20261219005000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
-<programme start="20261219005000 +0000" stop="20261219014500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261219014500 +0000" stop="20261219030000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
-<programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261219060000 +0000" stop="20261219064500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
-<programme start="20261219064500 +0000" stop="20261219073000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261219073000 +0000" stop="20261219100000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261219100000 +0000" stop="20261219104500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΡΟΥΚ ΖΟΥΚ</title></programme>
-<programme start="20261219104500 +0000" stop="20261219114500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΑ ΝΕΑ ΤΟΥ ΑΝΤΕΝΝΑ ΚΥΠΡΟΥ</title></programme>
-<programme start="20261219114500 +0000" stop="20261219123000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΥΓΕΙΑ ΠΑΝΩ ΑΠ’ ΟΛΑ</title></programme>
-<programme start="20261219123000 +0000" stop="20261219131500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANTENNA PACIFIC TOP 10</title></programme>
-<programme start="20261219131500 +0000" stop="20261219141500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">5 X 5</title></programme>
-<programme start="20261219141500 +0000" stop="20261219160000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261219160000 +0000" stop="20261219165000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
-<programme start="20261219165000 +0000" stop="20261219200000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">FOR YOU</title></programme>
-<programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261219203000 +0000" stop="20261219223000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">THE 2NIGHT SHOW</title></programme>
-<programme start="20261219223000 +0000" stop="20261220003000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΝΤΕΡΤΙ</title></programme>
-<programme start="20261220003000 +0000" stop="20261220014500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
-<programme start="20261220014500 +0000" stop="20261220030000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
-<programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">SUPER LEAGUE : ΚΗΦΙΣΙΑ - ΑΤΡΟΜΗΤΟΣ</title></programme>
+<programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261220060000 +0000" stop="20261220074500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">SUPER LEAGUE : ΚΗΦΙΣΙΑ - ΑΤΡΟΜΗΤΟΣ</title></programme>
+<programme start="20261220074500 +0000" stop="20261220083000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261220083000 +0000" stop="20261220100000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title></programme>
+<programme start="20261220100000 +0000" stop="20261220104500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΡΟΥΚ ΖΟΥΚ</title></programme>
+<programme start="20261220104500 +0000" stop="20261220114500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΕΚΕΙΝΕΣ ΚΙ ΕΓΩ</title></programme>
+<programme start="20261220114500 +0000" stop="20261220123000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΥΓΕΙΑ ΠΑΝΩ ΑΠ’ ΟΛΑ</title></programme>
+<programme start="20261220123000 +0000" stop="20261220131500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">NON STOP MUSIC - GOLDEN EDITION</title></programme>
+<programme start="20261220131500 +0000" stop="20261220141500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">5 X 5</title></programme>
+<programme start="20261220141500 +0000" stop="20261220153000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
+<programme start="20261220153000 +0000" stop="20261220165000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">THE ROADSHOW</title></programme>
+<programme start="20261220165000 +0000" stop="20261220200000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">FOR YOU</title></programme>
+<programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261220203000 +0000" stop="20261220223000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">THE 2NIGHT SHOW</title></programme>
+<programme start="20261220223000 +0000" stop="20261221003000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ</title></programme>
+<programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
+<programme start="20261221013000 +0000" stop="20261221033000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">SUPER LEAGUE : ΟΦΗ - ΚΑΛΑΜΑΤΑ</title></programme>
+<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">THE ROADSHOW</title></programme>
+<programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS-ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261221060000 +0000" stop="20261221074500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">SUPER LEAGUE : ΟΦΗ - ΚΑΛΑΜΑΤΑ</title></programme>
+<programme start="20261221074500 +0000" stop="20261221083000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261221083000 +0000" stop="20261221100000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΩΝΣΤΑΝΤΙΝΟΥ ΚΑΙ ΕΛΕΝΗΣ</title></programme>
+<programme start="20261221100000 +0000" stop="20261221105000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
+<programme start="20261221105000 +0000" stop="20261221130000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261221130000 +0000" stop="20261221164500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261221164500 +0000" stop="20261221174500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
+<programme start="20261221174500 +0000" stop="20261221184500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
+<programme start="20261221184500 +0000" stop="20261221200000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΝΤΕΡΤΙ</title></programme>
+<programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261221203000 +0000" stop="20261221221500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">GREEK BASKET LEAGUE:ΠΑΝΑΘΗΝΑΙΚΟΣAKTOΡ-ΔΟΞΑ ΛΕΥΚΑΔΑ</title></programme>
+<programme start="20261221221500 +0000" stop="20261222005000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261222005000 +0000" stop="20261222014500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261222014500 +0000" stop="20261222030000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261222030000 +0000" stop="20261222033000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261222060000 +0000" stop="20261222064500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΟΙ ΣΥΜΜΑΘΗΤΕΣ</title></programme>
+<programme start="20261222064500 +0000" stop="20261222073000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261222073000 +0000" stop="20261222100000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261222100000 +0000" stop="20261222105000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
+<programme start="20261222105000 +0000" stop="20261222130000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261222130000 +0000" stop="20261222164500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261222164500 +0000" stop="20261222173000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ</title></programme>
+<programme start="20261222173000 +0000" stop="20261222200000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">EXTREME MAKEOVER HOME EDITION</title></programme>
+<programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261222203000 +0000" stop="20261222213000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΓΙΔΕΥΜΕΝΟΙ</title></programme>
+<programme start="20261222213000 +0000" stop="20261223000000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261223000000 +0000" stop="20261223005000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
+<programme start="20261223005000 +0000" stop="20261223014500 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261223014500 +0000" stop="20261223030000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ANT1 NEWS - ΚΕΝΤΡΙΚΟ ΔΕΛΤΙΟ</title></programme>
+<programme start="20261223030000 +0000" stop="20261223033000 +0000" channel="ANT1Pacific.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
 </tv>
