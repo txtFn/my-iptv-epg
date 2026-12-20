@@ -1,67 +1,53 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261217">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261220">
 <channel id="DTV8.gy@SD"><display-name>DTV-8</display-name><icon src="https://i.imgur.com/A5r0aZA.png"/></channel>
-<programme start="20261217125500 +0000" stop="20261217130000 +0000" channel="DTV8.gy@SD"/>
-<programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="DTV8.gy@SD"><title lang="en">Morning News</title></programme>
-<programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="DTV8.gy@SD"><title lang="en">Live with Kelly and Mark</title></programme>
-<programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="DTV8.gy@SD"/>
-<programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="DTV8.gy@SD"><title lang="en">The View</title></programme>
-<programme start="20261217170000 +0000" stop="20261217173000 +0000" channel="DTV8.gy@SD"><title lang="en">News</title></programme>
-<programme start="20261217173000 +0000" stop="20261217183000 +0000" channel="DTV8.gy@SD"><title lang="en">The Young and the Restless</title></programme>
-<programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="DTV8.gy@SD"><title lang="en">The Bold and the Beautiful</title></programme>
-<programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="DTV8.gy@SD"><title lang="en">Beyond the Gates</title></programme>
-<programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="DTV8.gy@SD"><title lang="en">Let’s Make a Deal</title></programme>
-<programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="DTV8.gy@SD"><title lang="en">Early Edition:</title></programme>
-<programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="DTV8.gy@SD"/>
-<programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="DTV8.gy@SD"><title lang="en">Greetings and Announcements</title></programme>
-<programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="DTV8.gy@SD"><title lang="en">Death Announcements</title></programme>
-<programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="DTV8.gy@SD"><title lang="en">The Amazing Race Season Finale</title></programme>
-<programme start="20261218010000 +0000" stop="20261218040000 +0000" channel="DTV8.gy@SD"><title lang="en">DTV’s Christmas Spectacular</title></programme>
-<programme start="20261218040000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign Off</title></programme>
-<programme start="20261218125500 +0000" stop="20261218130000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign On</title></programme>
-<programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="DTV8.gy@SD"><title lang="en">Morning News</title></programme>
-<programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="DTV8.gy@SD"><title lang="en">Live with Kelly and Mark</title></programme>
-<programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="DTV8.gy@SD"><title lang="en">The Good Stuff</title></programme>
-<programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="DTV8.gy@SD"><title lang="en">The View</title></programme>
-<programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="DTV8.gy@SD"><title lang="en">News</title></programme>
-<programme start="20261218173000 +0000" stop="20261218183000 +0000" channel="DTV8.gy@SD"><title lang="en">The Young and the Restless</title></programme>
-<programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="DTV8.gy@SD"><title lang="en">The Bold and the Beautiful</title></programme>
-<programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="DTV8.gy@SD"><title lang="en">Beyond the Gates</title></programme>
-<programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="DTV8.gy@SD"><title lang="en">Let’s Make a Deal</title></programme>
-<programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="DTV8.gy@SD"><title lang="en">Early Edition:</title></programme>
-<programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="DTV8.gy@SD"><title lang="en">World News</title></programme>
-<programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="DTV8.gy@SD"><title lang="en">Greetings and Announcements</title></programme>
-<programme start="20261218233000 +0000" stop="20261219000000 +0000" channel="DTV8.gy@SD"><title lang="en">Death Announcements</title></programme>
-<programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="DTV8.gy@SD"><title lang="en">Jeopardy</title></programme>
-<programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="DTV8.gy@SD"><title lang="en">Wheel of Fortune</title></programme>
-<programme start="20261219010000 +0000" stop="20261219040000 +0000" channel="DTV8.gy@SD"><title lang="en">DTV’s Christmas Spectacular</title></programme>
-<programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign Off</title></programme>
-<programme start="20261219135500 +0000" stop="20261219140000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign On</title></programme>
-<programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="DTV8.gy@SD"><title lang="en">Pokemon</title></programme>
-<programme start="20261219143000 +0000" stop="20261219160000 +0000" channel="DTV8.gy@SD"><title lang="en">Star Wars The Clone Wars</title></programme>
-<programme start="20261219160000 +0000" stop="20261219173600 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: Miracle on 34th Street</title></programme>
-<programme start="20261219173600 +0000" stop="20261219190500 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: The Christmas Star</title></programme>
-<programme start="20261219190500 +0000" stop="20261219203000 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: The Ultimate Christmas Present</title></programme>
-<programme start="20261219203000 +0000" stop="20261219220000 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: A Dennis the Menace Christmas</title></programme>
-<programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="DTV8.gy@SD"><title lang="en">World News</title></programme>
-<programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="DTV8.gy@SD"><title lang="en">Greeting and Announcements</title></programme>
-<programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="DTV8.gy@SD"><title lang="en">Death Announcements</title></programme>
-<programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="DTV8.gy@SD"><title lang="en">Christmas Special</title></programme>
-<programme start="20261220010000 +0000" stop="20261220040000 +0000" channel="DTV8.gy@SD"><title lang="en">DTV’s Christmas Spectacular</title></programme>
-<programme start="20261220040000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign Off</title></programme>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
-<programme channel="DTV8.gy@SD"/>
+<programme start="20261220132500 +0000" stop="20261220133000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign On</title></programme>
+<programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="DTV8.gy@SD"><title lang="en">Sunday Mass</title></programme>
+<programme start="20261220140000 +0000" stop="20261220145200 +0000" channel="DTV8.gy@SD"><title lang="en">Pokemon</title></programme>
+<programme start="20261220145200 +0000" stop="20261220160000 +0000" channel="DTV8.gy@SD"><title lang="en">Star Wars The Clone Wars</title></programme>
+<programme start="20261220160000 +0000" stop="20261220173200 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: Ernest Saves Christmas</title></programme>
+<programme start="20261220173200 +0000" stop="20261220190000 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: Call Me Claus</title></programme>
+<programme start="20261220190000 +0000" stop="20261220202600 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: Samantha – An American Girl Holiday</title></programme>
+<programme start="20261220202600 +0000" stop="20261220220000 +0000" channel="DTV8.gy@SD"><title lang="en">Movie: Felicity – An American Girl Adventure</title></programme>
+<programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="DTV8.gy@SD"><title lang="en">World News</title></programme>
+<programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="DTV8.gy@SD"><title lang="en">Getting to Know Your Bible</title></programme>
+<programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="DTV8.gy@SD"><title lang="en">Greetings and Announcements</title></programme>
+<programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="DTV8.gy@SD"><title lang="en">Death Announcements</title></programme>
+<programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="DTV8.gy@SD"><title lang="en">Christmas Special</title></programme>
+<programme start="20261221010000 +0000" stop="20261221040000 +0000" channel="DTV8.gy@SD"><title lang="en">DTV’s Christmas Spectacular</title></programme>
+<programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign Off</title></programme>
+<programme start="20261221125500 +0000" stop="20261221130000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign On</title></programme>
+<programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="DTV8.gy@SD"><title lang="en">Morning News</title></programme>
+<programme start="20261221140000 +0000" stop="20261221163000 +0000" channel="DTV8.gy@SD"><title lang="en">Hindi Movie</title></programme>
+<programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="DTV8.gy@SD"><title lang="en">The View</title></programme>
+<programme start="20261221170000 +0000" stop="20261221173000 +0000" channel="DTV8.gy@SD"><title lang="en">News</title></programme>
+<programme start="20261221173000 +0000" stop="20261221183000 +0000" channel="DTV8.gy@SD"><title lang="en">The Young and the Restless</title></programme>
+<programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="DTV8.gy@SD"><title lang="en">The Bold and the Beautiful</title></programme>
+<programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="DTV8.gy@SD"><title lang="en">Beyond the Gates</title></programme>
+<programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="DTV8.gy@SD"><title lang="en">Let’s Make a Deal</title></programme>
+<programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="DTV8.gy@SD"><title lang="en">Early Edition:</title></programme>
+<programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="DTV8.gy@SD"><title lang="en">World News</title></programme>
+<programme start="20261221230000 +0000" stop="20261221233000 +0000" channel="DTV8.gy@SD"><title lang="en">Greetings and Announcements</title></programme>
+<programme start="20261221233000 +0000" stop="20261222000000 +0000" channel="DTV8.gy@SD"><title lang="en">Death Announcements</title></programme>
+<programme start="20261222000000 +0000" stop="20261222003000 +0000" channel="DTV8.gy@SD"><title lang="en">Jeopardy</title></programme>
+<programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="DTV8.gy@SD"><title lang="en">Wheel of Fortune</title></programme>
+<programme start="20261222010000 +0000" stop="20261222040000 +0000" channel="DTV8.gy@SD"><title lang="en">DTV’s Christmas Spectacular</title></programme>
+<programme start="20261222040000 +0000" stop="20261222043000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign Off</title></programme>
+<programme start="20261222125500 +0000" stop="20261222130000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign On</title></programme>
+<programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="DTV8.gy@SD"><title lang="en">Morning News</title></programme>
+<programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="DTV8.gy@SD"><title lang="en">Live with Kelly and Mark</title></programme>
+<programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="DTV8.gy@SD"><title lang="en">The Good Stuff</title></programme>
+<programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="DTV8.gy@SD"><title lang="en">The View</title></programme>
+<programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="DTV8.gy@SD"><title lang="en">News</title></programme>
+<programme start="20261222173000 +0000" stop="20261222183000 +0000" channel="DTV8.gy@SD"><title lang="en">The Young and the Restless</title></programme>
+<programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="DTV8.gy@SD"><title lang="en">The Bold and the Beautiful</title></programme>
+<programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="DTV8.gy@SD"><title lang="en">Beyond the Gates</title></programme>
+<programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="DTV8.gy@SD"><title lang="en">Let’s Make a Deal</title></programme>
+<programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="DTV8.gy@SD"><title lang="en">Early Edition:</title></programme>
+<programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="DTV8.gy@SD"><title lang="en">World News</title></programme>
+<programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="DTV8.gy@SD"><title lang="en">Greetings and Announcements</title></programme>
+<programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="DTV8.gy@SD"><title lang="en">Death Announcements</title></programme>
+<programme start="20261223000000 +0000" stop="20261223003000 +0000" channel="DTV8.gy@SD"><title lang="en">Jeopardy</title></programme>
+<programme start="20261223003000 +0000" stop="20261223010000 +0000" channel="DTV8.gy@SD"><title lang="en">Wheel of Fortune</title></programme>
+<programme start="20261223010000 +0000" stop="20261223040000 +0000" channel="DTV8.gy@SD"><title lang="en">DTV’s Christmas Spectacular</title></programme>
+<programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="DTV8.gy@SD"><title lang="en">Sign Off</title></programme>
 </tv>
