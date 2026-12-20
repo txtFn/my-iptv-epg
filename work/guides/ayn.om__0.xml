@@ -1,512 +1,512 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261217">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261220">
 <channel id="OmanTV.om"><display-name>قناة عمان العامة</display-name><icon src="https://i.imgur.com/rBftT9x.png"/></channel>
 <channel id="OmanSportsTV.om"><display-name>قناة عمان الرياضية</display-name><icon src="https://i.imgur.com/1omi7p8.png"/></channel>
 <channel id="OmanTVCultural.om"><display-name>قناة عمان الثقافية</display-name><icon src="https://i.imgur.com/b38wNPK.png"/></channel>
 <channel id="OmanTVMubashir.om"><display-name>قناة عمان مباشر</display-name><icon src="https://i.imgur.com/UkQTR5b.png"/></channel>
-<programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="OmanSportsTV.om"><title lang="ar">لا يوجد جدول</title></programme>
-<programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 61</title></programme>
-<programme start="20261216220000 +0000" stop="20261216234800 +0000" channel="OmanSportsTV.om"><title lang="ar">صحم × صور - كأس جلالة السلطان 2024 - 2025 - الدور التمهيدي</title></programme>
-<programme start="20261216234800 +0000" stop="20261217000500 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261217000500 +0000" stop="20261217021500 +0000" channel="OmanSportsTV.om"><title lang="ar">ألمانيا × روسيا - دوري الامم لكرة الطائرة 2020</title></programme>
-<programme start="20261217021500 +0000" stop="20261217024500 +0000" channel="OmanSportsTV.om"><title lang="ar">المضمر</title></programme>
-<programme start="20261217024500 +0000" stop="20261217050000 +0000" channel="OmanSportsTV.om"><title lang="ar">سبـــاق الهـــجن العــام ـ الفليـــج</title></programme>
-<programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261217053000 +0000" stop="20261217061500 +0000" channel="OmanSportsTV.om"><title lang="ar">بولندا × جنوب أفريقيا - كأس العالم لخماسيات الهوكي - مسقط 2024</title></programme>
-<programme start="20261217061500 +0000" stop="20261217080000 +0000" channel="OmanSportsTV.om"><title lang="ar">الدكـة - S2 - 2026 - الحلقة 27</title></programme>
-<programme start="20261217080000 +0000" stop="20261217090000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 62</title></programme>
-<programme start="20261217090000 +0000" stop="20261217103000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري أبطال أوروبا لكرة اليد 2026 -2027 - الحلقة 35</title></programme>
-<programme start="20261217103000 +0000" stop="20261217110000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261217110000 +0000" stop="20261217112000 +0000" channel="OmanSportsTV.om"><title lang="ar">النشرة الرياضية</title></programme>
-<programme start="20261217112000 +0000" stop="20261217114500 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261217114500 +0000" stop="20261217122000 +0000" channel="OmanSportsTV.om"><title lang="ar">الجولة العالمية الخامسة لكرة اليد الشاطئية 2026 - الحلقة 11</title></programme>
-<programme start="20261217122000 +0000" stop="20261217125000 +0000" channel="OmanSportsTV.om"><title lang="ar">الأستوديو التحليلي 2026 - 2027 - الحلقة 38</title></programme>
-<programme start="20261217125000 +0000" stop="20261217133500 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 11</title></programme>
-<programme start="20261217133500 +0000" stop="20261217135000 +0000" channel="OmanSportsTV.om"><title lang="ar">الأستوديو التحليلي 2026 - 2027 - الحلقة 38</title></programme>
-<programme start="20261217135000 +0000" stop="20261217144000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 11</title></programme>
-<programme start="20261217144000 +0000" stop="20261217151000 +0000" channel="OmanSportsTV.om"><title lang="ar">الأستوديو التحليلي 2026 - 2027 - الحلقة 38</title></programme>
-<programme start="20261217151000 +0000" stop="20261217155500 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 12</title></programme>
-<programme start="20261217155500 +0000" stop="20261217161000 +0000" channel="OmanSportsTV.om"><title lang="ar">الأستوديو التحليلي 2026 - 2027 - الحلقة 38</title></programme>
-<programme start="20261217161000 +0000" stop="20261217170000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 12</title></programme>
-<programme start="20261217170000 +0000" stop="20261217172000 +0000" channel="OmanSportsTV.om"><title lang="ar">الأستوديو التحليلي 2026 - 2027 - الحلقة 38</title></programme>
-<programme start="20261217172000 +0000" stop="20261217174000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261217174000 +0000" stop="20261217183000 +0000" channel="OmanSportsTV.om"><title lang="ar">بولندا × جنوب أفريقيا - كأس العالم لخماسيات الهوكي - مسقط 2024</title></programme>
-<programme start="20261217183000 +0000" stop="20261217193000 +0000" channel="OmanSportsTV.om"><title lang="ar">الدكـة - S2 - 2026 - الحلقة 28</title></programme>
-<programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 62</title></programme>
-<programme start="20261217220000 +0000" stop="20261217235000 +0000" channel="OmanSportsTV.om"><title lang="ar">مسقط × الشباب - كأس جلالة السلطان 2024 - 2025 - الدور التمهيدي</title></programme>
-<programme start="20261217235000 +0000" stop="20261218030000 +0000" channel="OmanSportsTV.om"><title lang="ar">سلوفانيا × أمريكا - دوري الامم لكرة الطائرة 2020</title></programme>
-<programme start="20261218030000 +0000" stop="20261218044500 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 36</title></programme>
-<programme start="20261218044500 +0000" stop="20261218061000 +0000" channel="OmanSportsTV.om"><title lang="ar">السباق العام لسباقات الهجن الأهلية - ميدان الفليج 2027 - الحلقة 1</title></programme>
-<programme start="20261218061000 +0000" stop="20261218080000 +0000" channel="OmanSportsTV.om"><title lang="ar">السباق العام لسباقات الهجن الأهلية - ميدان الفليج 2027 - الحلقة 2</title></programme>
-<programme start="20261218080000 +0000" stop="20261218084000 +0000" channel="OmanSportsTV.om"><title lang="ar">نقل شعائر صلاة الجمعة</title></programme>
-<programme start="20261218084000 +0000" stop="20261218093000 +0000" channel="OmanSportsTV.om"><title lang="ar">المرحلة الثانية - ملخص طواف عمان 2025</title></programme>
-<programme start="20261218093000 +0000" stop="20261218100000 +0000" channel="OmanSportsTV.om"><title lang="ar">كواليس 2026 - الحلقة 3</title></programme>
-<programme start="20261218100000 +0000" stop="20261218113500 +0000" channel="OmanSportsTV.om"><title lang="ar">صدى الجماهير 2026 - الحلقة 10</title></programme>
-<programme start="20261218113500 +0000" stop="20261218132000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 10</title></programme>
-<programme start="20261218132000 +0000" stop="20261218140000 +0000" channel="OmanSportsTV.om"><title lang="ar">الجولة العالمية الخامسة لكرة اليد الشاطئية 2026 - الحلقة 12</title></programme>
-<programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضــــامـــن</title></programme>
-<programme start="20261218150000 +0000" stop="20261218165500 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 29</title></programme>
-<programme start="20261218165500 +0000" stop="20261218172000 +0000" channel="OmanSportsTV.om"><title lang="ar">كواليس 2026 - الحلقة 3</title></programme>
-<programme start="20261218172000 +0000" stop="20261218191000 +0000" channel="OmanSportsTV.om"><title lang="ar">بطولة غرب آسيا الثانية للكرة الطائرة - مسقط 2026 - الحلقة 12</title></programme>
-<programme start="20261218191000 +0000" stop="20261218201000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 27</title></programme>
-<programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 27</title></programme>
-<programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="OmanSportsTV.om"><title lang="ar">البطولة العربية للاندية لكرة الطاولة</title></programme>
-<programme start="20261218220000 +0000" stop="20261218235000 +0000" channel="OmanSportsTV.om"><title lang="ar">السيب × فنجاء - كأس جلالة السلطان 2024 - 2025 - دور الــ 16</title></programme>
-<programme start="20261218235000 +0000" stop="20261219020000 +0000" channel="OmanSportsTV.om"><title lang="ar">بولندا × الأرجنتين - دوري الامم لكرة الطائرة 2020</title></programme>
-<programme start="20261219020000 +0000" stop="20261219035000 +0000" channel="OmanSportsTV.om"><title lang="ar">السباق العام لسباقات الهجن الأهلية - ميدان الفليج 2027 - الحلقة 3</title></programme>
-<programme start="20261219035000 +0000" stop="20261219050000 +0000" channel="OmanSportsTV.om"><title lang="ar">السباق العام لسباقات الهجن الأهلية - ميدان الفليج 2027 - الحلقة 4</title></programme>
-<programme start="20261219050000 +0000" stop="20261219055500 +0000" channel="OmanSportsTV.om"><title lang="ar">المـــــــــضّمر 2022 - الحلقة 5</title></programme>
-<programme start="20261219055500 +0000" stop="20261219080000 +0000" channel="OmanSportsTV.om"><title lang="ar">مهرجان حمراء الدروع للإبل والموروث الشعبي ال12</title></programme>
-<programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="OmanSportsTV.om"><title lang="ar">كواليس 2026 - الحلقة 3</title></programme>
-<programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="OmanSportsTV.om"><title lang="ar">المرحلة الثالثة - ملخص طواف عمان 2025</title></programme>
-<programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري أبطال أوروبا لكرة اليد 2026 -2027 - الحلقة 36</title></programme>
-<programme start="20261219110000 +0000" stop="20261219112000 +0000" channel="OmanSportsTV.om"><title lang="ar">دورة التضامن الاسلامي</title></programme>
-<programme start="20261219112000 +0000" stop="20261219131000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 12</title></programme>
-<programme start="20261219131000 +0000" stop="20261219140000 +0000" channel="OmanSportsTV.om"><title lang="ar">الجولة العالمية الخامسة لكرة اليد الشاطئية 2026 - الحلقة 14</title></programme>
-<programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
-<programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 11</title></programme>
-<programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="OmanSportsTV.om"><title lang="ar">بطولة غرب آسيا الثانية للكرة الطائرة - مسقط 2026 - الحلقة 13</title></programme>
-<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 10</title></programme>
-<programme start="20261216200000 +0000" stop="20261216201000 +0000" channel="OmanTV.om"><title lang="ar">لا يوجد جدول</title></programme>
-<programme start="20261216201000 +0000" stop="20261216210000 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261216210000 +0000" stop="20261216213000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الواحدة</title></programme>
-<programme start="20261216213000 +0000" stop="20261216222000 +0000" channel="OmanTV.om"><title lang="ar">بادر</title></programme>
-<programme start="20261216222000 +0000" stop="20261216230000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 12</title></programme>
-<programme start="20261216230000 +0000" stop="20261216235000 +0000" channel="OmanTV.om"><title lang="ar">قهوة الصباح</title></programme>
-<programme start="20261216235000 +0000" stop="20261217003000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 10</title></programme>
-<programme start="20261217003000 +0000" stop="20261217004500 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
-<programme start="20261217004500 +0000" stop="20261217010000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
-<programme start="20261217010000 +0000" stop="20261217010600 +0000" channel="OmanTV.om"><title lang="ar">أذان الفجر</title></programme>
-<programme start="20261217010600 +0000" stop="20261217020000 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
-<programme start="20261217020000 +0000" stop="20261217024500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 22</title></programme>
-<programme start="20261217024500 +0000" stop="20261217032000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 12</title></programme>
-<programme start="20261217032000 +0000" stop="20261217040000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261217040000 +0000" stop="20261217041500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 43</title></programme>
-<programme start="20261217041500 +0000" stop="20261217043000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261217043000 +0000" stop="20261217044500 +0000" channel="OmanTV.om"><title lang="ar">غابة المعرفة</title></programme>
-<programme start="20261217044500 +0000" stop="20261217052500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 10</title></programme>
-<programme start="20261217052500 +0000" stop="20261217053000 +0000" channel="OmanTV.om"><title lang="ar">عوافي ج9</title></programme>
-<programme start="20261217053000 +0000" stop="20261217065500 +0000" channel="OmanTV.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 185</title></programme>
-<programme start="20261217065500 +0000" stop="20261217073000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الحادية عشر</title></programme>
-<programme start="20261217073000 +0000" stop="20261217081000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 5</title></programme>
-<programme start="20261217081000 +0000" stop="20261217081500 +0000" channel="OmanTV.om"><title lang="ar">اذان الظهر</title></programme>
-<programme start="20261217081500 +0000" stop="20261217093000 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
-<programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="OmanTV.om"><title lang="ar">سكنى</title></programme>
-<programme start="20261217100000 +0000" stop="20261217103500 +0000" channel="OmanTV.om"><title lang="ar">أخبار الثانية</title></programme>
-<programme start="20261217103500 +0000" stop="20261217111500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 23</title></programme>
-<programme start="20261217111500 +0000" stop="20261217112000 +0000" channel="OmanTV.om"><title lang="ar">أذان العصر</title></programme>
-<programme start="20261217112000 +0000" stop="20261217114500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261217114500 +0000" stop="20261217120000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261217120000 +0000" stop="20261217121500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 44</title></programme>
-<programme start="20261217121500 +0000" stop="20261217123000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - غابة المعرفة - الحلقة 25</title></programme>
-<programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261217130000 +0000" stop="20261217134500 +0000" channel="OmanTV.om"><title lang="ar">أخبار عمان</title></programme>
-<programme start="20261217134500 +0000" stop="20261217135000 +0000" channel="OmanTV.om"><title lang="ar">اذان المغرب ينوه</title></programme>
-<programme start="20261217135000 +0000" stop="20261217143000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 13</title></programme>
-<programme start="20261217143000 +0000" stop="20261217144500 +0000" channel="OmanTV.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 3</title></programme>
-<programme start="20261217144500 +0000" stop="20261217150000 +0000" channel="OmanTV.om"><title lang="ar">برنامج/ولنا أثر</title></programme>
-<programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="OmanTV.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
-<programme start="20261217153000 +0000" stop="20261217161500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 11</title></programme>
-<programme start="20261217161500 +0000" stop="20261217170000 +0000" channel="OmanTV.om"><title lang="ar">بادر</title></programme>
-<programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="OmanTV.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 165</title></programme>
-<programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="OmanTV.om"><title lang="ar">أخبار العاشرة</title></programme>
-<programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="OmanTV.om"><title lang="ar">أفنان</title></programme>
-<programme start="20261217193000 +0000" stop="20261217203000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261217200000 +0000" stop="20261217201000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261217201000 +0000" stop="20261217210000 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261217210000 +0000" stop="20261217213000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الواحدة</title></programme>
-<programme start="20261217213000 +0000" stop="20261217222000 +0000" channel="OmanTV.om"><title lang="ar">برنامج/سؤال أهل الذكر</title></programme>
-<programme start="20261217222000 +0000" stop="20261217230000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 13</title></programme>
-<programme start="20261217230000 +0000" stop="20261217235000 +0000" channel="OmanTV.om"><title lang="ar">قهوة الصباح</title></programme>
-<programme start="20261217235000 +0000" stop="20261218003000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 11</title></programme>
-<programme start="20261218003000 +0000" stop="20261218004500 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
-<programme start="20261218004500 +0000" stop="20261218010000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
-<programme start="20261218010000 +0000" stop="20261218010600 +0000" channel="OmanTV.om"><title lang="ar">أذان الفجر</title></programme>
-<programme start="20261218010600 +0000" stop="20261218020000 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
-<programme start="20261218020000 +0000" stop="20261218024500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 23</title></programme>
-<programme start="20261218024500 +0000" stop="20261218032000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 13</title></programme>
-<programme start="20261218032000 +0000" stop="20261218040000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261218040000 +0000" stop="20261218041500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 44</title></programme>
-<programme start="20261218041500 +0000" stop="20261218043000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261218043000 +0000" stop="20261218044500 +0000" channel="OmanTV.om"><title lang="ar">غابة المعرفة</title></programme>
-<programme start="20261218044500 +0000" stop="20261218052500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 11</title></programme>
-<programme start="20261218052500 +0000" stop="20261218053500 +0000" channel="OmanTV.om"><title lang="ar">عوافي ج9</title></programme>
-<programme start="20261218053500 +0000" stop="20261218065500 +0000" channel="OmanTV.om"><title lang="ar">وجهة</title></programme>
-<programme start="20261218065500 +0000" stop="20261218073000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الحادية عشر</title></programme>
-<programme start="20261218073000 +0000" stop="20261218081000 +0000" channel="OmanTV.om"><title lang="ar">برنامج/سؤال أهل الذكر</title></programme>
-<programme start="20261218081000 +0000" stop="20261218081500 +0000" channel="OmanTV.om"><title lang="ar">اذان الظهر</title></programme>
-<programme start="20261218081500 +0000" stop="20261218090000 +0000" channel="OmanTV.om"><title lang="ar">صلاة الجمعة المباركة 2026 - الحلقة 51</title></programme>
-<programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="OmanTV.om"><title lang="ar">برنامج - عمان في أسبوع 2026 - الحلقة 35</title></programme>
-<programme start="20261218100000 +0000" stop="20261218103500 +0000" channel="OmanTV.om"><title lang="ar">أخبار الثانية</title></programme>
-<programme start="20261218103500 +0000" stop="20261218111500 +0000" channel="OmanTV.om"><title lang="ar">بادر</title></programme>
-<programme start="20261218111500 +0000" stop="20261218112000 +0000" channel="OmanTV.om"><title lang="ar">أذان العصر</title></programme>
-<programme start="20261218112000 +0000" stop="20261218114500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261218114500 +0000" stop="20261218120000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261218120000 +0000" stop="20261218121500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 45</title></programme>
-<programme start="20261218121500 +0000" stop="20261218123000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - غابة المعرفة - الحلقة 26</title></programme>
-<programme start="20261218123000 +0000" stop="20261218130000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261218130000 +0000" stop="20261218134500 +0000" channel="OmanTV.om"><title lang="ar">أخبار عمان</title></programme>
-<programme start="20261218134500 +0000" stop="20261218143000 +0000" channel="OmanTV.om"><title lang="ar">اذان المغرب ينوه</title></programme>
-<programme start="20261218143000 +0000" stop="20261218144000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 4</title></programme>
-<programme start="20261218144000 +0000" stop="20261218144500 +0000" channel="OmanTV.om"><title lang="ar">اذان العشاء</title></programme>
-<programme start="20261218144500 +0000" stop="20261218145500 +0000" channel="OmanTV.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
-<programme start="20261218145500 +0000" stop="20261218150000 +0000" channel="OmanTV.om"><title lang="ar">خير يبقى</title></programme>
-<programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="OmanTV.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
-<programme start="20261218153000 +0000" stop="20261218161500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 12</title></programme>
-<programme start="20261218161500 +0000" stop="20261218170000 +0000" channel="OmanTV.om"><title lang="ar">أما بعد/مسار</title></programme>
-<programme start="20261218170000 +0000" stop="20261218171500 +0000" channel="OmanTV.om"><title lang="ar">وجهة</title></programme>
-<programme start="20261218171500 +0000" stop="20261218180000 +0000" channel="OmanTV.om"><title lang="ar">متون</title></programme>
-<programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="OmanTV.om"><title lang="ar">أخبار العاشرة</title></programme>
-<programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="OmanTV.om"><title lang="ar">حفلات دار الاوبرا</title></programme>
-<programme start="20261218193000 +0000" stop="20261218203000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261218200000 +0000" stop="20261218201000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261218201000 +0000" stop="20261218210000 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الواحدة</title></programme>
-<programme start="20261218213000 +0000" stop="20261218222000 +0000" channel="OmanTV.om"><title lang="ar">برنامج/عمان في أسبوع</title></programme>
-<programme start="20261218222000 +0000" stop="20261218230000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 14</title></programme>
-<programme start="20261218230000 +0000" stop="20261218235000 +0000" channel="OmanTV.om"><title lang="ar">نقود وبنوك</title></programme>
-<programme start="20261218235000 +0000" stop="20261219003000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 12</title></programme>
-<programme start="20261219003000 +0000" stop="20261219004500 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
-<programme start="20261219004500 +0000" stop="20261219010000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
-<programme start="20261219010000 +0000" stop="20261219010600 +0000" channel="OmanTV.om"><title lang="ar">أذان الفجر</title></programme>
-<programme start="20261219010600 +0000" stop="20261219020000 +0000" channel="OmanTV.om"><title lang="ar">برنامج/سؤال أهل الذكر</title></programme>
-<programme start="20261219020000 +0000" stop="20261219024500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 23</title></programme>
-<programme start="20261219024500 +0000" stop="20261219032000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 14</title></programme>
-<programme start="20261219032000 +0000" stop="20261219040000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261219040000 +0000" stop="20261219041500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 45</title></programme>
-<programme start="20261219041500 +0000" stop="20261219043000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261219043000 +0000" stop="20261219044500 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
-<programme start="20261219044500 +0000" stop="20261219052500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 12</title></programme>
-<programme start="20261219052500 +0000" stop="20261219053500 +0000" channel="OmanTV.om"><title lang="ar">عوافي ج9</title></programme>
-<programme start="20261219053500 +0000" stop="20261219065500 +0000" channel="OmanTV.om"><title lang="ar">نبت جنان</title></programme>
-<programme start="20261219065500 +0000" stop="20261219073000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الحادية عشر</title></programme>
-<programme start="20261219073000 +0000" stop="20261219081000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 6</title></programme>
-<programme start="20261219081000 +0000" stop="20261219083600 +0000" channel="OmanTV.om"><title lang="ar">اذان الظهر</title></programme>
-<programme start="20261219083600 +0000" stop="20261219090000 +0000" channel="OmanTV.om"><title lang="ar">متون</title></programme>
-<programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="OmanTV.om"><title lang="ar">وجهة</title></programme>
-<programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="OmanTV.om"><title lang="ar">حديث الشباب</title></programme>
-<programme start="20261219100000 +0000" stop="20261219103500 +0000" channel="OmanTV.om"><title lang="ar">أخبار الثانية</title></programme>
-<programme start="20261219103500 +0000" stop="20261219111500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 24</title></programme>
-<programme start="20261219111500 +0000" stop="20261219112000 +0000" channel="OmanTV.om"><title lang="ar">أذان العصر</title></programme>
-<programme start="20261219112000 +0000" stop="20261219114500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261219114500 +0000" stop="20261219120000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261219120000 +0000" stop="20261219121500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 46</title></programme>
-<programme start="20261219121500 +0000" stop="20261219123000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - غابة المعرفة - الحلقة 1</title></programme>
-<programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261219130000 +0000" stop="20261219134500 +0000" channel="OmanTV.om"><title lang="ar">أخبار عمان</title></programme>
-<programme start="20261219134500 +0000" stop="20261219143000 +0000" channel="OmanTV.om"><title lang="ar">اذان المغرب ينوه</title></programme>
-<programme start="20261219143000 +0000" stop="20261219144000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 5</title></programme>
-<programme start="20261219144000 +0000" stop="20261219144500 +0000" channel="OmanTV.om"><title lang="ar">اذان العشاء</title></programme>
-<programme start="20261219144500 +0000" stop="20261219145500 +0000" channel="OmanTV.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
-<programme start="20261219145500 +0000" stop="20261219150000 +0000" channel="OmanTV.om"><title lang="ar">خير يبقى</title></programme>
-<programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="OmanTV.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
-<programme start="20261219153000 +0000" stop="20261219161500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 13</title></programme>
-<programme start="20261219161500 +0000" stop="20261219163000 +0000" channel="OmanTV.om"><title lang="ar">كنا هنا</title></programme>
-<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="OmanTV.om"><title lang="ar">أفنان</title></programme>
-<programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="OmanTV.om"><title lang="ar">عمان في أسبوع</title></programme>
-<programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="OmanTV.om"><title lang="ar">أخبار العاشرة</title></programme>
-<programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="OmanTV.om"><title lang="ar">الافلام العربية</title></programme>
-<programme start="20261219193000 +0000" stop="20261219203000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261216200000 +0000" stop="20261216201500 +0000" channel="OmanTVCultural.om"><title lang="ar">لا يوجد جدول</title></programme>
-<programme start="20261216201500 +0000" stop="20261216204000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي طرقات وعرة - الحلقة 17</title></programme>
-<programme start="20261216204000 +0000" stop="20261216210000 +0000" channel="OmanTVCultural.om"><title lang="ar">لا يوجد جدول</title></programme>
-<programme start="20261216210000 +0000" stop="20261216211500 +0000" channel="OmanTVCultural.om"><title lang="ar">R1 أخبار الثقافة</title></programme>
-<programme start="20261216211500 +0000" stop="20261216212000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - روائع من اليابان - الحلقة 147</title></programme>
-<programme start="20261216212000 +0000" stop="20261216221000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي تحدي العباقرة - الحلقة 7</title></programme>
-<programme start="20261216221000 +0000" stop="20261216230000 +0000" channel="OmanTVCultural.om"><title lang="ar">الاوركسترا السمفونية السلطانية العمانية</title></programme>
-<programme start="20261216230000 +0000" stop="20261216233000 +0000" channel="OmanTVCultural.om"/>
-<programme start="20261216233000 +0000" stop="20261216235500 +0000" channel="OmanTVCultural.om"/>
-<programme start="20261216235500 +0000" stop="20261217002000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي داخل العقل - الحلقة 20</title></programme>
-<programme start="20261217002000 +0000" stop="20261217012000 +0000" channel="OmanTVCultural.om"><title lang="ar">جلسات أيام بيت الزبير للسرد - 2023 - الحلقة 2</title></programme>
-<programme start="20261217012000 +0000" stop="20261217014000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم الأشجار</title></programme>
-<programme start="20261217014000 +0000" stop="20261217022500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ المناخ المضطرب - الحلقة 10</title></programme>
-<programme start="20261217022500 +0000" stop="20261217025500 +0000" channel="OmanTVCultural.om"><title lang="ar">سبحانك ربي - الحلقة 17</title></programme>
-<programme start="20261217025500 +0000" stop="20261217031000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أسرار الدماغ ج2</title></programme>
-<programme start="20261217031000 +0000" stop="20261217033500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ من عبق اللغة _ ج3 - الحلقة 5</title></programme>
-<programme start="20261217033500 +0000" stop="20261217040000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالمنا الاخضر - الحلقة 22</title></programme>
-<programme start="20261217040000 +0000" stop="20261217042500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الوصول الى النجوم</title></programme>
-<programme start="20261217042500 +0000" stop="20261217043000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - فيتامينات</title></programme>
-<programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الصراع من أجل البقاء</title></programme>
-<programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ رحلة المخطوط العربي - الحلقة 18</title></programme>
-<programme start="20261217053000 +0000" stop="20261217060000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - شطر الحكاية - ج4</title></programme>
-<programme start="20261217060000 +0000" stop="20261217065000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج محلي - ضفاف</title></programme>
-<programme start="20261217065000 +0000" stop="20261217070000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - إرث حضارة</title></programme>
-<programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - أعلام الشعر المعاصر - الموسم الثاني - الحلقة 18</title></programme>
-<programme start="20261217073000 +0000" stop="20261217080000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز الصحراء - الحلقة 23</title></programme>
-<programme start="20261217080000 +0000" stop="20261217083000 +0000" channel="OmanTVCultural.om"><title lang="ar">الزراعة من اجل الكوكب</title></programme>
-<programme start="20261217083000 +0000" stop="20261217090000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج الثقافي - أسرار الحياة والكون - الحلقة 4</title></programme>
-<programme start="20261217090000 +0000" stop="20261217093000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - المسافر - الحلقة 20</title></programme>
-<programme start="20261217093000 +0000" stop="20261217095500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
-<programme start="20261217095500 +0000" stop="20261217100000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز من الموسوعة العمانية</title></programme>
-<programme start="20261217100000 +0000" stop="20261217101500 +0000" channel="OmanTVCultural.om"><title lang="ar">R2 أخبار الثقافة</title></programme>
-<programme start="20261217101500 +0000" stop="20261217103000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 18</title></programme>
-<programme start="20261217103000 +0000" stop="20261217110000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - عالم الأفلام - الحلقة 26</title></programme>
-<programme start="20261217110000 +0000" stop="20261217113000 +0000" channel="OmanTVCultural.om"><title lang="ar">وثائقيات عن الطبيعة والمناخ - الحلقة 18</title></programme>
-<programme start="20261217113000 +0000" stop="20261217120000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي رحلة اكتشاف وتطور - الحلقة 28</title></programme>
-<programme start="20261217120000 +0000" stop="20261217124500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي اعلام الشعر العربي الموسم الرابع</title></programme>
-<programme start="20261217124500 +0000" stop="20261217125000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ روائع من اليابان - الحلقة 77</title></programme>
-<programme start="20261217125000 +0000" stop="20261217132000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - مآثر - الحلقة 18</title></programme>
-<programme start="20261217132000 +0000" stop="20261217135000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
-<programme start="20261217135000 +0000" stop="20261217142000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلات جيولوجية - الحلقة 9</title></programme>
-<programme start="20261217142000 +0000" stop="20261217144500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم المعرفة - الحلقة 6</title></programme>
-<programme start="20261217144500 +0000" stop="20261217151500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 8</title></programme>
-<programme start="20261217151500 +0000" stop="20261217154500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الصراع من أجل البقاء</title></programme>
-<programme start="20261217154500 +0000" stop="20261217160000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - حكايا حرفية - الحلقة 13</title></programme>
-<programme start="20261217160000 +0000" stop="20261217161500 +0000" channel="OmanTVCultural.om"><title lang="ar">أخبار الثقافة مباشر</title></programme>
-<programme start="20261217161500 +0000" stop="20261217163000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - زيوت عطرية</title></programme>
-<programme start="20261217163000 +0000" stop="20261217170000 +0000" channel="OmanTVCultural.om"/>
-<programme start="20261217170000 +0000" stop="20261217172500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج قفزات مذهلة</title></programme>
-<programme start="20261217172500 +0000" stop="20261217180000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - حيوانات غيرت مجرى التاريخ</title></programme>
-<programme start="20261217180000 +0000" stop="20261217185000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - اختراعات عظيمة - الحلقة 10</title></programme>
-<programme start="20261217185000 +0000" stop="20261217190000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - بوصلة</title></programme>
-<programme start="20261217190000 +0000" stop="20261217194500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أهل الأدب</title></programme>
-<programme start="20261217194500 +0000" stop="20261217204500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 18</title></programme>
-<programme start="20261217200000 +0000" stop="20261217201500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 18</title></programme>
-<programme start="20261217201500 +0000" stop="20261217204000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي طرقات وعرة - الحلقة 18</title></programme>
-<programme start="20261217204000 +0000" stop="20261217205500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي - حكاية أغنية - الحلقة 8</title></programme>
-<programme start="20261217205500 +0000" stop="20261217210000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - هل تعلم ج2 - الحلقة 20</title></programme>
-<programme start="20261217210000 +0000" stop="20261217211500 +0000" channel="OmanTVCultural.om"><title lang="ar">R1 أخبار الثقافة</title></programme>
-<programme start="20261217211500 +0000" stop="20261217212000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - روائع من اليابان - الحلقة 148</title></programme>
-<programme start="20261217212000 +0000" stop="20261217221000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي تحدي العباقرة - الحلقة 8</title></programme>
-<programme start="20261217221000 +0000" stop="20261217230000 +0000" channel="OmanTVCultural.om"><title lang="ar">الاوركسترا السمفونية السلطانية العمانية</title></programme>
-<programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - سفر وأثر - الحلقة 12</title></programme>
-<programme start="20261217233000 +0000" stop="20261218002000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي ذاكرة السينما - الحلقة 7</title></programme>
-<programme start="20261218002000 +0000" stop="20261218012000 +0000" channel="OmanTVCultural.om"><title lang="ar">جلسات أيام بيت الزبير للسرد - 2023 - الحلقة 3</title></programme>
-<programme start="20261218012000 +0000" stop="20261218014000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم الأشجار</title></programme>
-<programme start="20261218014000 +0000" stop="20261218022500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ المناخ المضطرب - الحلقة 11</title></programme>
-<programme start="20261218022500 +0000" stop="20261218025500 +0000" channel="OmanTVCultural.om"><title lang="ar">سبحانك ربي - الحلقة 18</title></programme>
-<programme start="20261218025500 +0000" stop="20261218031000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أسرار الدماغ ج2</title></programme>
-<programme start="20261218031000 +0000" stop="20261218033500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ من عبق اللغة _ ج3 - الحلقة 6</title></programme>
-<programme start="20261218033500 +0000" stop="20261218040000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالمنا الاخضر - الحلقة 23</title></programme>
-<programme start="20261218040000 +0000" stop="20261218042500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الوصول الى النجوم</title></programme>
-<programme start="20261218042500 +0000" stop="20261218043000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - فيتامينات</title></programme>
-<programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 1</title></programme>
-<programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ رحلة المخطوط العربي - الحلقة 19</title></programme>
-<programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي من روسيا - ترويكا - الحلقة 13</title></programme>
-<programme start="20261218060000 +0000" stop="20261218065000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - غرائب البحار - الحلقة 2</title></programme>
-<programme start="20261218065000 +0000" stop="20261218070000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - إرث حضارة</title></programme>
-<programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - أعلام الشعر المعاصر - الموسم الثاني - الحلقة 19</title></programme>
-<programme start="20261218073000 +0000" stop="20261218080000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز الصحراء - الحلقة 24</title></programme>
-<programme start="20261218080000 +0000" stop="20261218083000 +0000" channel="OmanTVCultural.om"><title lang="ar">الزراعة من اجل الكوكب</title></programme>
-<programme start="20261218083000 +0000" stop="20261218090000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج الثقافي - أسرار الحياة والكون - الحلقة 5</title></programme>
-<programme start="20261218090000 +0000" stop="20261218093000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - المسافر - الحلقة 21</title></programme>
-<programme start="20261218093000 +0000" stop="20261218095500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
-<programme start="20261218095500 +0000" stop="20261218100000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز من الموسوعة العمانية</title></programme>
-<programme start="20261218100000 +0000" stop="20261218101500 +0000" channel="OmanTVCultural.om"><title lang="ar">R2 أخبار الثقافة</title></programme>
-<programme start="20261218101500 +0000" stop="20261218103000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 19</title></programme>
-<programme start="20261218103000 +0000" stop="20261218110000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - عالم الأفلام - الحلقة 27</title></programme>
-<programme start="20261218110000 +0000" stop="20261218113000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - العلاج من الطبيعة - الحلقة 1</title></programme>
-<programme start="20261218113000 +0000" stop="20261218120000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي رحلة اكتشاف وتطور - الحلقة 29</title></programme>
-<programme start="20261218120000 +0000" stop="20261218124500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي اعلام الشعر العربي الموسم الرابع</title></programme>
-<programme start="20261218124500 +0000" stop="20261218125000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ روائع من اليابان - الحلقة 78</title></programme>
-<programme start="20261218125000 +0000" stop="20261218132000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - مآثر - الحلقة 19</title></programme>
-<programme start="20261218132000 +0000" stop="20261218135000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
-<programme start="20261218135000 +0000" stop="20261218142000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلات جيولوجية - الحلقة 10</title></programme>
-<programme start="20261218142000 +0000" stop="20261218144500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم المعرفة - الحلقة 7</title></programme>
-<programme start="20261218144500 +0000" stop="20261218151500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 9</title></programme>
-<programme start="20261218151500 +0000" stop="20261218154500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 1</title></programme>
-<programme start="20261218154500 +0000" stop="20261218160000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ثقافي - صنعة - الحلقة 1</title></programme>
-<programme start="20261218160000 +0000" stop="20261218161500 +0000" channel="OmanTVCultural.om"><title lang="ar">أخبار الثقافة مباشر</title></programme>
-<programme start="20261218161500 +0000" stop="20261218163000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - زيوت عطرية</title></programme>
-<programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج افريقيا قارة المستقبل</title></programme>
-<programme start="20261218170000 +0000" stop="20261218172500 +0000" channel="OmanTVCultural.om"/>
-<programme start="20261218172500 +0000" stop="20261218180000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي داخل العقل - الحلقة 20</title></programme>
-<programme start="20261218180000 +0000" stop="20261218185000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - اختراعات عظيمة - الحلقة 11</title></programme>
-<programme start="20261218185000 +0000" stop="20261218190000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - بوصلة</title></programme>
-<programme start="20261218190000 +0000" stop="20261218194500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أهل الأدب</title></programme>
-<programme start="20261218194500 +0000" stop="20261218204500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 19</title></programme>
-<programme start="20261218200000 +0000" stop="20261218201500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 19</title></programme>
-<programme start="20261218201500 +0000" stop="20261218204000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي طرقات وعرة - الحلقة 19</title></programme>
-<programme start="20261218204000 +0000" stop="20261218205500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي - حكاية أغنية - الحلقة 8</title></programme>
-<programme start="20261218205500 +0000" stop="20261218210000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - هل تعلم ج2 - الحلقة 21</title></programme>
-<programme start="20261218210000 +0000" stop="20261218211500 +0000" channel="OmanTVCultural.om"><title lang="ar">R1 أخبار الثقافة</title></programme>
-<programme start="20261218211500 +0000" stop="20261218212000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - روائع من اليابان - الحلقة 149</title></programme>
-<programme start="20261218212000 +0000" stop="20261218221000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ عشاق السفر - الحلقة 1</title></programme>
-<programme start="20261218221000 +0000" stop="20261218230000 +0000" channel="OmanTVCultural.om"><title lang="ar">الاوركسترا السمفونية السلطانية العمانية</title></programme>
-<programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - عن السينما</title></programme>
-<programme start="20261218233000 +0000" stop="20261218235500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج قفزات مذهلة</title></programme>
-<programme start="20261218235500 +0000" stop="20261219002000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - حيوانات غيرت مجرى التاريخ</title></programme>
-<programme start="20261219002000 +0000" stop="20261219012000 +0000" channel="OmanTVCultural.om"><title lang="ar">جلسات أيام بيت الزبير للسرد - 2023 - الحلقة 4</title></programme>
-<programme start="20261219012000 +0000" stop="20261219014000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم الأشجار</title></programme>
-<programme start="20261219014000 +0000" stop="20261219022500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ المناخ المضطرب - الحلقة 12</title></programme>
-<programme start="20261219022500 +0000" stop="20261219025500 +0000" channel="OmanTVCultural.om"><title lang="ar">سبحانك ربي - الحلقة 19</title></programme>
-<programme start="20261219025500 +0000" stop="20261219031000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أسرار الدماغ ج2</title></programme>
-<programme start="20261219031000 +0000" stop="20261219033500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ من عبق اللغة _ ج3 - الحلقة 7</title></programme>
-<programme start="20261219033500 +0000" stop="20261219040000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالمنا الاخضر - الحلقة 24</title></programme>
-<programme start="20261219040000 +0000" stop="20261219042500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الوصول الى النجوم</title></programme>
-<programme start="20261219042500 +0000" stop="20261219043000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - فيتامينات</title></programme>
-<programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 2</title></programme>
-<programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ رحلة المخطوط العربي - الحلقة 20</title></programme>
-<programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - الزامل</title></programme>
-<programme start="20261219060000 +0000" stop="20261219065000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج مساءات ثقافية - الحلقة 35</title></programme>
-<programme start="20261219065000 +0000" stop="20261219070000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - إرث حضارة</title></programme>
-<programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - أعلام الشعر المعاصر - الموسم الثاني - الحلقة 20</title></programme>
-<programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز الصحراء - الحلقة 25</title></programme>
-<programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="OmanTVCultural.om"><title lang="ar">الزراعة من اجل الكوكب</title></programme>
-<programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج الثقافي - أسرار الحياة والكون - الحلقة 6</title></programme>
-<programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - المسافر - الحلقة 22</title></programme>
-<programme start="20261219093000 +0000" stop="20261219095500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
-<programme start="20261219095500 +0000" stop="20261219100000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز من الموسوعة العمانية</title></programme>
-<programme start="20261219100000 +0000" stop="20261219101500 +0000" channel="OmanTVCultural.om"><title lang="ar">R2 أخبار الثقافة</title></programme>
-<programme start="20261219101500 +0000" stop="20261219103000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 20</title></programme>
-<programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - عالم الأفلام - الحلقة 28</title></programme>
-<programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - العلاج من الطبيعة - الحلقة 2</title></programme>
-<programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي رحلة اكتشاف وتطور - الحلقة 30</title></programme>
-<programme start="20261219120000 +0000" stop="20261219124500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي اعلام الشعر العربي الموسم الرابع</title></programme>
-<programme start="20261219124500 +0000" stop="20261219125000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ روائع من اليابان - الحلقة 79</title></programme>
-<programme start="20261219125000 +0000" stop="20261219132000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - مآثر - الحلقة 20</title></programme>
-<programme start="20261219132000 +0000" stop="20261219135000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
-<programme start="20261219135000 +0000" stop="20261219142000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - الأمن الغذائي - الحلقة 1</title></programme>
-<programme start="20261219142000 +0000" stop="20261219144500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم المعرفة - الحلقة 8</title></programme>
-<programme start="20261219144500 +0000" stop="20261219151500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 10</title></programme>
-<programme start="20261219151500 +0000" stop="20261219154500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 2</title></programme>
-<programme start="20261219154500 +0000" stop="20261219160000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ثقافي - صنعة - الحلقة 2</title></programme>
-<programme start="20261219160000 +0000" stop="20261219161500 +0000" channel="OmanTVCultural.om"><title lang="ar">أخبار الثقافة مباشر</title></programme>
-<programme start="20261219161500 +0000" stop="20261219163000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - زيوت عطرية</title></programme>
-<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - شطر الحكاية - ج4</title></programme>
-<programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أفضل الأسواق على الأرض - الحلقة 13</title></programme>
-<programme start="20261219180000 +0000" stop="20261219185000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - اختراعات عظيمة - الحلقة 12</title></programme>
-<programme start="20261219185000 +0000" stop="20261219190000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - بوصلة</title></programme>
-<programme start="20261219190000 +0000" stop="20261219194500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أهل الأدب</title></programme>
-<programme start="20261219194500 +0000" stop="20261219204500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 20</title></programme>
-<programme start="20261216200000 +0000" stop="20261216201000 +0000" channel="OmanTVMubashir.om"><title lang="ar">لا يوجد جدول</title></programme>
-<programme start="20261216201000 +0000" stop="20261216210000 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261216210000 +0000" stop="20261216213000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الواحدة</title></programme>
-<programme start="20261216213000 +0000" stop="20261216222000 +0000" channel="OmanTVMubashir.om"><title lang="ar">بادر</title></programme>
-<programme start="20261216222000 +0000" stop="20261216230000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 12</title></programme>
-<programme start="20261216230000 +0000" stop="20261216235000 +0000" channel="OmanTVMubashir.om"><title lang="ar">قهوة الصباح</title></programme>
-<programme start="20261216235000 +0000" stop="20261217003000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 10</title></programme>
-<programme start="20261217003000 +0000" stop="20261217004500 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
-<programme start="20261217004500 +0000" stop="20261217010000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
-<programme start="20261217010000 +0000" stop="20261217010600 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان الفجر</title></programme>
-<programme start="20261217010600 +0000" stop="20261217020000 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
-<programme start="20261217020000 +0000" stop="20261217024500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 22</title></programme>
-<programme start="20261217024500 +0000" stop="20261217032000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 12</title></programme>
-<programme start="20261217032000 +0000" stop="20261217040000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261217040000 +0000" stop="20261217041500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 43</title></programme>
-<programme start="20261217041500 +0000" stop="20261217043000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261217043000 +0000" stop="20261217044500 +0000" channel="OmanTVMubashir.om"><title lang="ar">غابة المعرفة</title></programme>
-<programme start="20261217044500 +0000" stop="20261217052500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 10</title></programme>
-<programme start="20261217052500 +0000" stop="20261217053000 +0000" channel="OmanTVMubashir.om"><title lang="ar">عوافي ج9</title></programme>
-<programme start="20261217053000 +0000" stop="20261217065500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 185</title></programme>
-<programme start="20261217065500 +0000" stop="20261217073000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الحادية عشر</title></programme>
-<programme start="20261217073000 +0000" stop="20261217081000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 5</title></programme>
-<programme start="20261217081000 +0000" stop="20261217081500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان الظهر</title></programme>
-<programme start="20261217081500 +0000" stop="20261217093000 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
-<programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="OmanTVMubashir.om"><title lang="ar">سكنى</title></programme>
-<programme start="20261217100000 +0000" stop="20261217103500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الثانية</title></programme>
-<programme start="20261217103500 +0000" stop="20261217111500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 23</title></programme>
-<programme start="20261217111500 +0000" stop="20261217112000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان العصر</title></programme>
-<programme start="20261217112000 +0000" stop="20261217114500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261217114500 +0000" stop="20261217120000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261217120000 +0000" stop="20261217121500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 44</title></programme>
-<programme start="20261217121500 +0000" stop="20261217123000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - غابة المعرفة - الحلقة 25</title></programme>
-<programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261217130000 +0000" stop="20261217134500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار عمان</title></programme>
-<programme start="20261217134500 +0000" stop="20261217135000 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان المغرب ينوه</title></programme>
-<programme start="20261217135000 +0000" stop="20261217143000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 13</title></programme>
-<programme start="20261217143000 +0000" stop="20261217144500 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 3</title></programme>
-<programme start="20261217144500 +0000" stop="20261217150000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج/ولنا أثر</title></programme>
-<programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
-<programme start="20261217153000 +0000" stop="20261217161500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 11</title></programme>
-<programme start="20261217161500 +0000" stop="20261217170000 +0000" channel="OmanTVMubashir.om"><title lang="ar">بادر</title></programme>
-<programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 165</title></programme>
-<programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار العاشرة</title></programme>
-<programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أفنان</title></programme>
-<programme start="20261217193000 +0000" stop="20261217203000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261217200000 +0000" stop="20261217201000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261217201000 +0000" stop="20261217210000 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261217210000 +0000" stop="20261217213000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الواحدة</title></programme>
-<programme start="20261217213000 +0000" stop="20261217222000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج/سؤال أهل الذكر</title></programme>
-<programme start="20261217222000 +0000" stop="20261217230000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 13</title></programme>
-<programme start="20261217230000 +0000" stop="20261217235000 +0000" channel="OmanTVMubashir.om"><title lang="ar">قهوة الصباح</title></programme>
-<programme start="20261217235000 +0000" stop="20261218003000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 11</title></programme>
-<programme start="20261218003000 +0000" stop="20261218004500 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
-<programme start="20261218004500 +0000" stop="20261218010000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
-<programme start="20261218010000 +0000" stop="20261218010600 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان الفجر</title></programme>
-<programme start="20261218010600 +0000" stop="20261218020000 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
-<programme start="20261218020000 +0000" stop="20261218024500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 23</title></programme>
-<programme start="20261218024500 +0000" stop="20261218032000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 13</title></programme>
-<programme start="20261218032000 +0000" stop="20261218040000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261218040000 +0000" stop="20261218041500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 44</title></programme>
-<programme start="20261218041500 +0000" stop="20261218043000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261218043000 +0000" stop="20261218044500 +0000" channel="OmanTVMubashir.om"><title lang="ar">غابة المعرفة</title></programme>
-<programme start="20261218044500 +0000" stop="20261218052500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 11</title></programme>
-<programme start="20261218052500 +0000" stop="20261218053500 +0000" channel="OmanTVMubashir.om"><title lang="ar">عوافي ج9</title></programme>
-<programme start="20261218053500 +0000" stop="20261218065500 +0000" channel="OmanTVMubashir.om"><title lang="ar">وجهة</title></programme>
-<programme start="20261218065500 +0000" stop="20261218073000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الحادية عشر</title></programme>
-<programme start="20261218073000 +0000" stop="20261218081000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج/سؤال أهل الذكر</title></programme>
-<programme start="20261218081000 +0000" stop="20261218081500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان الظهر</title></programme>
-<programme start="20261218081500 +0000" stop="20261218090000 +0000" channel="OmanTVMubashir.om"><title lang="ar">صلاة الجمعة المباركة 2026 - الحلقة 51</title></programme>
-<programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - عمان في أسبوع 2026 - الحلقة 35</title></programme>
-<programme start="20261218100000 +0000" stop="20261218103500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الثانية</title></programme>
-<programme start="20261218103500 +0000" stop="20261218111500 +0000" channel="OmanTVMubashir.om"><title lang="ar">بادر</title></programme>
-<programme start="20261218111500 +0000" stop="20261218112000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان العصر</title></programme>
-<programme start="20261218112000 +0000" stop="20261218114500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261218114500 +0000" stop="20261218120000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261218120000 +0000" stop="20261218121500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 45</title></programme>
-<programme start="20261218121500 +0000" stop="20261218123000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - غابة المعرفة - الحلقة 26</title></programme>
-<programme start="20261218123000 +0000" stop="20261218130000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261218130000 +0000" stop="20261218134500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار عمان</title></programme>
-<programme start="20261218134500 +0000" stop="20261218143000 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان المغرب ينوه</title></programme>
-<programme start="20261218143000 +0000" stop="20261218144000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 4</title></programme>
-<programme start="20261218144000 +0000" stop="20261218144500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان العشاء</title></programme>
-<programme start="20261218144500 +0000" stop="20261218145500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
-<programme start="20261218145500 +0000" stop="20261218150000 +0000" channel="OmanTVMubashir.om"><title lang="ar">خير يبقى</title></programme>
-<programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
-<programme start="20261218153000 +0000" stop="20261218161500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 12</title></programme>
-<programme start="20261218161500 +0000" stop="20261218170000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أما بعد/مسار</title></programme>
-<programme start="20261218170000 +0000" stop="20261218171500 +0000" channel="OmanTVMubashir.om"><title lang="ar">وجهة</title></programme>
-<programme start="20261218171500 +0000" stop="20261218180000 +0000" channel="OmanTVMubashir.om"><title lang="ar">متون</title></programme>
-<programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار العاشرة</title></programme>
-<programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="OmanTVMubashir.om"><title lang="ar">حفلات دار الاوبرا</title></programme>
-<programme start="20261218193000 +0000" stop="20261218203000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261218200000 +0000" stop="20261218201000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
-<programme start="20261218201000 +0000" stop="20261218210000 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261218210000 +0000" stop="20261218213000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الواحدة</title></programme>
-<programme start="20261218213000 +0000" stop="20261218222000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج/عمان في أسبوع</title></programme>
-<programme start="20261218222000 +0000" stop="20261218230000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 14</title></programme>
-<programme start="20261218230000 +0000" stop="20261218235000 +0000" channel="OmanTVMubashir.om"><title lang="ar">نقود وبنوك</title></programme>
-<programme start="20261218235000 +0000" stop="20261219003000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 12</title></programme>
-<programme start="20261219003000 +0000" stop="20261219004500 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
-<programme start="20261219004500 +0000" stop="20261219010000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
-<programme start="20261219010000 +0000" stop="20261219010600 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان الفجر</title></programme>
-<programme start="20261219010600 +0000" stop="20261219020000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج/سؤال أهل الذكر</title></programme>
-<programme start="20261219020000 +0000" stop="20261219024500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 23</title></programme>
-<programme start="20261219024500 +0000" stop="20261219032000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 14</title></programme>
-<programme start="20261219032000 +0000" stop="20261219040000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261219040000 +0000" stop="20261219041500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 45</title></programme>
-<programme start="20261219041500 +0000" stop="20261219043000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261219043000 +0000" stop="20261219044500 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
-<programme start="20261219044500 +0000" stop="20261219052500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 12</title></programme>
-<programme start="20261219052500 +0000" stop="20261219053500 +0000" channel="OmanTVMubashir.om"><title lang="ar">عوافي ج9</title></programme>
-<programme start="20261219053500 +0000" stop="20261219065500 +0000" channel="OmanTVMubashir.om"><title lang="ar">نبت جنان</title></programme>
-<programme start="20261219065500 +0000" stop="20261219073000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الحادية عشر</title></programme>
-<programme start="20261219073000 +0000" stop="20261219081000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 6</title></programme>
-<programme start="20261219081000 +0000" stop="20261219083600 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان الظهر</title></programme>
-<programme start="20261219083600 +0000" stop="20261219090000 +0000" channel="OmanTVMubashir.om"><title lang="ar">متون</title></programme>
-<programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="OmanTVMubashir.om"><title lang="ar">وجهة</title></programme>
-<programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="OmanTVMubashir.om"><title lang="ar">حديث الشباب</title></programme>
-<programme start="20261219100000 +0000" stop="20261219103500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الثانية</title></programme>
-<programme start="20261219103500 +0000" stop="20261219111500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 24</title></programme>
-<programme start="20261219111500 +0000" stop="20261219112000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان العصر</title></programme>
-<programme start="20261219112000 +0000" stop="20261219114500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
-<programme start="20261219114500 +0000" stop="20261219120000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
-<programme start="20261219120000 +0000" stop="20261219121500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 46</title></programme>
-<programme start="20261219121500 +0000" stop="20261219123000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - غابة المعرفة - الحلقة 1</title></programme>
-<programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
-<programme start="20261219130000 +0000" stop="20261219134500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار عمان</title></programme>
-<programme start="20261219134500 +0000" stop="20261219143000 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان المغرب ينوه</title></programme>
-<programme start="20261219143000 +0000" stop="20261219144000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 5</title></programme>
-<programme start="20261219144000 +0000" stop="20261219144500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان العشاء</title></programme>
-<programme start="20261219144500 +0000" stop="20261219145500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
-<programme start="20261219145500 +0000" stop="20261219150000 +0000" channel="OmanTVMubashir.om"><title lang="ar">خير يبقى</title></programme>
-<programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
-<programme start="20261219153000 +0000" stop="20261219161500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 13</title></programme>
-<programme start="20261219161500 +0000" stop="20261219163000 +0000" channel="OmanTVMubashir.om"><title lang="ar">كنا هنا</title></programme>
-<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أفنان</title></programme>
-<programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="OmanTVMubashir.om"><title lang="ar">عمان في أسبوع</title></programme>
-<programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار العاشرة</title></programme>
-<programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="OmanTVMubashir.om"><title lang="ar">الافلام العربية</title></programme>
-<programme start="20261219193000 +0000" stop="20261219203000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="OmanSportsTV.om"><title lang="ar">لا يوجد جدول</title></programme>
+<programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="OmanSportsTV.om"><title lang="ar">///////البطولة العربية للاندية لكرة الطاولة</title></programme>
+<programme start="20261219220000 +0000" stop="20261219235000 +0000" channel="OmanSportsTV.om"><title lang="ar">صحار × الإتحاد - كأس جلالة السلطان 2024 - 2025 - دور الــ 16</title></programme>
+<programme start="20261219235000 +0000" stop="20261220020000 +0000" channel="OmanSportsTV.om"><title lang="ar">البرازيل × إيطاليا - دوري الامم لكرة الطائرة 2020</title></programme>
+<programme start="20261220020000 +0000" stop="20261220031100 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 30</title></programme>
+<programme start="20261220031100 +0000" stop="20261220035000 +0000" channel="OmanSportsTV.om"><title lang="ar">كواليس 2026 - الحلقة 3</title></programme>
+<programme start="20261220035000 +0000" stop="20261220052500 +0000" channel="OmanSportsTV.om"><title lang="ar">بولندا × أمريكا - بطولة كأس الأمم للهوكي - مسقط 2025</title></programme>
+<programme start="20261220052500 +0000" stop="20261220071800 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 10</title></programme>
+<programme start="20261220071800 +0000" stop="20261220080000 +0000" channel="OmanSportsTV.om"><title lang="ar">هولندا × الهند - كأس العالم لخماسيات الهوكي - مسقط 2024</title></programme>
+<programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 63</title></programme>
+<programme start="20261220090000 +0000" stop="20261220102300 +0000" channel="OmanSportsTV.om"><title lang="ar">البطولة الخليجية الــ42 للأندية لكرة اليد2026 - الحلقة 13</title></programme>
+<programme start="20261220102300 +0000" stop="20261220110000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
+<programme start="20261220110000 +0000" stop="20261220112000 +0000" channel="OmanSportsTV.om"><title lang="ar">النشرة الرياضية</title></programme>
+<programme start="20261220112000 +0000" stop="20261220131000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 11</title></programme>
+<programme start="20261220131000 +0000" stop="20261220140000 +0000" channel="OmanSportsTV.om"><title lang="ar">الجولة العالمية الخامسة لكرة اليد الشاطئية 2026 - الحلقة 16</title></programme>
+<programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 63</title></programme>
+<programme start="20261220150000 +0000" stop="20261220163000 +0000" channel="OmanSportsTV.om"><title lang="ar">صدى الجماهير 2026 - الحلقة 11</title></programme>
+<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="OmanSportsTV.om"><title lang="ar">التضامن</title></programme>
+<programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="OmanSportsTV.om"><title lang="ar">بطولة غرب آسيا الثانية للكرة الطائرة - مسقط 2026 - الحلقة 11</title></programme>
+<programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 12</title></programme>
+<programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباريات كأس جلالة السلطان لكرة القدم - 2026 - 2027 - الحلقة 12</title></programme>
+<programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 63</title></programme>
+<programme start="20261220220000 +0000" stop="20261220235000 +0000" channel="OmanSportsTV.om"><title lang="ar">النصر × نزوى - كأس جلالة السلطان 2024 - 2025 - دور الــ 16</title></programme>
+<programme start="20261220235000 +0000" stop="20261221020000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري الامم لكرة الطائرة 2020 - الحلقة 105</title></programme>
+<programme start="20261221020000 +0000" stop="20261221035000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري جندال لكرة القدم 2026 - 2027 - الحلقة 31</title></programme>
+<programme start="20261221035000 +0000" stop="20261221053000 +0000" channel="OmanSportsTV.om"><title lang="ar">دورة ألعاب التضامن الأسلامي</title></programme>
+<programme start="20261221053000 +0000" stop="20261221063000 +0000" channel="OmanSportsTV.om"><title lang="ar">هولندا × بولندا - كأس العالم لخماسيات الهوكي ( رجال ) - مسقط 2024</title></programme>
+<programme start="20261221063000 +0000" stop="20261221080000 +0000" channel="OmanSportsTV.om"><title lang="ar">صدى الجماهير 2026 - الحلقة 11</title></programme>
+<programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحدث - S2 - 2026 - الحلقة 64</title></programme>
+<programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="OmanSportsTV.om"><title lang="ar">البطولة الخليجية الــ42 للأندية لكرة اليد2026 - الحلقة 14</title></programme>
+<programme start="20261221110000 +0000" stop="20261221112000 +0000" channel="OmanSportsTV.om"><title lang="ar">النشرة الرياضية</title></programme>
+<programme start="20261221112000 +0000" stop="20261221131000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (كأس العرب +الأندية الخليجية)</title></programme>
+<programme start="20261221131000 +0000" stop="20261221140000 +0000" channel="OmanSportsTV.om"><title lang="ar">الـ10 لليد الشاطئية +الـ30 للطائرة الشاطئية</title></programme>
+<programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحـــــــدث - إعادة</title></programme>
+<programme start="20261221150000 +0000" stop="20261221170000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (الموسم الجديد)</title></programme>
+<programme start="20261221170000 +0000" stop="20261221190000 +0000" channel="OmanSportsTV.om"><title lang="ar">بطولة آسيا للرجال لكرة الطائرة - اليابان 2026</title></programme>
+<programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (الموسم الجديد)</title></programme>
+<programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (الموسم الجديد)</title></programme>
+<programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="OmanSportsTV.om"><title lang="ar">برنامج الحدث إعادة</title></programme>
+<programme start="20261221220000 +0000" stop="20261221235000 +0000" channel="OmanSportsTV.om"><title lang="ar">صحم × أهلي سداب - كأس جلالة السلطان 2024 - 2025 - دور الــ 16</title></programme>
+<programme start="20261221235000 +0000" stop="20261222020000 +0000" channel="OmanSportsTV.om"><title lang="ar">دوري الامم لكرة الطائرة 2020 - الحلقة 106</title></programme>
+<programme start="20261222020000 +0000" stop="20261222035000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم ارشيف الدوري</title></programme>
+<programme start="20261222035000 +0000" stop="20261222053000 +0000" channel="OmanSportsTV.om"><title lang="ar">دورة ألعاب التضامن الأسلامي</title></programme>
+<programme start="20261222053000 +0000" stop="20261222073000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (الموسم الجديد)</title></programme>
+<programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="OmanSportsTV.om"><title lang="ar">كأس العالم لخماسيات الهوكي</title></programme>
+<programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="OmanSportsTV.om"><title lang="ar">برنامج الحدث مباشر</title></programme>
+<programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة اليد أو الطائرة أو الهوكي</title></programme>
+<programme start="20261222110000 +0000" stop="20261222112000 +0000" channel="OmanSportsTV.om"><title lang="ar">النشرة الرياضية</title></programme>
+<programme start="20261222112000 +0000" stop="20261222131000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (كأس العرب +الأندية الخليجية)</title></programme>
+<programme start="20261222131000 +0000" stop="20261222140000 +0000" channel="OmanSportsTV.om"><title lang="ar">الـ10 لليد الشاطئية +الـ30 للطائرة الشاطئية</title></programme>
+<programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="OmanSportsTV.om"><title lang="ar">الحـــــــدث - إعادة</title></programme>
+<programme start="20261222150000 +0000" stop="20261222170000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (الموسم الجديد)</title></programme>
+<programme start="20261222170000 +0000" stop="20261222190000 +0000" channel="OmanSportsTV.om"><title lang="ar">بطولة آسيا للرجال لكرة الطائرة - اليابان 2026</title></programme>
+<programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="OmanSportsTV.om"><title lang="ar">مباراة في كرة القدم (الموسم الجديد)</title></programme>
+<programme start="20261219200000 +0000" stop="20261219201000 +0000" channel="OmanTV.om"><title lang="ar">لا يوجد جدول</title></programme>
+<programme start="20261219201000 +0000" stop="20261219210000 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الواحدة</title></programme>
+<programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="OmanTV.om"><title lang="ar">سكنى</title></programme>
+<programme start="20261219220000 +0000" stop="20261219222000 +0000" channel="OmanTV.om"><title lang="ar">كنا هنا</title></programme>
+<programme start="20261219222000 +0000" stop="20261219230000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 15</title></programme>
+<programme start="20261219230000 +0000" stop="20261219235000 +0000" channel="OmanTV.om"><title lang="ar">نقود وبنوك</title></programme>
+<programme start="20261219235000 +0000" stop="20261220003000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 13</title></programme>
+<programme start="20261220003000 +0000" stop="20261220004500 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
+<programme start="20261220004500 +0000" stop="20261220010000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
+<programme start="20261220010000 +0000" stop="20261220010600 +0000" channel="OmanTV.om"><title lang="ar">أذان الفجر</title></programme>
+<programme start="20261220010600 +0000" stop="20261220020000 +0000" channel="OmanTV.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261220020000 +0000" stop="20261220024500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 24</title></programme>
+<programme start="20261220024500 +0000" stop="20261220032000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 15</title></programme>
+<programme start="20261220032000 +0000" stop="20261220040000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261220040000 +0000" stop="20261220041500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 46</title></programme>
+<programme start="20261220041500 +0000" stop="20261220043000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261220043000 +0000" stop="20261220044500 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261220044500 +0000" stop="20261220052500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 13</title></programme>
+<programme start="20261220052500 +0000" stop="20261220053000 +0000" channel="OmanTV.om"><title lang="ar">عوافي ج9</title></programme>
+<programme start="20261220053000 +0000" stop="20261220065500 +0000" channel="OmanTV.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 186</title></programme>
+<programme start="20261220065500 +0000" stop="20261220073000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الحادية عشر</title></programme>
+<programme start="20261220073000 +0000" stop="20261220081000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 7</title></programme>
+<programme start="20261220081000 +0000" stop="20261220081500 +0000" channel="OmanTV.om"><title lang="ar">اذان الظهر</title></programme>
+<programme start="20261220081500 +0000" stop="20261220082700 +0000" channel="OmanTV.om"><title lang="ar">كنا هنا</title></programme>
+<programme start="20261220082700 +0000" stop="20261220090000 +0000" channel="OmanTV.om"><title lang="ar">أفنان</title></programme>
+<programme start="20261220090000 +0000" stop="20261220092500 +0000" channel="OmanTV.om"><title lang="ar">نبت جنان</title></programme>
+<programme start="20261220092500 +0000" stop="20261220100000 +0000" channel="OmanTV.om"><title lang="ar">مسار/اما بعد</title></programme>
+<programme start="20261220100000 +0000" stop="20261220103500 +0000" channel="OmanTV.om"><title lang="ar">أخبار الثانية</title></programme>
+<programme start="20261220103500 +0000" stop="20261220111500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 25</title></programme>
+<programme start="20261220111500 +0000" stop="20261220112000 +0000" channel="OmanTV.om"><title lang="ar">أذان العصر</title></programme>
+<programme start="20261220112000 +0000" stop="20261220114500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261220114500 +0000" stop="20261220120000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261220120000 +0000" stop="20261220121500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 47</title></programme>
+<programme start="20261220121500 +0000" stop="20261220123000 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261220130000 +0000" stop="20261220134500 +0000" channel="OmanTV.om"><title lang="ar">أخبار عمان</title></programme>
+<programme start="20261220134500 +0000" stop="20261220143000 +0000" channel="OmanTV.om"><title lang="ar">اذان المغرب ينوه</title></programme>
+<programme start="20261220143000 +0000" stop="20261220144000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 6</title></programme>
+<programme start="20261220144000 +0000" stop="20261220144500 +0000" channel="OmanTV.om"><title lang="ar">اذان العشاء</title></programme>
+<programme start="20261220144500 +0000" stop="20261220145500 +0000" channel="OmanTV.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
+<programme start="20261220145500 +0000" stop="20261220150000 +0000" channel="OmanTV.om"><title lang="ar">خير يبقى</title></programme>
+<programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="OmanTV.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
+<programme start="20261220153000 +0000" stop="20261220161500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 14</title></programme>
+<programme start="20261220161500 +0000" stop="20261220165500 +0000" channel="OmanTV.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 166</title></programme>
+<programme start="20261220165500 +0000" stop="20261220170000 +0000" channel="OmanTV.om"><title lang="ar">محاسن الأسلام</title></programme>
+<programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="OmanTV.om"><title lang="ar">برنامج سؤال أهل الذكر 2026 - الحلقة 20</title></programme>
+<programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="OmanTV.om"><title lang="ar">أخبار العاشرة</title></programme>
+<programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="OmanTV.om"><title lang="ar">بادر</title></programme>
+<programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261220200000 +0000" stop="20261220201000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261220201000 +0000" stop="20261220210000 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الواحدة</title></programme>
+<programme start="20261220213000 +0000" stop="20261220215000 +0000" channel="OmanTV.om"><title lang="ar">مسار/اما بعد</title></programme>
+<programme start="20261220215000 +0000" stop="20261220222000 +0000" channel="OmanTV.om"><title lang="ar">متون</title></programme>
+<programme start="20261220222000 +0000" stop="20261220230000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 16</title></programme>
+<programme start="20261220230000 +0000" stop="20261220235000 +0000" channel="OmanTV.om"><title lang="ar">قهوة الصباح</title></programme>
+<programme start="20261220235000 +0000" stop="20261221003000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 14</title></programme>
+<programme start="20261221003000 +0000" stop="20261221004500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261221004500 +0000" stop="20261221010000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
+<programme start="20261221010000 +0000" stop="20261221010600 +0000" channel="OmanTV.om"><title lang="ar">أذان الفجر</title></programme>
+<programme start="20261221010600 +0000" stop="20261221020000 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261221020000 +0000" stop="20261221024500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 25</title></programme>
+<programme start="20261221024500 +0000" stop="20261221032000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 16</title></programme>
+<programme start="20261221032000 +0000" stop="20261221040000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261221040000 +0000" stop="20261221041500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 47</title></programme>
+<programme start="20261221041500 +0000" stop="20261221043000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261221043000 +0000" stop="20261221044500 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261221044500 +0000" stop="20261221052500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 14</title></programme>
+<programme start="20261221052500 +0000" stop="20261221053000 +0000" channel="OmanTV.om"><title lang="ar">عوافي ج9</title></programme>
+<programme start="20261221053000 +0000" stop="20261221065500 +0000" channel="OmanTV.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 187</title></programme>
+<programme start="20261221065500 +0000" stop="20261221073000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الحادية عشر</title></programme>
+<programme start="20261221073000 +0000" stop="20261221081000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 8</title></programme>
+<programme start="20261221081000 +0000" stop="20261221081500 +0000" channel="OmanTV.om"><title lang="ar">اذان الظهر</title></programme>
+<programme start="20261221081500 +0000" stop="20261221090500 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261221090500 +0000" stop="20261221093000 +0000" channel="OmanTV.om"><title lang="ar">متون</title></programme>
+<programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="OmanTV.om"><title lang="ar">وجهة</title></programme>
+<programme start="20261221100000 +0000" stop="20261221103500 +0000" channel="OmanTV.om"><title lang="ar">أخبار الثانية</title></programme>
+<programme start="20261221103500 +0000" stop="20261221111500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 26</title></programme>
+<programme start="20261221111500 +0000" stop="20261221112000 +0000" channel="OmanTV.om"><title lang="ar">أذان العصر</title></programme>
+<programme start="20261221112000 +0000" stop="20261221114500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261221114500 +0000" stop="20261221120000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261221120000 +0000" stop="20261221121500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 48</title></programme>
+<programme start="20261221121500 +0000" stop="20261221123000 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261221130000 +0000" stop="20261221134500 +0000" channel="OmanTV.om"><title lang="ar">أخبار عمان</title></programme>
+<programme start="20261221134500 +0000" stop="20261221143000 +0000" channel="OmanTV.om"><title lang="ar">اذان المغرب ينوه</title></programme>
+<programme start="20261221143000 +0000" stop="20261221144000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 7</title></programme>
+<programme start="20261221144000 +0000" stop="20261221144500 +0000" channel="OmanTV.om"><title lang="ar">اذان العشاء</title></programme>
+<programme start="20261221144500 +0000" stop="20261221145500 +0000" channel="OmanTV.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
+<programme start="20261221145500 +0000" stop="20261221150000 +0000" channel="OmanTV.om"><title lang="ar">خير يبقى</title></programme>
+<programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="OmanTV.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
+<programme start="20261221153000 +0000" stop="20261221161500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 15</title></programme>
+<programme start="20261221161500 +0000" stop="20261221170000 +0000" channel="OmanTV.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="OmanTV.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 167</title></programme>
+<programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="OmanTV.om"><title lang="ar">أخبار العاشرة</title></programme>
+<programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="OmanTV.om"><title lang="ar">سكنى</title></programme>
+<programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261221200000 +0000" stop="20261221201000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261221201000 +0000" stop="20261221210000 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الواحدة</title></programme>
+<programme start="20261221213000 +0000" stop="20261221215000 +0000" channel="OmanTV.om"><title lang="ar">أفنان</title></programme>
+<programme start="20261221215000 +0000" stop="20261221222000 +0000" channel="OmanTV.om"><title lang="ar">مسار/اما بعد</title></programme>
+<programme start="20261221222000 +0000" stop="20261221230000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 17</title></programme>
+<programme start="20261221230000 +0000" stop="20261221235000 +0000" channel="OmanTV.om"><title lang="ar">قهوة الصباح</title></programme>
+<programme start="20261221235000 +0000" stop="20261222003000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 15</title></programme>
+<programme start="20261222003000 +0000" stop="20261222004500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261222004500 +0000" stop="20261222010000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
+<programme start="20261222010000 +0000" stop="20261222010600 +0000" channel="OmanTV.om"><title lang="ar">أذان الفجر</title></programme>
+<programme start="20261222010600 +0000" stop="20261222020000 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261222020000 +0000" stop="20261222024500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 26</title></programme>
+<programme start="20261222024500 +0000" stop="20261222032000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 17</title></programme>
+<programme start="20261222032000 +0000" stop="20261222040000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261222040000 +0000" stop="20261222041500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 48</title></programme>
+<programme start="20261222041500 +0000" stop="20261222043000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261222043000 +0000" stop="20261222044500 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261222044500 +0000" stop="20261222052500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 15</title></programme>
+<programme start="20261222052500 +0000" stop="20261222053000 +0000" channel="OmanTV.om"><title lang="ar">عوافي ج9</title></programme>
+<programme start="20261222053000 +0000" stop="20261222065500 +0000" channel="OmanTV.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 188</title></programme>
+<programme start="20261222065500 +0000" stop="20261222073000 +0000" channel="OmanTV.om"><title lang="ar">أخبار الحادية عشر</title></programme>
+<programme start="20261222073000 +0000" stop="20261222081000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 9</title></programme>
+<programme start="20261222081000 +0000" stop="20261222081500 +0000" channel="OmanTV.om"><title lang="ar">اذان الظهر</title></programme>
+<programme start="20261222081500 +0000" stop="20261222090500 +0000" channel="OmanTV.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261222090500 +0000" stop="20261222100000 +0000" channel="OmanTV.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261222100000 +0000" stop="20261222103500 +0000" channel="OmanTV.om"><title lang="ar">أخبار الثانية</title></programme>
+<programme start="20261222103500 +0000" stop="20261222111500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 27</title></programme>
+<programme start="20261222111500 +0000" stop="20261222112000 +0000" channel="OmanTV.om"><title lang="ar">أذان العصر</title></programme>
+<programme start="20261222112000 +0000" stop="20261222114500 +0000" channel="OmanTV.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261222114500 +0000" stop="20261222120000 +0000" channel="OmanTV.om"><title lang="ar">قصص الايات في القران - الحلقة 1</title></programme>
+<programme start="20261222120000 +0000" stop="20261222121500 +0000" channel="OmanTV.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 49</title></programme>
+<programme start="20261222121500 +0000" stop="20261222123000 +0000" channel="OmanTV.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261222130000 +0000" stop="20261222134500 +0000" channel="OmanTV.om"><title lang="ar">أخبار عمان</title></programme>
+<programme start="20261222134500 +0000" stop="20261222143000 +0000" channel="OmanTV.om"><title lang="ar">اذان المغرب ينوه</title></programme>
+<programme start="20261222143000 +0000" stop="20261222144000 +0000" channel="OmanTV.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 8</title></programme>
+<programme start="20261222144000 +0000" stop="20261222144500 +0000" channel="OmanTV.om"><title lang="ar">اذان العشاء</title></programme>
+<programme start="20261222144500 +0000" stop="20261222145500 +0000" channel="OmanTV.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
+<programme start="20261222145500 +0000" stop="20261222150000 +0000" channel="OmanTV.om"><title lang="ar">خير يبقى</title></programme>
+<programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="OmanTV.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
+<programme start="20261222153000 +0000" stop="20261222161500 +0000" channel="OmanTV.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 16</title></programme>
+<programme start="20261222161500 +0000" stop="20261222163000 +0000" channel="OmanTV.om"><title lang="ar">وجهة</title></programme>
+<programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="OmanTV.om"><title lang="ar">أما بعد/مسار</title></programme>
+<programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="OmanTV.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 168</title></programme>
+<programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="OmanTV.om"><title lang="ar">أخبار العاشرة</title></programme>
+<programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="OmanTV.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261222193000 +0000" stop="20261222203000 +0000" channel="OmanTV.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261219200000 +0000" stop="20261219201500 +0000" channel="OmanTVCultural.om"><title lang="ar">لا يوجد جدول</title></programme>
+<programme start="20261219201500 +0000" stop="20261219204000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي طرقات وعرة - الحلقة 20</title></programme>
+<programme start="20261219204000 +0000" stop="20261219210000 +0000" channel="OmanTVCultural.om"><title lang="ar">لا يوجد جدول</title></programme>
+<programme start="20261219210000 +0000" stop="20261219211500 +0000" channel="OmanTVCultural.om"><title lang="ar">R1 أخبار الثقافة</title></programme>
+<programme start="20261219211500 +0000" stop="20261219212000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - روائع من اليابان - الحلقة 150</title></programme>
+<programme start="20261219212000 +0000" stop="20261219221000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ عشاق السفر - الحلقة 2</title></programme>
+<programme start="20261219221000 +0000" stop="20261219230000 +0000" channel="OmanTVCultural.om"><title lang="ar">الاوركسترا السمفونية السلطانية العمانية</title></programme>
+<programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - الزامل</title></programme>
+<programme start="20261219233000 +0000" stop="20261220002000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ضفاف ج4 - الحلقة 42</title></programme>
+<programme start="20261220002000 +0000" stop="20261220012000 +0000" channel="OmanTVCultural.om"><title lang="ar">جلسات أيام بيت الزبير للسرد - 2023 - الحلقة 5</title></programme>
+<programme start="20261220012000 +0000" stop="20261220014000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم الأشجار</title></programme>
+<programme start="20261220014000 +0000" stop="20261220022500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 1</title></programme>
+<programme start="20261220022500 +0000" stop="20261220025500 +0000" channel="OmanTVCultural.om"><title lang="ar">سبحانك ربي - الحلقة 20</title></programme>
+<programme start="20261220025500 +0000" stop="20261220031000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أسرار الدماغ ج2</title></programme>
+<programme start="20261220031000 +0000" stop="20261220033500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ من عبق اللغة _ ج3 - الحلقة 8</title></programme>
+<programme start="20261220033500 +0000" stop="20261220040000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالمنا الاخضر - الحلقة 25</title></programme>
+<programme start="20261220040000 +0000" stop="20261220042500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الوصول الى النجوم</title></programme>
+<programme start="20261220042500 +0000" stop="20261220043000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - فيتامينات</title></programme>
+<programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 3</title></programme>
+<programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ رحلة المخطوط العربي - الحلقة 21</title></programme>
+<programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج افريقيا قارة المستقبل</title></programme>
+<programme start="20261220060000 +0000" stop="20261220062500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج قفزات مذهلة</title></programme>
+<programme start="20261220062500 +0000" stop="20261220065000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - حيوانات غيرت مجرى التاريخ</title></programme>
+<programme start="20261220065000 +0000" stop="20261220070000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - إرث حضارة</title></programme>
+<programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - أعلام الشعر المعاصر - الموسم الثاني - الحلقة 21</title></programme>
+<programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز الصحراء - الحلقة 26</title></programme>
+<programme start="20261220080000 +0000" stop="20261220083000 +0000" channel="OmanTVCultural.om"><title lang="ar">الزراعة من اجل الكوكب</title></programme>
+<programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج الثقافي - أسرار الحياة والكون - الحلقة 7</title></programme>
+<programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - المسافر - الحلقة 23</title></programme>
+<programme start="20261220093000 +0000" stop="20261220095500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
+<programme start="20261220095500 +0000" stop="20261220100000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أبجديات ثقافية - الحلقة 1</title></programme>
+<programme start="20261220100000 +0000" stop="20261220101500 +0000" channel="OmanTVCultural.om"><title lang="ar">R2 أخبار الثقافة</title></programme>
+<programme start="20261220101500 +0000" stop="20261220103000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 21</title></programme>
+<programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - عالم الأفلام - الحلقة 29</title></programme>
+<programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - العلاج من الطبيعة - الحلقة 3</title></programme>
+<programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - اماكن خلابة - الحلقة 1</title></programme>
+<programme start="20261220120000 +0000" stop="20261220124500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي اعلام الشعر العربي الموسم الرابع</title></programme>
+<programme start="20261220124500 +0000" stop="20261220125000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ روائع من اليابان - الحلقة 80</title></programme>
+<programme start="20261220125000 +0000" stop="20261220132000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - مآثر - الحلقة 21</title></programme>
+<programme start="20261220132000 +0000" stop="20261220135000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
+<programme start="20261220135000 +0000" stop="20261220142000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - الأمن الغذائي - الحلقة 2</title></programme>
+<programme start="20261220142000 +0000" stop="20261220144500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم المعرفة - الحلقة 9</title></programme>
+<programme start="20261220144500 +0000" stop="20261220151500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 11</title></programme>
+<programme start="20261220151500 +0000" stop="20261220154500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 3</title></programme>
+<programme start="20261220154500 +0000" stop="20261220160000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ثقافي - صنعة - الحلقة 3</title></programme>
+<programme start="20261220160000 +0000" stop="20261220161500 +0000" channel="OmanTVCultural.om"><title lang="ar">أخبار الثقافة مباشر</title></programme>
+<programme start="20261220161500 +0000" stop="20261220163000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - زيوت عطرية</title></programme>
+<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - سفر وأثر - الحلقة 1</title></programme>
+<programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي المستقبل الحلم - الحلقة 12</title></programme>
+<programme start="20261220180000 +0000" stop="20261220185000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - اختراعات عظيمة - الحلقة 13</title></programme>
+<programme start="20261220185000 +0000" stop="20261220190000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - بوصلة</title></programme>
+<programme start="20261220190000 +0000" stop="20261220194500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أهل الأدب</title></programme>
+<programme start="20261220194500 +0000" stop="20261220204500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 21</title></programme>
+<programme start="20261220200000 +0000" stop="20261220201500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 21</title></programme>
+<programme start="20261220201500 +0000" stop="20261220204000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي طرقات وعرة - الحلقة 1</title></programme>
+<programme start="20261220204000 +0000" stop="20261220205500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي - حكاية أغنية - الحلقة 8</title></programme>
+<programme start="20261220205500 +0000" stop="20261220210000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - هل تعلم ج2 - الحلقة 23</title></programme>
+<programme start="20261220210000 +0000" stop="20261220211500 +0000" channel="OmanTVCultural.om"><title lang="ar">R1 أخبار الثقافة</title></programme>
+<programme start="20261220211500 +0000" stop="20261220212000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - روائع من اليابان - الحلقة 151</title></programme>
+<programme start="20261220212000 +0000" stop="20261220221000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ عشاق السفر - الحلقة 3</title></programme>
+<programme start="20261220221000 +0000" stop="20261220230000 +0000" channel="OmanTVCultural.om"><title lang="ar">الاوركسترا السمفونية السلطانية العمانية</title></programme>
+<programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي من روسيا - ترويكا - الحلقة 13</title></programme>
+<programme start="20261220233000 +0000" stop="20261221002000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج مساءات ثقافية - الحلقة 35</title></programme>
+<programme start="20261221002000 +0000" stop="20261221012000 +0000" channel="OmanTVCultural.om"><title lang="ar">جلسات أيام بيت الزبير للسرد - 2023 - الحلقة 1</title></programme>
+<programme start="20261221012000 +0000" stop="20261221014000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم الأشجار</title></programme>
+<programme start="20261221014000 +0000" stop="20261221022500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 2</title></programme>
+<programme start="20261221022500 +0000" stop="20261221025500 +0000" channel="OmanTVCultural.om"><title lang="ar">سبحانك ربي - الحلقة 21</title></programme>
+<programme start="20261221025500 +0000" stop="20261221031000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - حارات</title></programme>
+<programme start="20261221031000 +0000" stop="20261221033500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ من عبق اللغة _ ج3 - الحلقة 9</title></programme>
+<programme start="20261221033500 +0000" stop="20261221040000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالمنا الاخضر - الحلقة 26</title></programme>
+<programme start="20261221040000 +0000" stop="20261221042500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الوصول الى النجوم</title></programme>
+<programme start="20261221042500 +0000" stop="20261221043000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - فيتامينات</title></programme>
+<programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 4</title></programme>
+<programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ رحلة المخطوط العربي - الحلقة 22</title></programme>
+<programme start="20261221053000 +0000" stop="20261221060000 +0000" channel="OmanTVCultural.om"/>
+<programme start="20261221060000 +0000" stop="20261221065000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - غرائب الصحاري - الحلقة 2</title></programme>
+<programme start="20261221065000 +0000" stop="20261221070000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - إرث حضارة</title></programme>
+<programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - أعلام الشعر المعاصر - الموسم الثاني - الحلقة 22</title></programme>
+<programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - كنوز الصحراء - الحلقة 1</title></programme>
+<programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="OmanTVCultural.om"><title lang="ar">الزراعة من اجل الكوكب</title></programme>
+<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج الثقافي - أسرار الحياة والكون - الحلقة 8</title></programme>
+<programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - المسافر - الحلقة 24</title></programme>
+<programme start="20261221093000 +0000" stop="20261221095500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
+<programme start="20261221095500 +0000" stop="20261221100000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أبجديات ثقافية - الحلقة 2</title></programme>
+<programme start="20261221100000 +0000" stop="20261221101500 +0000" channel="OmanTVCultural.om"><title lang="ar">R2 أخبار الثقافة</title></programme>
+<programme start="20261221101500 +0000" stop="20261221103000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 22</title></programme>
+<programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - عالم الأفلام - الحلقة 30</title></programme>
+<programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - العلاج من الطبيعة - الحلقة 4</title></programme>
+<programme start="20261221113000 +0000" stop="20261221120000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - اماكن خلابة - الحلقة 2</title></programme>
+<programme start="20261221120000 +0000" stop="20261221124500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي اعلام الشعر العربي الموسم الرابع</title></programme>
+<programme start="20261221124500 +0000" stop="20261221125000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ روائع من اليابان - الحلقة 81</title></programme>
+<programme start="20261221125000 +0000" stop="20261221132000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - مآثر - الحلقة 22</title></programme>
+<programme start="20261221132000 +0000" stop="20261221135000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
+<programme start="20261221135000 +0000" stop="20261221142000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - الأمن الغذائي - الحلقة 3</title></programme>
+<programme start="20261221142000 +0000" stop="20261221144500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم المعرفة - الحلقة 10</title></programme>
+<programme start="20261221144500 +0000" stop="20261221151500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 12</title></programme>
+<programme start="20261221151500 +0000" stop="20261221154500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 4</title></programme>
+<programme start="20261221154500 +0000" stop="20261221160000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ثقافي - صنعة - الحلقة 4</title></programme>
+<programme start="20261221160000 +0000" stop="20261221161500 +0000" channel="OmanTVCultural.om"><title lang="ar">أخبار الثقافة مباشر</title></programme>
+<programme start="20261221161500 +0000" stop="20261221163000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - زيوت عطرية</title></programme>
+<programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - عن السينما</title></programme>
+<programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - قلب مدينة</title></programme>
+<programme start="20261221180000 +0000" stop="20261221185000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ضفاف ج4 - الحلقة 41</title></programme>
+<programme start="20261221185000 +0000" stop="20261221190000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - بوصلة</title></programme>
+<programme start="20261221190000 +0000" stop="20261221194500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أهل الأدب</title></programme>
+<programme start="20261221194500 +0000" stop="20261221204500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 22</title></programme>
+<programme start="20261221200000 +0000" stop="20261221201500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 22</title></programme>
+<programme start="20261221201500 +0000" stop="20261221204000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي طرقات وعرة - الحلقة 2</title></programme>
+<programme start="20261221204000 +0000" stop="20261221205500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي - حكاية أغنية - الحلقة 8</title></programme>
+<programme start="20261221205500 +0000" stop="20261221210000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - هل تعلم ج2 - الحلقة 24</title></programme>
+<programme start="20261221210000 +0000" stop="20261221211500 +0000" channel="OmanTVCultural.om"><title lang="ar">R1 أخبار الثقافة</title></programme>
+<programme start="20261221211500 +0000" stop="20261221212000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - روائع من اليابان - الحلقة 152</title></programme>
+<programme start="20261221212000 +0000" stop="20261221221000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي _ عشاق السفر - الحلقة 4</title></programme>
+<programme start="20261221221000 +0000" stop="20261221230000 +0000" channel="OmanTVCultural.om"><title lang="ar">الاوركسترا السمفونية السلطانية العمانية</title></programme>
+<programme start="20261221230000 +0000" stop="20261221233000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - شطر الحكاية - ج4</title></programme>
+<programme start="20261221233000 +0000" stop="20261222002000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - المسافر البيئي - الحلقة 2</title></programme>
+<programme start="20261222002000 +0000" stop="20261222012000 +0000" channel="OmanTVCultural.om"><title lang="ar">جلسات أيام بيت الزبير للسرد - 2023 - الحلقة 7</title></programme>
+<programme start="20261222012000 +0000" stop="20261222014000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم الأشجار</title></programme>
+<programme start="20261222014000 +0000" stop="20261222022500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 3</title></programme>
+<programme start="20261222022500 +0000" stop="20261222025500 +0000" channel="OmanTVCultural.om"><title lang="ar">سبحانك ربي - الحلقة 22</title></programme>
+<programme start="20261222025500 +0000" stop="20261222031000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - حارات</title></programme>
+<programme start="20261222031000 +0000" stop="20261222033500 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ من عبق اللغة _ ج3 - الحلقة 10</title></programme>
+<programme start="20261222033500 +0000" stop="20261222040000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالمنا الاخضر - الحلقة 1</title></programme>
+<programme start="20261222040000 +0000" stop="20261222042500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الوصول الى النجوم</title></programme>
+<programme start="20261222042500 +0000" stop="20261222043000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - فيتامينات</title></programme>
+<programme start="20261222043000 +0000" stop="20261222050000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 5</title></programme>
+<programme start="20261222050000 +0000" stop="20261222053000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ رحلة المخطوط العربي - الحلقة 23</title></programme>
+<programme start="20261222053000 +0000" stop="20261222060000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - سوبر جير</title></programme>
+<programme start="20261222060000 +0000" stop="20261222062500 +0000" channel="OmanTVCultural.om"/>
+<programme start="20261222062500 +0000" stop="20261222065000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي داخل العقل - الحلقة 12</title></programme>
+<programme start="20261222065000 +0000" stop="20261222070000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - إرث حضارة</title></programme>
+<programme start="20261222070000 +0000" stop="20261222073000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - أعلام الشعر المعاصر - الموسم الثاني - الحلقة 23</title></programme>
+<programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="OmanTVCultural.om"><title lang="ar">وثائقيات من روسيا - الحلقة 26</title></programme>
+<programme start="20261222080000 +0000" stop="20261222083000 +0000" channel="OmanTVCultural.om"><title lang="ar">الزراعة من اجل الكوكب</title></programme>
+<programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج الثقافي - أسرار الحياة والكون - الحلقة 9</title></programme>
+<programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - المسافر - الحلقة 25</title></programme>
+<programme start="20261222093000 +0000" stop="20261222095500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
+<programme start="20261222095500 +0000" stop="20261222100000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أبجديات ثقافية - الحلقة 3</title></programme>
+<programme start="20261222100000 +0000" stop="20261222101500 +0000" channel="OmanTVCultural.om"><title lang="ar">R2 أخبار الثقافة</title></programme>
+<programme start="20261222101500 +0000" stop="20261222103000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي مقاهي عتيقة - الحلقة 23</title></programme>
+<programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - عالم الأفلام - الحلقة 31</title></programme>
+<programme start="20261222110000 +0000" stop="20261222113000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - العلاج من الطبيعة - الحلقة 5</title></programme>
+<programme start="20261222113000 +0000" stop="20261222120000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - اماكن خلابة - الحلقة 3</title></programme>
+<programme start="20261222120000 +0000" stop="20261222124500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي اعلام الشعر العربي الموسم الرابع</title></programme>
+<programme start="20261222124500 +0000" stop="20261222125000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج _ روائع من اليابان - الحلقة 82</title></programme>
+<programme start="20261222125000 +0000" stop="20261222132000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - مآثر - الحلقة 23</title></programme>
+<programme start="20261222132000 +0000" stop="20261222135000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - رحلة الاستكشاف</title></programme>
+<programme start="20261222135000 +0000" stop="20261222142000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الوثائقي - الأمن الغذائي - الحلقة 4</title></programme>
+<programme start="20261222142000 +0000" stop="20261222144500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - عالم المعرفة - الحلقة 11</title></programme>
+<programme start="20261222144500 +0000" stop="20261222151500 +0000" channel="OmanTVCultural.om"><title lang="ar">بحيرات وجبال - الحلقة 13</title></programme>
+<programme start="20261222151500 +0000" stop="20261222154500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - الفضاء الشاسع - الحلقة 5</title></programme>
+<programme start="20261222154500 +0000" stop="20261222160000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج ثقافي - صنعة - الحلقة 5</title></programme>
+<programme start="20261222160000 +0000" stop="20261222161500 +0000" channel="OmanTVCultural.om"><title lang="ar">أخبار الثقافة مباشر</title></programme>
+<programme start="20261222161500 +0000" stop="20261222163000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - زيوت عطرية</title></programme>
+<programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج وثائقي من روسيا - ترويكا - الحلقة 13</title></programme>
+<programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي ذاكرة السينما - الحلقة 13</title></programme>
+<programme start="20261222180000 +0000" stop="20261222185000 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - اختراعات عظيمة - الحلقة 14</title></programme>
+<programme start="20261222185000 +0000" stop="20261222190000 +0000" channel="OmanTVCultural.om"><title lang="ar">برنامج - بوصلة</title></programme>
+<programme start="20261222190000 +0000" stop="20261222194500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي - أهل الأدب</title></programme>
+<programme start="20261222194500 +0000" stop="20261222204500 +0000" channel="OmanTVCultural.om"><title lang="ar">البرنامج الثقافي أرض ونار - تطور فن الطبخ - الحلقة 23</title></programme>
+<programme start="20261219200000 +0000" stop="20261219201000 +0000" channel="OmanTVMubashir.om"><title lang="ar">لا يوجد جدول</title></programme>
+<programme start="20261219201000 +0000" stop="20261219210000 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الواحدة</title></programme>
+<programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="OmanTVMubashir.om"><title lang="ar">سكنى</title></programme>
+<programme start="20261219220000 +0000" stop="20261219222000 +0000" channel="OmanTVMubashir.om"><title lang="ar">كنا هنا</title></programme>
+<programme start="20261219222000 +0000" stop="20261219230000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 15</title></programme>
+<programme start="20261219230000 +0000" stop="20261219235000 +0000" channel="OmanTVMubashir.om"><title lang="ar">نقود وبنوك</title></programme>
+<programme start="20261219235000 +0000" stop="20261220003000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 13</title></programme>
+<programme start="20261220003000 +0000" stop="20261220004500 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الثقافي - طاقة الحياة والكون</title></programme>
+<programme start="20261220004500 +0000" stop="20261220010000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
+<programme start="20261220010000 +0000" stop="20261220010600 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان الفجر</title></programme>
+<programme start="20261220010600 +0000" stop="20261220020000 +0000" channel="OmanTVMubashir.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261220020000 +0000" stop="20261220024500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 24</title></programme>
+<programme start="20261220024500 +0000" stop="20261220032000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 15</title></programme>
+<programme start="20261220032000 +0000" stop="20261220040000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261220040000 +0000" stop="20261220041500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 46</title></programme>
+<programme start="20261220041500 +0000" stop="20261220043000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261220043000 +0000" stop="20261220044500 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261220044500 +0000" stop="20261220052500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 13</title></programme>
+<programme start="20261220052500 +0000" stop="20261220053000 +0000" channel="OmanTVMubashir.om"><title lang="ar">عوافي ج9</title></programme>
+<programme start="20261220053000 +0000" stop="20261220065500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 186</title></programme>
+<programme start="20261220065500 +0000" stop="20261220073000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الحادية عشر</title></programme>
+<programme start="20261220073000 +0000" stop="20261220081000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 7</title></programme>
+<programme start="20261220081000 +0000" stop="20261220081500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان الظهر</title></programme>
+<programme start="20261220081500 +0000" stop="20261220082700 +0000" channel="OmanTVMubashir.om"><title lang="ar">كنا هنا</title></programme>
+<programme start="20261220082700 +0000" stop="20261220090000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أفنان</title></programme>
+<programme start="20261220090000 +0000" stop="20261220092500 +0000" channel="OmanTVMubashir.om"><title lang="ar">نبت جنان</title></programme>
+<programme start="20261220092500 +0000" stop="20261220100000 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسار/اما بعد</title></programme>
+<programme start="20261220100000 +0000" stop="20261220103500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الثانية</title></programme>
+<programme start="20261220103500 +0000" stop="20261220111500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 25</title></programme>
+<programme start="20261220111500 +0000" stop="20261220112000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان العصر</title></programme>
+<programme start="20261220112000 +0000" stop="20261220114500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261220114500 +0000" stop="20261220120000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261220120000 +0000" stop="20261220121500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 47</title></programme>
+<programme start="20261220121500 +0000" stop="20261220123000 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261220130000 +0000" stop="20261220134500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار عمان</title></programme>
+<programme start="20261220134500 +0000" stop="20261220143000 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان المغرب ينوه</title></programme>
+<programme start="20261220143000 +0000" stop="20261220144000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 6</title></programme>
+<programme start="20261220144000 +0000" stop="20261220144500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان العشاء</title></programme>
+<programme start="20261220144500 +0000" stop="20261220145500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
+<programme start="20261220145500 +0000" stop="20261220150000 +0000" channel="OmanTVMubashir.om"><title lang="ar">خير يبقى</title></programme>
+<programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
+<programme start="20261220153000 +0000" stop="20261220161500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 14</title></programme>
+<programme start="20261220161500 +0000" stop="20261220165500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 166</title></programme>
+<programme start="20261220165500 +0000" stop="20261220170000 +0000" channel="OmanTVMubashir.om"><title lang="ar">محاسن الأسلام</title></programme>
+<programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج سؤال أهل الذكر 2026 - الحلقة 20</title></programme>
+<programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار العاشرة</title></programme>
+<programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="OmanTVMubashir.om"><title lang="ar">بادر</title></programme>
+<programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261220200000 +0000" stop="20261220201000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261220201000 +0000" stop="20261220210000 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الواحدة</title></programme>
+<programme start="20261220213000 +0000" stop="20261220215000 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسار/اما بعد</title></programme>
+<programme start="20261220215000 +0000" stop="20261220222000 +0000" channel="OmanTVMubashir.om"><title lang="ar">متون</title></programme>
+<programme start="20261220222000 +0000" stop="20261220230000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 16</title></programme>
+<programme start="20261220230000 +0000" stop="20261220235000 +0000" channel="OmanTVMubashir.om"><title lang="ar">قهوة الصباح</title></programme>
+<programme start="20261220235000 +0000" stop="20261221003000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 14</title></programme>
+<programme start="20261221003000 +0000" stop="20261221004500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261221004500 +0000" stop="20261221010000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
+<programme start="20261221010000 +0000" stop="20261221010600 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان الفجر</title></programme>
+<programme start="20261221010600 +0000" stop="20261221020000 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261221020000 +0000" stop="20261221024500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 25</title></programme>
+<programme start="20261221024500 +0000" stop="20261221032000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 16</title></programme>
+<programme start="20261221032000 +0000" stop="20261221040000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261221040000 +0000" stop="20261221041500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 47</title></programme>
+<programme start="20261221041500 +0000" stop="20261221043000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261221043000 +0000" stop="20261221044500 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261221044500 +0000" stop="20261221052500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 14</title></programme>
+<programme start="20261221052500 +0000" stop="20261221053000 +0000" channel="OmanTVMubashir.om"><title lang="ar">عوافي ج9</title></programme>
+<programme start="20261221053000 +0000" stop="20261221065500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 187</title></programme>
+<programme start="20261221065500 +0000" stop="20261221073000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الحادية عشر</title></programme>
+<programme start="20261221073000 +0000" stop="20261221081000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 8</title></programme>
+<programme start="20261221081000 +0000" stop="20261221081500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان الظهر</title></programme>
+<programme start="20261221081500 +0000" stop="20261221090500 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261221090500 +0000" stop="20261221093000 +0000" channel="OmanTVMubashir.om"><title lang="ar">متون</title></programme>
+<programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="OmanTVMubashir.om"><title lang="ar">وجهة</title></programme>
+<programme start="20261221100000 +0000" stop="20261221103500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الثانية</title></programme>
+<programme start="20261221103500 +0000" stop="20261221111500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 26</title></programme>
+<programme start="20261221111500 +0000" stop="20261221112000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان العصر</title></programme>
+<programme start="20261221112000 +0000" stop="20261221114500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261221114500 +0000" stop="20261221120000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261221120000 +0000" stop="20261221121500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 48</title></programme>
+<programme start="20261221121500 +0000" stop="20261221123000 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261221130000 +0000" stop="20261221134500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار عمان</title></programme>
+<programme start="20261221134500 +0000" stop="20261221143000 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان المغرب ينوه</title></programme>
+<programme start="20261221143000 +0000" stop="20261221144000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 7</title></programme>
+<programme start="20261221144000 +0000" stop="20261221144500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان العشاء</title></programme>
+<programme start="20261221144500 +0000" stop="20261221145500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
+<programme start="20261221145500 +0000" stop="20261221150000 +0000" channel="OmanTVMubashir.om"><title lang="ar">خير يبقى</title></programme>
+<programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
+<programme start="20261221153000 +0000" stop="20261221161500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 15</title></programme>
+<programme start="20261221161500 +0000" stop="20261221170000 +0000" channel="OmanTVMubashir.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 167</title></programme>
+<programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار العاشرة</title></programme>
+<programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="OmanTVMubashir.om"><title lang="ar">سكنى</title></programme>
+<programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261221200000 +0000" stop="20261221201000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
+<programme start="20261221201000 +0000" stop="20261221210000 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الواحدة</title></programme>
+<programme start="20261221213000 +0000" stop="20261221215000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أفنان</title></programme>
+<programme start="20261221215000 +0000" stop="20261221222000 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسار/اما بعد</title></programme>
+<programme start="20261221222000 +0000" stop="20261221230000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 17</title></programme>
+<programme start="20261221230000 +0000" stop="20261221235000 +0000" channel="OmanTVMubashir.om"><title lang="ar">قهوة الصباح</title></programme>
+<programme start="20261221235000 +0000" stop="20261222003000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 15</title></programme>
+<programme start="20261222003000 +0000" stop="20261222004500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261222004500 +0000" stop="20261222010000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج الديني - آية و معنى ج7</title></programme>
+<programme start="20261222010000 +0000" stop="20261222010600 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان الفجر</title></programme>
+<programme start="20261222010600 +0000" stop="20261222020000 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261222020000 +0000" stop="20261222024500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 26</title></programme>
+<programme start="20261222024500 +0000" stop="20261222032000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الخليجي - من كثر حبي لك - الحلقة 17</title></programme>
+<programme start="20261222032000 +0000" stop="20261222040000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكارتوني - الأحاديث القدسية</title></programme>
+<programme start="20261222040000 +0000" stop="20261222041500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 48</title></programme>
+<programme start="20261222041500 +0000" stop="20261222043000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261222043000 +0000" stop="20261222044500 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261222044500 +0000" stop="20261222052500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 15</title></programme>
+<programme start="20261222052500 +0000" stop="20261222053000 +0000" channel="OmanTVMubashir.om"><title lang="ar">عوافي ج9</title></programme>
+<programme start="20261222053000 +0000" stop="20261222065500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج قهوة الصباح 2026 - الحلقة 188</title></programme>
+<programme start="20261222065500 +0000" stop="20261222073000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الحادية عشر</title></programme>
+<programme start="20261222073000 +0000" stop="20261222081000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل المحلي - بقايا الزمن - الحلقة 9</title></programme>
+<programme start="20261222081000 +0000" stop="20261222081500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان الظهر</title></programme>
+<programme start="20261222081500 +0000" stop="20261222090500 +0000" channel="OmanTVMubashir.om"><title lang="ar">من عمان</title></programme>
+<programme start="20261222090500 +0000" stop="20261222100000 +0000" channel="OmanTVMubashir.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261222100000 +0000" stop="20261222103500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار الثانية</title></programme>
+<programme start="20261222103500 +0000" stop="20261222111500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل البدوي - نشميات البادية - الحلقة 27</title></programme>
+<programme start="20261222111500 +0000" stop="20261222112000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أذان العصر</title></programme>
+<programme start="20261222112000 +0000" stop="20261222114500 +0000" channel="OmanTVMubashir.om"><title lang="ar">طاقة الحياة والكون</title></programme>
+<programme start="20261222114500 +0000" stop="20261222120000 +0000" channel="OmanTVMubashir.om"><title lang="ar">قصص الايات في القران - الحلقة 1</title></programme>
+<programme start="20261222120000 +0000" stop="20261222121500 +0000" channel="OmanTVMubashir.om"><title lang="ar">مسلسل الاطفال - ساعي البريد ج2 - الحلقة 49</title></programme>
+<programme start="20261222121500 +0000" stop="20261222123000 +0000" channel="OmanTVMubashir.om"><title lang="ar">الرسوم متحركة - عندي سؤال</title></programme>
+<programme start="20261222123000 +0000" stop="20261222130000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل الكرتوني - فريق إطفاء ورد</title></programme>
+<programme start="20261222130000 +0000" stop="20261222134500 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار عمان</title></programme>
+<programme start="20261222134500 +0000" stop="20261222143000 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان المغرب ينوه</title></programme>
+<programme start="20261222143000 +0000" stop="20261222144000 +0000" channel="OmanTVMubashir.om"><title lang="ar">البرنامج العلمي - حصاد - الحلقة 8</title></programme>
+<programme start="20261222144000 +0000" stop="20261222144500 +0000" channel="OmanTVMubashir.om"><title lang="ar">اذان العشاء</title></programme>
+<programme start="20261222144500 +0000" stop="20261222145500 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - ولنا أثر</title></programme>
+<programme start="20261222145500 +0000" stop="20261222150000 +0000" channel="OmanTVMubashir.om"><title lang="ar">خير يبقى</title></programme>
+<programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار اللغة الانجليزية</title></programme>
+<programme start="20261222153000 +0000" stop="20261222161500 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل السوري - اليتيم - الحلقة 16</title></programme>
+<programme start="20261222161500 +0000" stop="20261222163000 +0000" channel="OmanTVMubashir.om"><title lang="ar">وجهة</title></programme>
+<programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أما بعد/مسار</title></programme>
+<programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="OmanTVMubashir.om"><title lang="ar">برنامج - من عمان 2026 - الحلقة 168</title></programme>
+<programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="OmanTVMubashir.om"><title lang="ar">أخبار العاشرة</title></programme>
+<programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="OmanTVMubashir.om"><title lang="ar">حديث الشباب</title></programme>
+<programme start="20261222193000 +0000" stop="20261222203000 +0000" channel="OmanTVMubashir.om"><title lang="ar">المسلسل العماني/نظر عيني</title></programme>
 </tv>
