@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261218">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261221">
 <channel id="TV3Plus.lv@SD"><display-name>3+</display-name><icon src="https://i.imgur.com/oWLnYLn.png"/></channel>
 <channel id="3sat.de@SD"><display-name>3SAT</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png"/></channel>
 <channel id="8TV.lv@SD"><display-name>8TV</display-name><icon src="https://i.imgur.com/F8P8GY3.png"/></channel>
@@ -121,7 +121,7 @@
 <channel id="tv-kurzeme"><display-name>TV Kurzeme</display-name></channel>
 <channel id="tve"><display-name>TVE</display-name></channel>
 <channel id="unian"><display-name>Униан</display-name></channel>
-<channel id="VH1ClassicEurope.uk@SD"><display-name>VH1 Classic Europe</display-name></channel>
+<channel id="VH1ClassicEurope.uk@SD"><display-name>VH1 Classic Europe</display-name><icon src="https://static.wikia.nocookie.net/logopedia/images/0/03/VH1_Classic.svg/revision/latest?cb=20250321162217"/></channel>
 <channel id="vh1-euro-imm"><display-name>VH1 Euro IMM</display-name></channel>
 <channel id="ViasatExplore.se@SD"><display-name>Viasat Explore Nordic</display-name><icon src="https://i.imgur.com/DyT5pKB.png"/></channel>
 <channel id="viasat-golf"><display-name>Viasat Golf</display-name></channel>
