@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261218">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261221">
 <channel id="ANTV.id@SD"><display-name>ANTV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png"/></channel>
 <channel id="AXNAsia.sg@Indonesia"><display-name>AXN</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"/></channel>
 <channel id="beINSports1.qa@Indonesia"><display-name>beIN Sports 1</display-name><icon src="https://i.imgur.com/Vtk2cGI.png"/></channel>
@@ -54,70 +54,49 @@
 <channel id="VTV.id@SD"><display-name>VTV</display-name><icon src="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png"/></channel>
 <channel id="WarnerTVAsia.us@SD"><display-name>Warner TV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original"/></channel>
 <channel id="ZeeBioskop.id@SD"><display-name>Zee Bioskop</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Zee_Bioskop_%282025%29.svg"/></channel>
-<programme start="20261217170000 +0000" stop="20261217183000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261217183000 +0000" stop="20261217193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261217193000 +0000" stop="20261217203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261217203000 +0000" stop="20261217213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261217213000 +0000" stop="20261217230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261217230000 +0000" stop="20261218023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261218023000 +0000" stop="20261218060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261218080000 +0000" stop="20261218101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261218101500 +0000" stop="20261218121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261218121500 +0000" stop="20261218131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261218131500 +0000" stop="20261218150000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261218150000 +0000" stop="20261218170000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
-<programme start="20261217170000 +0000" stop="20261217172500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 14</title><episode-num system="xmltv_ns">3.13.0/1</episode-num><episode-num system="onscreen">S04E14</episode-num></programme>
-<programme start="20261217172500 +0000" stop="20261217182000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Coroner S4, Ep. 8</title><episode-num system="xmltv_ns">3.7.0/1</episode-num><episode-num system="onscreen">S04E08</episode-num></programme>
-<programme start="20261217182000 +0000" stop="20261217191500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 10</title><episode-num system="xmltv_ns">1.9.0/1</episode-num><episode-num system="onscreen">S02E10</episode-num></programme>
-<programme start="20261217191500 +0000" stop="20261217194500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Cyril: Simply Magic, Ep. 3</title><episode-num system="xmltv_ns">0.2.0/1</episode-num><episode-num system="onscreen">S01E03</episode-num></programme>
-<programme start="20261217194500 +0000" stop="20261217210500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">The Traitors S3, Ep. 3</title><episode-num system="xmltv_ns">2.2.0/1</episode-num><episode-num system="onscreen">S03E03</episode-num></programme>
-<programme start="20261217210500 +0000" stop="20261217220000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S7, Ep. 8</title><episode-num system="xmltv_ns">6.7.0/1</episode-num><episode-num system="onscreen">S07E08</episode-num></programme>
-<programme start="20261217220000 +0000" stop="20261217224500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Coroner S4, Ep. 8</title><episode-num system="xmltv_ns">3.7.0/1</episode-num><episode-num system="onscreen">S04E08</episode-num></programme>
-<programme start="20261217224500 +0000" stop="20261217233500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 10</title><episode-num system="xmltv_ns">1.9.0/1</episode-num><episode-num system="onscreen">S02E10</episode-num></programme>
-<programme start="20261217233500 +0000" stop="20261218002000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Doc S1, Ep. 1</title><episode-num system="xmltv_ns">0.0.0/1</episode-num><episode-num system="onscreen">S01E01</episode-num></programme>
-<programme start="20261218002000 +0000" stop="20261218011500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S7, Ep. 8</title><episode-num system="xmltv_ns">6.7.0/1</episode-num><episode-num system="onscreen">S07E08</episode-num></programme>
-<programme start="20261218011500 +0000" stop="20261218020500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Coroner S4, Ep. 8</title><episode-num system="xmltv_ns">3.7.0/1</episode-num><episode-num system="onscreen">S04E08</episode-num></programme>
-<programme start="20261218020500 +0000" stop="20261218030000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 10</title><episode-num system="xmltv_ns">1.9.0/1</episode-num><episode-num system="onscreen">S02E10</episode-num></programme>
-<programme start="20261218030000 +0000" stop="20261218035000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 14</title><episode-num system="xmltv_ns">3.13.0/1</episode-num><episode-num system="onscreen">S04E14</episode-num></programme>
-<programme start="20261218035000 +0000" stop="20261218044500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Doc S1, Ep. 1</title><episode-num system="xmltv_ns">0.0.0/1</episode-num><episode-num system="onscreen">S01E01</episode-num></programme>
-<programme start="20261218044500 +0000" stop="20261218060500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">The Traitors S3, Ep. 3</title><episode-num system="xmltv_ns">2.2.0/1</episode-num><episode-num system="onscreen">S03E03</episode-num></programme>
-<programme start="20261218060500 +0000" stop="20261218070000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Coroner S4, Ep. 8</title><episode-num system="xmltv_ns">3.7.0/1</episode-num><episode-num system="onscreen">S04E08</episode-num></programme>
-<programme start="20261218070000 +0000" stop="20261218075000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 14</title><episode-num system="xmltv_ns">3.13.0/1</episode-num><episode-num system="onscreen">S04E14</episode-num></programme>
-<programme start="20261218075000 +0000" stop="20261218084500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S7, Ep. 8</title><episode-num system="xmltv_ns">6.7.0/1</episode-num><episode-num system="onscreen">S07E08</episode-num></programme>
-<programme start="20261218084500 +0000" stop="20261218100500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">The Traitors S3, Ep. 4</title><episode-num system="xmltv_ns">2.3.0/1</episode-num><episode-num system="onscreen">S03E04</episode-num></programme>
-<programme start="20261218100500 +0000" stop="20261218110000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S8, Ep. 1</title><episode-num system="xmltv_ns">7.0.0/1</episode-num><episode-num system="onscreen">S08E01</episode-num></programme>
-<programme start="20261218110000 +0000" stop="20261218115500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Coroner S4, Ep. 9</title><episode-num system="xmltv_ns">3.8.0/1</episode-num><episode-num system="onscreen">S04E09</episode-num></programme>
-<programme start="20261218115500 +0000" stop="20261218125000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 15</title><episode-num system="xmltv_ns">3.14.0/1</episode-num><episode-num system="onscreen">S04E15</episode-num></programme>
-<programme start="20261218125000 +0000" stop="20261218134500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 11</title><episode-num system="xmltv_ns">1.10.0/1</episode-num><episode-num system="onscreen">S02E11</episode-num></programme>
-<programme start="20261218134500 +0000" stop="20261218144000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Doc S1, Ep. 2</title><episode-num system="xmltv_ns">0.1.0/1</episode-num><episode-num system="onscreen">S01E02</episode-num></programme>
-<programme start="20261218144000 +0000" stop="20261218153500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 11</title><episode-num system="xmltv_ns">1.10.0/1</episode-num><episode-num system="onscreen">S02E11</episode-num></programme>
-<programme start="20261218153500 +0000" stop="20261218163000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Doc S1, Ep. 2</title><episode-num system="xmltv_ns">0.1.0/1</episode-num><episode-num system="onscreen">S01E02</episode-num></programme>
-<programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 15</title><episode-num system="xmltv_ns">3.14.0/1</episode-num><episode-num system="onscreen">S04E15</episode-num></programme>
-<programme start="20261218170000 +0000" stop="20261218172500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 15</title><episode-num system="xmltv_ns">3.14.0/1</episode-num><episode-num system="onscreen">S04E15</episode-num></programme>
-<programme start="20261218172500 +0000" stop="20261218182000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Coroner S4, Ep. 9</title><episode-num system="xmltv_ns">3.8.0/1</episode-num><episode-num system="onscreen">S04E09</episode-num></programme>
-<programme start="20261218182000 +0000" stop="20261218191500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 11</title><episode-num system="xmltv_ns">1.10.0/1</episode-num><episode-num system="onscreen">S02E11</episode-num></programme>
-<programme start="20261218191500 +0000" stop="20261218194500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Cyril: Simply Magic, Ep. 4</title><episode-num system="xmltv_ns">0.3.0/1</episode-num><episode-num system="onscreen">S01E04</episode-num></programme>
-<programme start="20261218194500 +0000" stop="20261218210500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">The Traitors S3, Ep. 4</title><episode-num system="xmltv_ns">2.3.0/1</episode-num><episode-num system="onscreen">S03E04</episode-num></programme>
-<programme start="20261218210500 +0000" stop="20261218220000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S8, Ep. 1</title><episode-num system="xmltv_ns">7.0.0/1</episode-num><episode-num system="onscreen">S08E01</episode-num></programme>
-<programme start="20261218220000 +0000" stop="20261218224500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">NCIS: Origins S2, Ep. 16</title><episode-num system="xmltv_ns">1.15.0/1</episode-num><episode-num system="onscreen">S02E16</episode-num></programme>
-<programme start="20261218224500 +0000" stop="20261218233000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">NCIS: Origins S2, Ep. 17</title><episode-num system="xmltv_ns">1.16.0/1</episode-num><episode-num system="onscreen">S02E17</episode-num></programme>
-<programme start="20261218233000 +0000" stop="20261219001500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 11</title><episode-num system="xmltv_ns">3.10.0/1</episode-num><episode-num system="onscreen">S04E11</episode-num></programme>
-<programme start="20261219001500 +0000" stop="20261219011000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">FBI: International S4, Ep. 12</title><episode-num system="xmltv_ns">3.11.0/1</episode-num><episode-num system="onscreen">S04E12</episode-num></programme>
-<programme start="20261219011000 +0000" stop="20261219034000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Ambulance</title></programme>
-<programme start="20261219034000 +0000" stop="20261219044000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 7</title><episode-num system="xmltv_ns">1.6.0/1</episode-num><episode-num system="onscreen">S02E07</episode-num></programme>
-<programme start="20261219044000 +0000" stop="20261219053500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 8</title><episode-num system="xmltv_ns">1.7.0/1</episode-num><episode-num system="onscreen">S02E08</episode-num></programme>
-<programme start="20261219053500 +0000" stop="20261219063000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 9</title><episode-num system="xmltv_ns">1.8.0/1</episode-num><episode-num system="onscreen">S02E09</episode-num></programme>
-<programme start="20261219063000 +0000" stop="20261219090000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">AXN Sports</title></programme>
-<programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Cyril: Simply Magic, Ep. 5</title><episode-num system="xmltv_ns">0.4.0/1</episode-num><episode-num system="onscreen">S01E05</episode-num></programme>
-<programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Cyril: Simply Magic, Ep. 6</title><episode-num system="xmltv_ns">0.5.0/1</episode-num><episode-num system="onscreen">S01E06</episode-num></programme>
-<programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S7, Ep. 5</title><episode-num system="xmltv_ns">6.4.0/1</episode-num><episode-num system="onscreen">S07E05</episode-num></programme>
-<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S7, Ep. 6</title><episode-num system="xmltv_ns">6.5.0/1</episode-num><episode-num system="onscreen">S07E06</episode-num></programme>
-<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Hudson &amp; Rex S7, Ep. 7</title><episode-num system="xmltv_ns">6.6.0/1</episode-num><episode-num system="onscreen">S07E07</episode-num></programme>
-<programme start="20261219130000 +0000" stop="20261219135500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">The Rainmaker S2, Ep. 3</title><episode-num system="xmltv_ns">1.2.0/1</episode-num><episode-num system="onscreen">S02E03</episode-num></programme>
-<programme start="20261219135500 +0000" stop="20261219145000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 7</title><episode-num system="xmltv_ns">1.6.0/1</episode-num><episode-num system="onscreen">S02E07</episode-num></programme>
-<programme start="20261219145000 +0000" stop="20261219155000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Private Eyes S2, Ep. 8</title><episode-num system="xmltv_ns">1.7.0/1</episode-num><episode-num system="onscreen">S02E08</episode-num></programme>
-<programme start="20261219155000 +0000" stop="20261219164500 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">The Rainmaker S2, Ep. 3</title><episode-num system="xmltv_ns">1.2.0/1</episode-num><episode-num system="onscreen">S02E03</episode-num></programme>
-<programme start="20261219164500 +0000" stop="20261219170000 +0000" channel="AXNAsia.sg@Indonesia"><title lang="id">Ambulance</title></programme>
+<programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261220180000 +0000" stop="20261220193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
+<programme start="20261220203000 +0000" stop="20261220213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
+<programme start="20261220230000 +0000" stop="20261221023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261221023000 +0000" stop="20261221060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
+<programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
+<programme start="20261221080000 +0000" stop="20261221101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
+<programme start="20261221101500 +0000" stop="20261221121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
+<programme start="20261221121500 +0000" stop="20261221131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
+<programme start="20261221131500 +0000" stop="20261221144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261221144500 +0000" stop="20261221163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261221180000 +0000" stop="20261221193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
+<programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261221213000 +0000" stop="20261221230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
+<programme start="20261221230000 +0000" stop="20261222023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261222023000 +0000" stop="20261222060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
+<programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
+<programme start="20261222080000 +0000" stop="20261222101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
+<programme start="20261222101500 +0000" stop="20261222121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
+<programme start="20261222121500 +0000" stop="20261222131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
+<programme start="20261222131500 +0000" stop="20261222144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261222144500 +0000" stop="20261222163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261222180000 +0000" stop="20261222193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261222193000 +0000" stop="20261222203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
+<programme start="20261222203000 +0000" stop="20261222213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261222213000 +0000" stop="20261222230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
+<programme start="20261222230000 +0000" stop="20261223023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261223023000 +0000" stop="20261223060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
+<programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
+<programme start="20261223080000 +0000" stop="20261223101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
+<programme start="20261223101500 +0000" stop="20261223121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
+<programme start="20261223121500 +0000" stop="20261223131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
+<programme start="20261223131500 +0000" stop="20261223144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261223144500 +0000" stop="20261223163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
 </tv>
