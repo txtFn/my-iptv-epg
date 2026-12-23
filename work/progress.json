@@ -2003,7 +2003,7 @@
     "programtv.onet.pl@1": 1,
     "nzxmltv.com@2": 1
   },
-  "complete": false,
+  "complete": true,
   "skipped": [
     "alexastream.kanal8.mk@0",
     "dstv.com@0",
@@ -2053,5 +2053,6 @@
       "strikes": 2,
       "done": 0
     }
-  }
+  },
+  "completed_at": "2026-12-23T23:21:28.253020+00:00"
 }
