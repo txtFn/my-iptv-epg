@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261220">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261224">
 <channel id="1%2B1+International"><display-name>1+1 International</display-name></channel>
 <channel id="1%2B1+Maraton"><display-name>1+1 Maraton</display-name></channel>
 <channel id="1%2B1+Ukraina"><display-name>1+1 Ukraina</display-name></channel>
@@ -78,7 +78,7 @@
 <channel id="ARDalpha.de@SD"><display-name>ARD-alpha</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png"/></channel>
 <channel id="ArenaSport1.sk@SD"><display-name>Arena Sport 1</display-name><icon src="https://i.imgur.com/2qf67zW.png"/></channel>
 <channel id="ArenaSport2.sk@SD"><display-name>Arena Sport 2</display-name><icon src="https://i.imgur.com/Yq3Jf19.png"/></channel>
-<channel id="ArirangWorld.kr@SD"><display-name>Arirang</display-name><icon src="https://i.imgur.com/5Aoithj.png"/></channel>
+<channel id="ArirangWorld.kr@SD"><display-name>Arirang</display-name></channel>
 <channel id="ARTE"><display-name>ARTE</display-name></channel>
 <channel id="ARTE+%28fr.%29"><display-name>ARTE (fr.)</display-name></channel>
 <channel id="AstroTV"><display-name>AstroTV</display-name></channel>
