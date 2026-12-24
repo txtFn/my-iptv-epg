@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261220">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261224">
 <channel id="120#AME2"><display-name>América TV (ARG)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/120.png"/></channel>
 <channel id="121#CAN7"><display-name>La TV Pública (ARG)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/121.png"/></channel>
 <channel id="122#CAN9"><display-name>Canal 9 (ARG)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/122.png"/></channel>
@@ -199,4 +199,18 @@
 <channel id="1523#E!HD"><display-name>E! Entertainment HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1222.png"/></channel>
 <channel id="1524#HBOHD"><display-name>HBO HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/524.png"/></channel>
 <channel id="1528#HBOSHD"><display-name>HBO Signature HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/528.png"/></channel>
+<programme start="20261226030000 +0000" stop="20261226040700 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Harry Potter and the Philosopher&apos;s Stone</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261226040700 +0000" stop="20261226055000 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">The End of Oak Street</title></programme>
+<programme start="20261226055000 +0000" stop="20261226080100 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Practical Magic 2</title></programme>
+<programme start="20261226080100 +0000" stop="20261226090000 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Ramy Youssef: más sentimientos</title><rating system="MPA"><value>TVMA</value></rating></programme>
+<programme start="20261226090000 +0000" stop="20261226104200 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Anaconda</title></programme>
+<programme start="20261226104200 +0000" stop="20261226122500 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Knock at the Cabin</title><rating system="MPA"><value>R</value></rating></programme>
+<programme start="20261226122500 +0000" stop="20261226141200 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">M3GAN</title></programme>
+<programme start="20261226141200 +0000" stop="20261226161900 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Tornados</title></programme>
+<programme start="20261226161900 +0000" stop="20261226183100 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Superman</title></programme>
+<programme start="20261226183100 +0000" stop="20261226201200 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Super Mario Galaxy: la película</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226201200 +0000" stop="20261226222900 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Jurassic World Rebirth</title></programme>
+<programme start="20261226222900 +0000" stop="20261227010000 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Spider-Man: Un nuevo día</title></programme>
+<programme start="20261227010000 +0000" stop="20261227024000 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Resident Evil: Noche Cero</title><rating system="MPA"><value>R</value></rating></programme>
+<programme start="20261227024000 +0000" stop="20261227042000 +0000" channel="HBOLatinAmerica.us@SD"><title lang="es">Resident Evil: Noche Cero</title><rating system="MPA"><value>R</value></rating></programme>
 </tv>
