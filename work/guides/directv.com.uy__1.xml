@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261221">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261225">
 <channel id="1534#HBOFHD"><display-name>HBO Family HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/534.png"/></channel>
 <channel id="1535#TMIAHD"><display-name>Tierra Mia HD</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1266.png"/></channel>
 <channel id="1536#UNIHD"><display-name>Universal TV HD (Sur)</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/1218.png"/></channel>
@@ -173,49 +173,57 @@
 <channel id="4773#ESC+"><display-name>Escuela plus</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/302.png"/></channel>
 <channel id="4992#TRES"><display-name>EL TRES Rosario</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/134.png"/></channel>
 <channel id="4997#KZO"><display-name>KZO</display-name><icon src="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/UY/199.png"/></channel>
-<programme start="20261221025000 +0000" stop="20261221044800 +0000" channel="1534#HBOFHD"><title lang="es">Wonka</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221044800 +0000" stop="20261221063300 +0000" channel="1534#HBOFHD"><title lang="es">Last christmas: Otra oportunidad para amar</title></programme>
-<programme start="20261221063300 +0000" stop="20261221082900 +0000" channel="1534#HBOFHD"><title lang="es">Las crónicas de Blancanieves: El cazador y la reina del hielo</title></programme>
-<programme start="20261221082900 +0000" stop="20261221102100 +0000" channel="1534#HBOFHD"><title lang="es">Navidad en armonía</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221102100 +0000" stop="20261221120000 +0000" channel="1534#HBOFHD"><title lang="es">Un amigo abominable</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221120000 +0000" stop="20261221133000 +0000" channel="1534#HBOFHD"><title lang="es">Mi villano favorito 3</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221133000 +0000" stop="20261221152100 +0000" channel="1534#HBOFHD"><title lang="es">Canta 3D</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221152100 +0000" stop="20261221165000 +0000" channel="1534#HBOFHD"><title lang="es">El Grinch</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221165000 +0000" stop="20261221182000 +0000" channel="1534#HBOFHD"><title lang="es">Cigüeñas</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221182000 +0000" stop="20261221200500 +0000" channel="1534#HBOFHD"><title lang="es">Cómo entrenar a tu dragón 2</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221200500 +0000" stop="20261221214800 +0000" channel="1534#HBOFHD"><title lang="es">El mejor espectáculo navideño de todos los tiempos</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221214800 +0000" stop="20261221232800 +0000" channel="1534#HBOFHD"><title lang="es">Angry Birds: La película</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261221232800 +0000" stop="20261222005800 +0000" channel="1534#HBOFHD"><title lang="es">Mi villano favorito 3</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222005800 +0000" stop="20261222022200 +0000" channel="1534#HBOFHD"><title lang="es">Mágica Navidad</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222022200 +0000" stop="20261222044900 +0000" channel="1534#HBOFHD"><title lang="es">Aquaman</title></programme>
-<programme start="20261222022200 +0000" stop="20261222044900 +0000" channel="1534#HBOFHD"><title lang="es">Aquaman</title></programme>
-<programme start="20261222044900 +0000" stop="20261222064800 +0000" channel="1534#HBOFHD"><title lang="es">Regreso al futuro</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222064800 +0000" stop="20261222084400 +0000" channel="1534#HBOFHD"><title lang="es">La brújula dorada</title></programme>
-<programme start="20261222084400 +0000" stop="20261222103200 +0000" channel="1534#HBOFHD"><title lang="es">Canta 3D</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222103200 +0000" stop="20261222120000 +0000" channel="1534#HBOFHD"><title lang="es">El Grinch</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222120000 +0000" stop="20261222133000 +0000" channel="1534#HBOFHD"><title lang="es">Cigüeñas</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222133000 +0000" stop="20261222145700 +0000" channel="1534#HBOFHD"><title lang="es">Teen Titans Go! La película</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222145700 +0000" stop="20261222161700 +0000" channel="1534#HBOFHD"><title lang="es">Mágica Navidad</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222161700 +0000" stop="20261222181600 +0000" channel="1534#HBOFHD"><title lang="es">Space Jam: Una nueva era</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222181600 +0000" stop="20261222194700 +0000" channel="1534#HBOFHD"><title lang="es">Los pitufos en la aldea perdida</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222194700 +0000" stop="20261222214500 +0000" channel="1534#HBOFHD"><title lang="es">El hermano de Santa</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222214500 +0000" stop="20261222232100 +0000" channel="1534#HBOFHD"><title lang="es">Shrek 2</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261222232100 +0000" stop="20261223010400 +0000" channel="1534#HBOFHD"><title lang="es">GOAT</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223010400 +0000" stop="20261223023100 +0000" channel="1534#HBOFHD"><title lang="es">Return to Santa</title><rating system="MPA"><value>TVG</value></rating></programme>
-<programme start="20261223023100 +0000" stop="20261223042900 +0000" channel="1534#HBOFHD"><title lang="es">Barbie</title></programme>
-<programme start="20261223023100 +0000" stop="20261223042900 +0000" channel="1534#HBOFHD"><title lang="es">Barbie</title></programme>
-<programme start="20261223042900 +0000" stop="20261223062600 +0000" channel="1534#HBOFHD"><title lang="es">Las crónicas de Blancanieves: El cazador y la reina del hielo</title></programme>
-<programme start="20261223062600 +0000" stop="20261223081400 +0000" channel="1534#HBOFHD"><title lang="es">Sueño de amor</title></programme>
-<programme start="20261223081400 +0000" stop="20261223100300 +0000" channel="1534#HBOFHD"><title lang="es">Sintonía de amor</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223100300 +0000" stop="20261223120000 +0000" channel="1534#HBOFHD"><title lang="es">El hermano de Santa</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223120000 +0000" stop="20261223132900 +0000" channel="1534#HBOFHD"><title lang="es">Emoji: La película</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223132900 +0000" stop="20261223145900 +0000" channel="1534#HBOFHD"><title lang="es">La vida secreta de tus mascotas</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223145900 +0000" stop="20261223162900 +0000" channel="1534#HBOFHD"><title lang="es">La estrella de Belén</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223162900 +0000" stop="20261223181300 +0000" channel="1534#HBOFHD"><title lang="es">Pokémon Detective Pikachu</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223181300 +0000" stop="20261223200100 +0000" channel="1534#HBOFHD"><title lang="es">Cómo entrenar a tu dragón 3</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223200100 +0000" stop="20261223214600 +0000" channel="1534#HBOFHD"><title lang="es">El Grinch</title></programme>
-<programme start="20261223214600 +0000" stop="20261223231500 +0000" channel="1534#HBOFHD"><title lang="es">Emoji: La película</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261223231500 +0000" stop="20261224010300 +0000" channel="1534#HBOFHD"><title lang="es">The Bad Guys 2</title><rating system="MPA"><value>PG</value></rating></programme>
-<programme start="20261224010300 +0000" stop="20261224023100 +0000" channel="1534#HBOFHD"><title lang="es">A Season of Promises</title><rating system="MPA"><value>TVG</value></rating></programme>
-<programme start="20261224023100 +0000" stop="20261224041300 +0000" channel="1534#HBOFHD"><title lang="es">Dolittle</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261225024700 +0000" stop="20261225043400 +0000" channel="1534#HBOFHD"><title lang="es">Cómo entrenar a tu dragón 3</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261225043400 +0000" stop="20261225061500 +0000" channel="1534#HBOFHD"><title lang="es">El mejor espectáculo navideño de todos los tiempos</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261225061500 +0000" stop="20261225080000 +0000" channel="1534#HBOFHD"><title lang="es">Una navideña historia de Navidad</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261225080000 +0000" stop="20261225090100 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261225090100 +0000" stop="20261225100700 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261225100700 +0000" stop="20261225121600 +0000" channel="1534#HBOFHD"><title lang="es">Canta 3D</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261225121600 +0000" stop="20261225131800 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261225131800 +0000" stop="20261225142100 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261225142100 +0000" stop="20261225152300 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261225152300 +0000" stop="20261225162900 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261225162900 +0000" stop="20261225173200 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261225173200 +0000" stop="20261225183800 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261225183800 +0000" stop="20261225194100 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261225194100 +0000" stop="20261225204800 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261225204800 +0000" stop="20261225215100 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261225215100 +0000" stop="20261225225700 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261225225700 +0000" stop="20261226000100 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261226000100 +0000" stop="20261226010600 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261226010600 +0000" stop="20261226020900 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261226020900 +0000" stop="20261226031500 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261226020900 +0000" stop="20261226031500 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261226031500 +0000" stop="20261226041800 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261226041800 +0000" stop="20261226052400 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261226052400 +0000" stop="20261226062700 +0000" channel="1534#HBOFHD"><title lang="es">The Boy Who Lived</title></programme>
+<programme start="20261226062700 +0000" stop="20261226073400 +0000" channel="1534#HBOFHD"><title lang="es">The Sorting Hat</title><rating system="MPA"><value>TVPG</value></rating></programme>
+<programme start="20261226073400 +0000" stop="20261226090000 +0000" channel="1534#HBOFHD"><title lang="es">¡Súper agente Hitpig!</title></programme>
+<programme start="20261226090000 +0000" stop="20261226102700 +0000" channel="1534#HBOFHD"><title lang="es">Open Season: Tontos por el susto</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226102700 +0000" stop="20261226120000 +0000" channel="1534#HBOFHD"><title lang="es">Los minions</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226120000 +0000" stop="20261226133200 +0000" channel="1534#HBOFHD"><title lang="es">Las momias y el anillo perdido</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226133200 +0000" stop="20261226150700 +0000" channel="1534#HBOFHD"><title lang="es">Kung Fu Panda</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226150700 +0000" stop="20261226164600 +0000" channel="1534#HBOFHD"><title lang="es">Hotel Transilvania 3: Unas vacaciones monstruosas</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226164600 +0000" stop="20261226183200 +0000" channel="1534#HBOFHD"><title lang="es">Dolittle</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226183200 +0000" stop="20261226201500 +0000" channel="1534#HBOFHD"><title lang="es">GOAT</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226201500 +0000" stop="20261226214900 +0000" channel="1534#HBOFHD"><title lang="es">Hotel Transilvania</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226214900 +0000" stop="20261226232200 +0000" channel="1534#HBOFHD"><title lang="es">Hotel Transilvania 2</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261226232200 +0000" stop="20261227010100 +0000" channel="1534#HBOFHD"><title lang="es">Hotel Transilvania 3: Unas vacaciones monstruosas</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227010100 +0000" stop="20261227024100 +0000" channel="1534#HBOFHD"><title lang="es">La casa de muñecas de Gabby: la película</title><rating system="MPA"><value>G</value></rating></programme>
+<programme start="20261227024100 +0000" stop="20261227050900 +0000" channel="1534#HBOFHD"><title lang="es">Aquaman</title></programme>
+<programme start="20261227024100 +0000" stop="20261227050900 +0000" channel="1534#HBOFHD"><title lang="es">Aquaman</title></programme>
+<programme start="20261227050900 +0000" stop="20261227065200 +0000" channel="1534#HBOFHD"><title lang="es">Dolittle</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227065200 +0000" stop="20261227085200 +0000" channel="1534#HBOFHD"><title lang="es">Volver al futuro III</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227085200 +0000" stop="20261227102600 +0000" channel="1534#HBOFHD"><title lang="es">Kung Fu Panda</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227102600 +0000" stop="20261227120000 +0000" channel="1534#HBOFHD"><title lang="es">Hotel Transilvania</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227120000 +0000" stop="20261227134100 +0000" channel="1534#HBOFHD"><title lang="es">Cómo entrenar a tu dragón</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227134100 +0000" stop="20261227151700 +0000" channel="1534#HBOFHD"><title lang="es">Shrek 2</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227151700 +0000" stop="20261227165400 +0000" channel="1534#HBOFHD"><title lang="es">Lluvia de hamburguesas 2: La venganza de las sobras</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227165400 +0000" stop="20261227182800 +0000" channel="1534#HBOFHD"><title lang="es">Los minions</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227182800 +0000" stop="20261227200300 +0000" channel="1534#HBOFHD"><title lang="es">Mi villano favorito</title><rating system="MPA"><value>G</value></rating></programme>
+<programme start="20261227200300 +0000" stop="20261227214300 +0000" channel="1534#HBOFHD"><title lang="es">Mi villano favorito 2</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227214300 +0000" stop="20261227231400 +0000" channel="1534#HBOFHD"><title lang="es">Mi villano favorito 3</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261227231400 +0000" stop="20261228010200 +0000" channel="1534#HBOFHD"><title lang="es">Los tipos malos 2</title><rating system="MPA"><value>PG</value></rating></programme>
+<programme start="20261228010200 +0000" stop="20261228023100 +0000" channel="1534#HBOFHD"><title lang="es">¡Súper agente Hitpig!</title></programme>
+<programme start="20261228023100 +0000" stop="20261228050400 +0000" channel="1534#HBOFHD"><title lang="es">Mujer maravilla 1984</title></programme>
 </tv>
