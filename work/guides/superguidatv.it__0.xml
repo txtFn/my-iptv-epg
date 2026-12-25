@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261221">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261225">
 <channel id="20.it@SD"><display-name>20</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png"/></channel>
 <channel id="20/sky-intrattenimento/443"><display-name>20</display-name></channel>
 <channel id="ACISportTV.it@SD"><display-name>ACI Sport Tv</display-name><icon src="https://i.imgur.com/U8cHMOt.png"/></channel>
@@ -137,8 +137,8 @@
 <channel id="SkyAtlantic.it@SD"><display-name>Sky Atlantic HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/en/thumb/2/2d/Sky_Atlantic_-_Logo_2020_%28TV_channel%29.svg/960px-Sky_Atlantic_-_Logo_2020_%28TV_channel%29.svg.png"/></channel>
 <channel id="SkyCinemaAction.it@SD"><display-name>Sky Cinema Action HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"/></channel>
 <channel id="SkyCinemaCollection.it@SD"><display-name>Sky Cinema Collection HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sky_Cinema_Collection_-_Logo_2021.svg/960px-Sky_Cinema_Collection_-_Logo_2021.svg.png"/></channel>
-<channel id="SkyCinemaComedy.it@SD"><display-name>Sky Cinema Comedy HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png"/></channel>
-<channel id="SkyCinemaDrama.it@SD"><display-name>Sky Cinema Drama HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png"/></channel>
+<channel id="SkyCinemaComedy.it@SD"><display-name>Sky Cinema Comedy HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg"/></channel>
+<channel id="SkyCinemaDrama.it@SD"><display-name>Sky Cinema Drama HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg"/></channel>
 <channel id="sky-cinema-due-24/sky-cinema/582"><display-name>Sky Cinema Due +24</display-name></channel>
 <channel id="SkyCinemaDue.it@SD"><display-name>Sky Cinema Due HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sky_Cinema_Due_-_Logo_2021.svg/960px-Sky_Cinema_Due_-_Logo_2021.svg.png"/></channel>
 <channel id="SkyCinemaFamily.it@SD"><display-name>Sky Cinema Family HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png"/></channel>
@@ -150,8 +150,8 @@
 <channel id="sky-documentaries-1-hd/sky-intrattenimento/596"><display-name>Sky Documentaries +1 HD</display-name></channel>
 <channel id="SkyDocumentaries.it@SD"><display-name>Sky Documentaries HD</display-name><icon src="https://i.imgur.com/bCJZZo6.png"/></channel>
 <channel id="sky-documentaries-hd/sky-intrattenimento/595"><display-name>Sky Documentaries HD</display-name></channel>
-<channel id="SkyInvestigation.it@Plus1"><display-name>Sky Investigation +1 HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png"/></channel>
-<channel id="SkyInvestigation.it@SD"><display-name>Sky Investigation HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png"/></channel>
+<channel id="SkyInvestigation.it@Plus1"><display-name>Sky Investigation +1 HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg"/></channel>
+<channel id="SkyInvestigation.it@SD"><display-name>Sky Investigation HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg"/></channel>
 <channel id="SkyMeteo24.it@SD"><display-name>Sky Meteo24</display-name><icon src="https://i.imgur.com/9lsHabx.png"/></channel>
 <channel id="SkyNature.it@SD"><display-name>Sky Nature HD</display-name><icon src="https://i.imgur.com/NWKIfXy.png"/></channel>
 <channel id="sky-nature-hd/sky-intrattenimento/597"><display-name>Sky Nature HD</display-name></channel>
