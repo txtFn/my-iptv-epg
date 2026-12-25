@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261222">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261225">
 <channel id="RaiStoria.it@SD"><display-name>Rai Storia</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png"/></channel>
 <channel id="RaiYoyo.it@SD"><display-name>Rai Yoyo</display-name><icon src="https://i.imgur.com/9gCxiDy.png"/></channel>
 <channel id="rbbFernsehen.de@SD"><display-name>rbb Berlin</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png"/></channel>
@@ -66,7 +66,7 @@
 <channel id="1Plus1.ua@SD"><display-name>1+1</display-name><icon src="https://i.imgur.com/eJXfMh0.png"/></channel>
 <channel id="EspresoTV.ua@SD"><display-name>Espreso TV</display-name><icon src="https://i.imgur.com/xNatV8K.png"/></channel>
 <channel id="FREEDOM.ua@SD"><display-name>UATV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png"/></channel>
-<channel id="ArirangWorld.kr@SD"><display-name>Arirang TV</display-name><icon src="https://i.imgur.com/5Aoithj.png"/></channel>
+<channel id="ArirangWorld.kr@SD"><display-name>Arirang TV</display-name></channel>
 <channel id="KBSWorld.kr@SD"><display-name>KBS World</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/9/98/NewsNetLogo2022.png"/></channel>
 <channel id="NHKWorldJapan.jp@SD"><display-name>NHK World</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png"/></channel>
 <channel id="E4Extra.uk@SD"><display-name>E4 Extra</display-name><icon src="https://i.imgur.com/vA2j0YP.png"/></channel>
