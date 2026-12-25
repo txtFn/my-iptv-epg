@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261221">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261225">
 <channel id="ANTV.id@SD"><display-name>ANTV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png"/></channel>
 <channel id="AXNAsia.sg@Indonesia"><display-name>AXN</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"/></channel>
 <channel id="beINSports1.qa@Indonesia"><display-name>beIN Sports 1</display-name><icon src="https://i.imgur.com/Vtk2cGI.png"/></channel>
@@ -54,49 +54,44 @@
 <channel id="VTV.id@SD"><display-name>VTV</display-name><icon src="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png"/></channel>
 <channel id="WarnerTVAsia.us@SD"><display-name>Warner TV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original"/></channel>
 <channel id="ZeeBioskop.id@SD"><display-name>Zee Bioskop</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Zee_Bioskop_%282025%29.svg"/></channel>
-<programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261220180000 +0000" stop="20261220193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261220203000 +0000" stop="20261220213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261220230000 +0000" stop="20261221023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261221023000 +0000" stop="20261221060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261221080000 +0000" stop="20261221101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261221101500 +0000" stop="20261221121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261221121500 +0000" stop="20261221131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261221131500 +0000" stop="20261221144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261221144500 +0000" stop="20261221163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
-<programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261221180000 +0000" stop="20261221193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261221213000 +0000" stop="20261221230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261221230000 +0000" stop="20261222023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261222023000 +0000" stop="20261222060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261222080000 +0000" stop="20261222101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261222101500 +0000" stop="20261222121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261222121500 +0000" stop="20261222131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261222131500 +0000" stop="20261222144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261222144500 +0000" stop="20261222163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
-<programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261222180000 +0000" stop="20261222193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261222193000 +0000" stop="20261222203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261222203000 +0000" stop="20261222213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261222213000 +0000" stop="20261222230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261222230000 +0000" stop="20261223023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261223023000 +0000" stop="20261223060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261223080000 +0000" stop="20261223101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261223101500 +0000" stop="20261223121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261223121500 +0000" stop="20261223131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261223131500 +0000" stop="20261223144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261223144500 +0000" stop="20261223163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
-<programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261224180000 +0000" stop="20261224193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
+<programme start="20261224203000 +0000" stop="20261224213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261224213000 +0000" stop="20261224230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
+<programme start="20261224230000 +0000" stop="20261225003000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261225003000 +0000" stop="20261225033000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261225033000 +0000" stop="20261225070000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261225090000 +0000" stop="20261225121500 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261225121500 +0000" stop="20261225131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
+<programme start="20261225131500 +0000" stop="20261225144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261225144500 +0000" stop="20261225163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261225180000 +0000" stop="20261225210000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
+<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261225230000 +0000" stop="20261226003000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261226003000 +0000" stop="20261226033000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261226033000 +0000" stop="20261226070000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261226090000 +0000" stop="20261226121500 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261226121500 +0000" stop="20261226131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
+<programme start="20261226131500 +0000" stop="20261226144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261226144500 +0000" stop="20261226163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261226180000 +0000" stop="20261226210000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
+<programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261226230000 +0000" stop="20261227003000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20261227003000 +0000" stop="20261227033000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261227033000 +0000" stop="20261227070000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261227090000 +0000" stop="20261227121500 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20261227121500 +0000" stop="20261227131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
+<programme start="20261227131500 +0000" stop="20261227144500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20261227144500 +0000" stop="20261227163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
 </tv>
