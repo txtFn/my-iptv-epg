@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261222">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261226">
 <channel id="ESPN2A"><display-name>ESPN2 (Alternate)</display-name></channel>
 <channel id="ESPN2HD"><display-name>ESPN2 HD</display-name></channel>
 <channel id="ESPNA"><display-name>ESPN (Alternate)</display-name></channel>
@@ -146,7 +146,7 @@
 <channel id="GETV"><display-name>G&amp;E TV</display-name></channel>
 <channel id="GLBBHD"><display-name>ESPN Goal Line &amp; Buzzer Beater HD</display-name></channel>
 <channel id="GMALIFE"><display-name>GMA Life TV</display-name></channel>
-<channel id="GMAPinoyTVUSACanada.ph@SD"><display-name>GMA Pinoy TV</display-name><icon src="https://i.imgur.com/nWbJCc0.png"/></channel>
+<channel id="GMAPinoyTVUSACanada.ph@SD"><display-name>GMA Pinoy TV</display-name></channel>
 <channel id="GME10"><display-name>GAME 10</display-name></channel>
 <channel id="GME11"><display-name>GAME 11</display-name></channel>
 <channel id="GME12"><display-name>GAME 12</display-name></channel>
