@@ -1335,7 +1335,8 @@
     "mi.tv@2",
     "mtel.ba@2",
     "mts.rs@2",
-    "mytelly.co.uk@2"
+    "mytelly.co.uk@2",
+    "ontvtonight.com@2"
   ],
   "attempts": {
     "alexastream.kanal8.mk@0": 1,
@@ -1370,7 +1371,10 @@
     "dstv.com@8",
     "dstv.com@9",
     "freeview.co.uk@0",
-    "freeview.co.uk@1"
+    "freeview.co.uk@1",
+    "programtv.onet.pl@0",
+    "programtv.onet.pl@1",
+    "programtv.onet.pl@2"
   ],
   "skipped_sites": {
     "dstv.com": {
@@ -1378,6 +1382,10 @@
       "done": 0
     },
     "freeview.co.uk": {
+      "strikes": 2,
+      "done": 0
+    },
+    "programtv.onet.pl": {
       "strikes": 2,
       "done": 0
     }
