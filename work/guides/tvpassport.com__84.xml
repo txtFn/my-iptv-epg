@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261223">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261226">
 <channel id="CBETDT.ca@SD"><display-name>CBC (CBET) Windsor, ON</display-name></channel>
 <channel id="CBHTDT.ca@SD"><display-name>CBC (CBHT) Halifax, NS</display-name></channel>
 <channel id="CBLTDT.ca@SD"><display-name>CBC (CBLT) Toronto, ON</display-name></channel>
@@ -103,8 +103,8 @@
 <channel id="FoxWeather.us@SD"><display-name>Fox Weather</display-name><icon src="https://lh3.googleusercontent.com/_MLPVWviF17NG-_Wrd0M-nCTeBMBmimUp21LMqSfayg0UGbxQw8NQtk2R8pI3FAVHwdAcs67_5_hXQ"/></channel>
 <channel id="FPTV.ca@SD"><display-name>FPTV (Festival Portuguese TV)</display-name><icon src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/FPTV_logo.svg/960px-FPTV_logo.svg.png"/></channel>
 <channel id="France24.fr@English"><display-name>France 24 English</display-name><icon src="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540"/></channel>
-<channel id="Freeform.us@East"><display-name>Freeform - East Feed</display-name><icon src="https://i.ibb.co/qYtLJt8Q/IMG-2280.png"/></channel>
-<channel id="Freeform.us@West"><display-name>Freeform - Pacific Feed</display-name><icon src="https://i.ibb.co/qYtLJt8Q/IMG-2280.png"/></channel>
+<channel id="Freeform.us@East"><display-name>Freeform - East Feed</display-name><icon src="https://i.imgur.com/BGAGeIf.png"/></channel>
+<channel id="Freeform.us@West"><display-name>Freeform - Pacific Feed</display-name><icon src="https://i.imgur.com/BGAGeIf.png"/></channel>
 <channel id="Fuse.us@East"><display-name>FUSE TV - Eastern feed</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Fuse_Black_Logo_2017.png"/></channel>
 <channel id="Fuse.us@West"><display-name>FUSE TV - Pacific feed</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Fuse_Black_Logo_2017.png"/></channel>
 <channel id="FX.ca@SD"><display-name>FX Networks Canada</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png"/></channel>
