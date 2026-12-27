@@ -1,48 +1,46 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261224">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261227">
 <channel id="ANT1Satellite.gr@SD"><display-name>ANT1 SATELLITE</display-name><icon src="https://i.imgur.com/ayJ2ABV.png"/></channel>
-<programme start="20261224040000 +0000" stop="20261224044000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261224044000 +0000" stop="20261224073000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
-<programme start="20261224073000 +0000" stop="20261224094500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
-<programme start="20261224094500 +0000" stop="20261224110000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
-<programme start="20261224120000 +0000" stop="20261224140500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΕΝΩΠΙΟΣ ΕΝΩΠΙΩ Φ. Σκορδά</title></programme>
-<programme start="20261224140500 +0000" stop="20261224145500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261224145500 +0000" stop="20261224154500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title></programme>
-<programme start="20261224154500 +0000" stop="20261224164500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
-<programme start="20261224164500 +0000" stop="20261224180000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261224190000 +0000" stop="20261224204500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΝΥΧΤΑ ΕΚΤΟΣ ΡΥΘΜΟΥ Γιώργος Σαμπάνης</title></programme>
-<programme start="20261224204500 +0000" stop="20261224221500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">TOKYO THEATER ATHENS - ΙΟΥΛΙΑ ΚΑΛΛΙΜΑΝΗ</title></programme>
-<programme start="20261224221500 +0000" stop="20261225011500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΑΝΟΔΟΣ LIVE STAGE</title></programme>
-<programme start="20261225011500 +0000" stop="20261225014500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">THALASSA PEOPLE STAGE</title></programme>
-<programme start="20261225040000 +0000" stop="20261225044500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261225044500 +0000" stop="20261225060000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΡΟΥΚ ΖΟΥΚ</title></programme>
-<programme start="20261225060000 +0000" stop="20261225073000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261225073000 +0000" stop="20261225094500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΗΣ ΕΛΛΑΔΟΣ ΤΑ ΠΑΙΔΙΑ Χριστούγεννα στον αέρα</title></programme>
-<programme start="20261225094500 +0000" stop="20261225110000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
-<programme start="20261225120000 +0000" stop="20261225140500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΑΞΙΔΕΥΟΝΤΑΣ ΣΤΟΝ ΜΥΛΟ ΤΩΝ ΞΩΤΙΚΩΝ</title></programme>
-<programme start="20261225140500 +0000" stop="20261225144500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
-<programme start="20261225144500 +0000" stop="20261225164500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">CHRISTMAS ALL AROUND 2026 - THE VIDEO CONTEST</title></programme>
-<programme start="20261225164500 +0000" stop="20261225180000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">LITTLE CHRISTMAS STARS ON STAGE W. SPYROPOULOS</title></programme>
-<programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ROUK ZOUK ΕΟΡΤΑΣΤΙKO</title></programme>
-<programme start="20261225210000 +0000" stop="20261225231500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΜΙΧΑΛΗΣ ΧΑΤΖΗΓΙΑΝΝΗΣ</title></programme>
-<programme start="20261225231500 +0000" stop="20261226010000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΒΟΤΑΝΙΚΟΣ</title></programme>
-<programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΘΕΑΤΡΟ ΠΕΤΡΑΣ</title></programme>
-<programme start="20261226040000 +0000" stop="20261226044500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261226044500 +0000" stop="20261226060000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΡΟΥΚ ΖΟΥΚ</title></programme>
-<programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261226070000 +0000" stop="20261226094500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">MOMENTS</title></programme>
-<programme start="20261226094500 +0000" stop="20261226110000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΑ ΝΕΑ ΤΟΥ ΑΝΤΕΝΝΑ ΚΥΠΡΟΥ</title></programme>
-<programme start="20261226120000 +0000" stop="20261226140000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">CHRISTMAS ALL AROUND 2026 - THE VIDEO CONTEST</title></programme>
-<programme start="20261226140000 +0000" stop="20261226144500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANTENNA SATELLITE TOP 10</title></programme>
-<programme start="20261226144500 +0000" stop="20261226164500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ROUK ZOUK ΕΟΡΤΑΣΤΙKO</title></programme>
-<programme start="20261226164500 +0000" stop="20261226180000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
-<programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261226190000 +0000" stop="20261226204500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">THE ROADSHOW Τελευταίο επεισόδιο</title></programme>
-<programme start="20261226204500 +0000" stop="20261226230000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΝΙΚΟΣ ΒΕΡΤΗΣ - LIVE TOUR</title></programme>
-<programme start="20261226230000 +0000" stop="20261227014500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
-<programme start="20261227014500 +0000" stop="20261227021500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΦΩΤΑΕΡΙΟ</title></programme>
+<programme start="20261227040000 +0000" stop="20261227044500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261227044500 +0000" stop="20261227060000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΡΟΥΚ ΖΟΥΚ</title></programme>
+<programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261227070000 +0000" stop="20261227094500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">MOMENTS</title></programme>
+<programme start="20261227094500 +0000" stop="20261227110000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261227110000 +0000" stop="20261227114500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">LITTLE CHRISTMAS STARS ON STAGE W. SPYROPOULOS</title></programme>
+<programme start="20261227114500 +0000" stop="20261227130000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">THE ROADSHOW</title></programme>
+<programme start="20261227130000 +0000" stop="20261227134500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">NON STOP MUSIC - GOLDEN EDITION</title></programme>
+<programme start="20261227134500 +0000" stop="20261227151500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΑΞΙΔΕΥΟΝΤΑΣ ΣΤΟΝ ΜΥΛΟ ΤΩΝ ΞΩΤΙΚΩΝ</title></programme>
+<programme start="20261227151500 +0000" stop="20261227164500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΝΥΧΤΑ ΕΚΤΟΣ ΡΥΘΜΟΥ Νίκος Μακρόπουλος</title></programme>
+<programme start="20261227164500 +0000" stop="20261227180000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">BASKET LEAGUE: ΟΛΥΜΠΙΑΚΟΣ - ΜΥΚΟΝΟΣ</title></programme>
+<programme start="20261227210000 +0000" stop="20261228005000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261228005000 +0000" stop="20261228012000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261228040000 +0000" stop="20261228044000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261228044000 +0000" stop="20261228073000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261228073000 +0000" stop="20261228094500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261228094500 +0000" stop="20261228110000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
+<programme start="20261228120000 +0000" stop="20261228140500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261228140500 +0000" stop="20261228145500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261228145500 +0000" stop="20261228154500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title></programme>
+<programme start="20261228154500 +0000" stop="20261228164500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
+<programme start="20261228164500 +0000" stop="20261228180000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261228190000 +0000" stop="20261228213000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261228213000 +0000" stop="20261229005000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261229005000 +0000" stop="20261229012000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261229040000 +0000" stop="20261229044000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261229044000 +0000" stop="20261229073000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261229073000 +0000" stop="20261229094500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
+<programme start="20261229094500 +0000" stop="20261229110000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΜΠΡΟΥΣΚΟ</title></programme>
+<programme start="20261229120000 +0000" stop="20261229140500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΑΠΟΚΑΛΥΨΕΙΣ</title></programme>
+<programme start="20261229140500 +0000" stop="20261229145500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΠΑΡΘΕΝΑ ΖΩΗ</title></programme>
+<programme start="20261229145500 +0000" stop="20261229154500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΦΙΛΑ ΤΟ ΒΑΤΡΑΧΟ ΣΟΥ</title></programme>
+<programme start="20261229154500 +0000" stop="20261229164500 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΣΟΥΠΕΡ ΗΡΩΕΣ</title></programme>
+<programme start="20261229164500 +0000" stop="20261229180000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ANT1 NEWS</title></programme>
+<programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261229190000 +0000" stop="20261229213000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΨΥΧΑΓΩΓΙΚΟ ΠΡΟΓΡΑΜΜΑ</title></programme>
+<programme start="20261229213000 +0000" stop="20261230005000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ</title></programme>
+<programme start="20261230005000 +0000" stop="20261230012000 +0000" channel="ANT1Satellite.gr@SD"><title lang="el">ΤΟ ΠΡΩΙΝΟ</title></programme>
 </tv>
