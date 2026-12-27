@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261224">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261227">
 <channel id="OutsideTV.us@SD"><display-name>Outside</display-name><icon src="https://i.imgur.com/0UMmG41.png"/></channel>
 <channel id="NewsmaxTV.us@SD"><display-name>Newsmax TV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png"/></channel>
 <channel id="OANPlus.us@SD"><display-name>OAN Plus</display-name><icon src="https://i.imgur.com/0xW69iu.png"/></channel>
@@ -37,7 +37,7 @@
 <channel id="XFCTV.us@SD"><display-name>XFC TV</display-name><icon src="https://i.imgur.com/LcfzmG0.png"/></channel>
 <channel id="ShopLC.us@SD"><display-name>ShopLC</display-name><icon src="https://i.imgur.com/mpFF1Ki.png"/></channel>
 <channel id="Journy.us@SD"><display-name>Journy</display-name><icon src="https://i.imgur.com/1JNrLxq.png"/></channel>
-<channel id="RealAmericasVoice.us@SD"><display-name>Real America&apos;s Voice</display-name><icon src="https://i.imgur.com/l7tmTjX.png"/></channel>
+<channel id="RealAmericasVoice.us@SD"><display-name>Real America&apos;s Voice</display-name><icon src="https://i.imgur.com/C4w0eYC.png"/></channel>
 <channel id="TrueHistory.us@SD"><display-name>True History</display-name><icon src="https://a.jsrdn.com/hls/23001/true-history/extras/1080_logo.png"/></channel>
 <channel id="68982"><display-name>general HLS test channel</display-name></channel>
 <channel id="68983"><display-name>general HLS test channel 2</display-name></channel>
@@ -60,7 +60,7 @@
 <channel id="CGTNSpanish.cn@SD"><display-name>CGTN Español</display-name><icon src="https://i.imgur.com/Poz3xfi.png"/></channel>
 <channel id="DeFianceMedia.pr@SD"><display-name>DeFiance Media</display-name><icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5e6HtuC9SEacvU98D5CWN9eBhERsc_WU73KZAyKHaePqMkJloAQ1lGfSGHqg-W_j5Z2g&amp;usqp=CAU"/></channel>
 <channel id="100517"><display-name>CraftsyTV</display-name></channel>
-<channel id="JewishLifeTelevision.us@SD"><display-name>Jewish Life Television JLTV</display-name><icon src="https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj"/></channel>
+<channel id="JewishLifeTelevision.us@SD"><display-name>Jewish Life Television JLTV</display-name><icon src="https://i.imgur.com/0eFt69c.png"/></channel>
 <channel id="106818"><display-name>general hls test channel 5</display-name></channel>
 <channel id="114214"><display-name>crema.tv</display-name></channel>
 <channel id="119200"><display-name>Romance Channel</display-name></channel>
