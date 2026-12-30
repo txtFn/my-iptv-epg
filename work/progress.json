@@ -2001,7 +2001,7 @@
     "port.hu@0": 2,
     "programtv.onet.pl@0": 1,
     "redeseculo21.com.br@0": 2,
-    "reportv.com.ar@0": 1,
+    "reportv.com.ar@0": 2,
     "riahstudio.github.io@0": 1,
     "saopaulo.sp.leg.br@0": 1,
     "sctv.com.vn@0": 1,
@@ -2015,6 +2015,8 @@
   },
   "complete": false,
   "skipped": [
+    "alexastream.kanal8.mk@0",
+    "botflix.tv@0",
     "dstv.com@0",
     "dstv.com@1",
     "dstv.com@10",
@@ -2030,9 +2032,12 @@
     "dstv.com@7",
     "dstv.com@8",
     "dstv.com@9",
+    "globoplay.globo.com@0",
+    "port.hu@0",
     "programtv.onet.pl@0",
     "programtv.onet.pl@1",
-    "programtv.onet.pl@2"
+    "programtv.onet.pl@2",
+    "redeseculo21.com.br@0"
   ],
   "skipped_sites": {
     "dstv.com": {
@@ -2040,6 +2045,26 @@
       "done": 0
     },
     "programtv.onet.pl": {
+      "strikes": 2,
+      "done": 0
+    },
+    "alexastream.kanal8.mk": {
+      "strikes": 2,
+      "done": 0
+    },
+    "botflix.tv": {
+      "strikes": 2,
+      "done": 0
+    },
+    "globoplay.globo.com": {
+      "strikes": 2,
+      "done": 0
+    },
+    "port.hu": {
+      "strikes": 2,
+      "done": 0
+    },
+    "redeseculo21.com.br": {
       "strikes": 2,
       "done": 0
     }
