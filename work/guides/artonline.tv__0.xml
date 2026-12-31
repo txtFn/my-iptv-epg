@@ -1,244 +1,87 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261227">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261231">
 <channel id="ARTAflam1.sa@SD"><display-name>افلام 1</display-name><icon src="https://i.imgur.com/aeY4ax8.png"/></channel>
 <channel id="ARTAflam2.sa@SD"><display-name>افلام 2</display-name><icon src="https://i.imgur.com/icE2WOw.png"/></channel>
 <channel id="ARTCinema.sa@SD"><display-name>سينما</display-name><icon src="https://i.imgur.com/urnaqiu.png"/></channel>
 <channel id="ARTHekayat.sa@SD"><display-name>حكايات</display-name><icon src="https://i.imgur.com/kzNnSoV.png"/></channel>
 <channel id="ARTHekayat2.sa@SD"><display-name>حكايات 2</display-name><icon src="https://i.imgur.com/EfzfrOL.png"/></channel>
-<programme start="20261226213000 +0000" stop="20261227000000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الراعي والنساء</title><desc lang="ar">الراعي والنساء</desc></programme>
-<programme start="20261227000000 +0000" stop="20261227020000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">شفق قطبي</title><desc lang="ar">شفق قطبي</desc></programme>
-<programme start="20261227020000 +0000" stop="20261227040000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الراقصة و الشيطان</title><desc lang="ar">الراقصة و الشيطان</desc></programme>
-<programme start="20261227040000 +0000" stop="20261227060000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">حماده يلعب</title><desc lang="ar">حماده يلعب</desc></programme>
-<programme start="20261227060000 +0000" stop="20261227083000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">جعلتنى مجرما</title><desc lang="ar">جعلتنى مجرما</desc></programme>
-<programme start="20261227083000 +0000" stop="20261227103000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الآنسة مامى</title><desc lang="ar">الآنسة مامى</desc></programme>
-<programme start="20261227103000 +0000" stop="20261227130000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">التوربينى</title><desc lang="ar">التوربينى</desc></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عتبة الستات</title><desc lang="ar">عتبة الستات</desc></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">بنات العم</title><desc lang="ar">بنات العم</desc></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كركر</title><desc lang="ar">كركر</desc></programme>
-<programme start="20261227190000 +0000" stop="20261227213000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الفيل الازرق</title><desc lang="ar">الفيل الازرق</desc></programme>
-<programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">امرأة و خمسة رجال</title><desc lang="ar">امرأة و خمسة رجال</desc></programme>
-<programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كفر الطماعين</title><desc lang="ar">كفر الطماعين</desc></programme>
-<programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">نجمه الصبح</title><desc lang="ar">نجمه الصبح</desc></programme>
-<programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">شباب تيك آوى</title><desc lang="ar">شباب تيك آوى</desc></programme>
-<programme start="20261228060000 +0000" stop="20261228083000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عشان خارجين</title><desc lang="ar">عشان خارجين</desc></programme>
-<programme start="20261228083000 +0000" stop="20261228103000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">بنات العم</title><desc lang="ar">بنات العم</desc></programme>
-<programme start="20261228103000 +0000" stop="20261228130000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">أيام الخادمة أحلام</title><desc lang="ar">أيام الخادمة أحلام</desc></programme>
-<programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الراعي والنساء</title><desc lang="ar">الراعي والنساء</desc></programme>
-<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كده رضا</title><desc lang="ar">كده رضا</desc></programme>
-<programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عيال حبيبه</title><desc lang="ar">عيال حبيبه</desc></programme>
-<programme start="20261228190000 +0000" stop="20261228213000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الآنسة مامى</title><desc lang="ar">الآنسة مامى</desc></programme>
-<programme start="20261228213000 +0000" stop="20261229000000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">العفاريت</title><desc lang="ar">العفاريت</desc></programme>
-<programme start="20261229000000 +0000" stop="20261229013000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">بين بحرين</title><desc lang="ar">بين بحرين</desc></programme>
-<programme start="20261229013000 +0000" stop="20261229040000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">فل الفل</title><desc lang="ar">فل الفل</desc></programme>
-<programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">التوربينى</title><desc lang="ar">التوربينى</desc></programme>
-<programme start="20261229060000 +0000" stop="20261229083000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كركر</title><desc lang="ar">كركر</desc></programme>
-<programme start="20261229083000 +0000" stop="20261229103000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كده رضا</title><desc lang="ar">كده رضا</desc></programme>
-<programme start="20261229103000 +0000" stop="20261229123000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عليا الطرب بالتلاته</title><desc lang="ar">عليا الطرب بالتلاته</desc></programme>
-<programme start="20261229123000 +0000" stop="20261229150000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">امرأة و خمسة رجال</title><desc lang="ar">امرأة و خمسة رجال</desc></programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كيمو و أنتيمو</title><desc lang="ar">كيمو و أنتيمو</desc></programme>
-<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">ساعة و نص</title><desc lang="ar">ساعة و نص</desc></programme>
-<programme start="20261229190000 +0000" stop="20261229213000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">بنات العم</title><desc lang="ar">بنات العم</desc></programme>
-<programme start="20261226213000 +0000" stop="20261227000000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">توماتيكي</title><desc lang="ar">توماتيكي</desc></programme>
-<programme start="20261227000000 +0000" stop="20261227020000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">السفيرة عزيزة</title><desc lang="ar">السفيرة عزيزة</desc></programme>
-<programme start="20261227020000 +0000" stop="20261227043000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">وداد الغازيه</title><desc lang="ar">وداد الغازيه</desc></programme>
-<programme start="20261227043000 +0000" stop="20261227060000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">حيرة و شباب</title><desc lang="ar">حيرة و شباب</desc></programme>
-<programme start="20261227060000 +0000" stop="20261227083000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">خلي بالك من جيرانك</title><desc lang="ar">خلي بالك من جيرانك</desc></programme>
-<programme start="20261227083000 +0000" stop="20261227103000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">حكاية العمر كله</title><desc lang="ar">حكاية العمر كله</desc></programme>
-<programme start="20261227103000 +0000" stop="20261227123000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">نهاية سعيدة</title><desc lang="ar">نهاية سعيدة</desc></programme>
-<programme start="20261227123000 +0000" stop="20261227150000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">بلدى و خفه</title><desc lang="ar">بلدى و خفه</desc></programme>
-<programme start="20261227150000 +0000" stop="20261227170500 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">بطل من ورق</title><desc lang="ar">بطل من ورق</desc></programme>
-<programme start="20261227170500 +0000" stop="20261227193000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">رساله من امراة مجهولة</title><desc lang="ar">رساله من امراة مجهولة</desc></programme>
-<programme start="20261227193000 +0000" stop="20261227213000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">الرجل يحب مرتين</title><desc lang="ar">الرجل يحب مرتين</desc></programme>
-<programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">الزواج في زمن صعب</title><desc lang="ar">الزواج في زمن صعب</desc></programme>
-<programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">عاشت للحب</title><desc lang="ar">عاشت للحب</desc></programme>
-<programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">وداعا إلى الأبد</title><desc lang="ar">وداعا إلى الأبد</desc></programme>
-<programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">كيلو 99</title><desc lang="ar">كيلو 99</desc></programme>
-<programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">الأزواج الشياطين</title><desc lang="ar">الأزواج الشياطين</desc></programme>
-<programme start="20261228080000 +0000" stop="20261228103000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">أذكرينى</title><desc lang="ar">أذكرينى</desc></programme>
-<programme start="20261228103000 +0000" stop="20261228130000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">عيون لا ترى الحب</title><desc lang="ar">عيون لا ترى الحب</desc></programme>
-<programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">أجازة غرام</title><desc lang="ar">أجازة غرام</desc></programme>
-<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">غريب فى بيتى</title><desc lang="ar">غريب فى بيتى</desc></programme>
-<programme start="20261228170000 +0000" stop="20261228193000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">العذراء و الشعر الابيض</title><desc lang="ar">العذراء و الشعر الابيض</desc></programme>
-<programme start="20261228193000 +0000" stop="20261228213000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">الدنيا حلوة</title><desc lang="ar">الدنيا حلوة</desc></programme>
-<programme start="20261228213000 +0000" stop="20261229000000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">نهاية سعيدة</title><desc lang="ar">نهاية سعيدة</desc></programme>
-<programme start="20261229000000 +0000" stop="20261229023000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">بلدى و خفه</title><desc lang="ar">بلدى و خفه</desc></programme>
-<programme start="20261229023000 +0000" stop="20261229040000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">الأب الثائر</title><desc lang="ar">الأب الثائر</desc></programme>
-<programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">يا ظالمنى</title><desc lang="ar">يا ظالمنى</desc></programme>
-<programme start="20261229060000 +0000" stop="20261229080500 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">بطل من ورق</title><desc lang="ar">بطل من ورق</desc></programme>
-<programme start="20261229080500 +0000" stop="20261229103000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">رساله من امراة مجهولة</title><desc lang="ar">رساله من امراة مجهولة</desc></programme>
-<programme start="20261229103000 +0000" stop="20261229130000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">إحنا بتوع الانيميا</title><desc lang="ar">إحنا بتوع الانيميا</desc></programme>
-<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">معجزة السماء</title><desc lang="ar">معجزة السماء</desc></programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">إغتيال مدرسة</title><desc lang="ar">إغتيال مدرسة</desc></programme>
-<programme start="20261229170000 +0000" stop="20261229193000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">انا و مراتي و الجو</title><desc lang="ar">انا و مراتي و الجو</desc></programme>
-<programme start="20261229193000 +0000" stop="20261229213000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">الاعتراف الأخير</title><desc lang="ar">الاعتراف الأخير</desc></programme>
-<programme start="20261226210000 +0000" stop="20261227050000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261227050000 +0000" stop="20261227070000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261227090000 +0000" stop="20261227110000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261227170000 +0000" stop="20261227190000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261227210000 +0000" stop="20261228050000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261228090000 +0000" stop="20261228110000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261228150000 +0000" stop="20261228170500 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261228170500 +0000" stop="20261228190000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261228210000 +0000" stop="20261229050000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261229090000 +0000" stop="20261229110000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
-<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
-<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
-<programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">المرأة أصلها نمر</title><desc lang="ar">المرأة أصلها نمر</desc></programme>
-<programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">لقاء الغرباء</title><desc lang="ar">لقاء الغرباء</desc></programme>
-<programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">المرأة أصلها نمر</title><desc lang="ar">المرأة أصلها نمر</desc></programme>
-<programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">لقاء الغرباء</title><desc lang="ar">لقاء الغرباء</desc></programme>
-<programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">المرأة أصلها نمر</title><desc lang="ar">المرأة أصلها نمر</desc></programme>
-<programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">لقاء الغرباء</title><desc lang="ar">لقاء الغرباء</desc></programme>
-<programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">لقاء الغرباء</title><desc lang="ar">لقاء الغرباء</desc></programme>
-<programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">لقاء الغرباء</title><desc lang="ar">لقاء الغرباء</desc></programme>
-<programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">لقاء الغرباء</title><desc lang="ar">لقاء الغرباء</desc></programme>
-<programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
-<programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
-<programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
-<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
-<programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
-<programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
-<programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
-<programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
-<programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
-<programme start="20261226210000 +0000" stop="20261226220000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261227040000 +0000" stop="20261227050000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261228050000 +0000" stop="20261228060000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261228090000 +0000" stop="20261228100000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
-<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
-<programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
-<programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">جت سليمة</title><desc lang="ar">جت سليمة</desc></programme>
-<programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
-<programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
-<programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
+<programme start="20261230213000 +0000" stop="20261231000000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">كريستال</title><desc lang="ar">كريستال</desc></programme>
+<programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">سهر البنات</title><desc lang="ar">سهر البنات</desc></programme>
+<programme start="20261231020000 +0000" stop="20261231040500 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">ثلاثة على الطريق</title><desc lang="ar">ثلاثة على الطريق</desc></programme>
+<programme start="20261231040500 +0000" stop="20261231060000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عليا الطرب بالتلاته</title><desc lang="ar">عليا الطرب بالتلاته</desc></programme>
+<programme start="20261231060000 +0000" stop="20261231083000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">ساعة و نص</title><desc lang="ar">ساعة و نص</desc></programme>
+<programme start="20261231083000 +0000" stop="20261231103000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عريس من جهة أمنية</title><desc lang="ar">عريس من جهة أمنية</desc></programme>
+<programme start="20261231103000 +0000" stop="20261231130000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">السيد أبو العربى وصل</title><desc lang="ar">السيد أبو العربى وصل</desc></programme>
+<programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">ليلة عسل</title><desc lang="ar">ليلة عسل</desc></programme>
+<programme start="20261231150000 +0000" stop="20261231173000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">الهوى سلطان</title><desc lang="ar">الهوى سلطان</desc></programme>
+<programme start="20261231173000 +0000" stop="20261231200000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">عسل اسود</title><desc lang="ar">عسل اسود</desc></programme>
+<programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="ARTAflam1.sa@SD"><title lang="ar">البدلة</title><desc lang="ar">البدلة</desc></programme>
+<programme start="20261230213000 +0000" stop="20261231000000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">إحنا بتوع الانيميا</title><desc lang="ar">إحنا بتوع الانيميا</desc></programme>
+<programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">معجزة السماء</title><desc lang="ar">معجزة السماء</desc></programme>
+<programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">قبل الوداع</title><desc lang="ar">قبل الوداع</desc></programme>
+<programme start="20261231040000 +0000" stop="20261231060000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">هو و النساء</title><desc lang="ar">هو و النساء</desc></programme>
+<programme start="20261231060000 +0000" stop="20261231080000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">إغتيال مدرسة</title><desc lang="ar">إغتيال مدرسة</desc></programme>
+<programme start="20261231080000 +0000" stop="20261231103000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">انا و مراتي و الجو</title><desc lang="ar">انا و مراتي و الجو</desc></programme>
+<programme start="20261231103000 +0000" stop="20261231130000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">فوزية البرجوازية</title><desc lang="ar">فوزية البرجوازية</desc></programme>
+<programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">7أيام فى الجنه</title><desc lang="ar">7أيام فى الجنه</desc></programme>
+<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">عروس النيل</title><desc lang="ar">عروس النيل</desc></programme>
+<programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">علموني الحب</title><desc lang="ar">علموني الحب</desc></programme>
+<programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">حصاد 2026</title><desc lang="ar">حصاد 2026</desc></programme>
+<programme start="20261231193000 +0000" stop="20261231213000 +0000" channel="ARTAflam2.sa@SD"><title lang="ar">البحث عن فضيحه</title><desc lang="ar">البحث عن فضيحه</desc></programme>
+<programme start="20261230210000 +0000" stop="20261231050000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
+<programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
+<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
+<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
+<programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
+<programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
+<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">6أيام / عملت إيه فينا السنين</title><desc lang="ar">6أيام / عملت إيه فينا السنين</desc></programme>
+<programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">5جولات</title><desc lang="ar">5جولات</desc></programme>
+<programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="ARTCinema.sa@SD"><title lang="ar">فاميلي بيزنس</title><desc lang="ar">فاميلي بيزنس</desc></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
+<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
+<programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
+<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
+<programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
+<programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
+<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
+<programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
+<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
+<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
+<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
+<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
+<programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
+<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">أين ولدي</title><desc lang="ar">أين ولدي</desc></programme>
+<programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">يوميات ونيس</title><desc lang="ar">يوميات ونيس</desc></programme>
+<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">احذروا</title><desc lang="ar">احذروا</desc></programme>
+<programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">إعترافات الثعالب</title><desc lang="ar">إعترافات الثعالب</desc></programme>
+<programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">محمود المصري</title><desc lang="ar">محمود المصري</desc></programme>
+<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="ARTHekayat2.sa@SD"><title lang="ar">الشاهد الوحيد</title><desc lang="ar">الشاهد الوحيد</desc></programme>
+<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
+<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">الصفارة</title><desc lang="ar">الصفارة</desc></programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
+<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
+<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
+<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
+<programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
+<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">الصفارة</title><desc lang="ar">الصفارة</desc></programme>
+<programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
+<programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
+<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
+<programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
+<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
+<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">الصفارة</title><desc lang="ar">الصفارة</desc></programme>
+<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
+<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
+<programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
+<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">رجالة البيت</title><desc lang="ar">رجالة البيت</desc></programme>
+<programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">موسى</title><desc lang="ar">موسى</desc></programme>
+<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">الصفارة</title><desc lang="ar">الصفارة</desc></programme>
+<programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">ليالينا 80</title><desc lang="ar">ليالينا 80</desc></programme>
+<programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">أنا و هي و هيا</title><desc lang="ar">أنا و هي و هيا</desc></programme>
+<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="ARTHekayat.sa@SD"><title lang="ar">حق عرب</title><desc lang="ar">حق عرب</desc></programme>
 </tv>
