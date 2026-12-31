@@ -2014,7 +2014,7 @@
     "programtv.onet.pl@1": 1,
     "nzxmltv.com@2": 1
   },
-  "complete": false,
+  "complete": true,
   "skipped": [
     "alexastream.kanal8.mk@0",
     "botflix.tv@0",
@@ -2104,5 +2104,6 @@
       "strikes": 2,
       "done": 0
     }
-  }
+  },
+  "completed_at": "2026-12-31T04:01:58.718766+00:00"
 }
