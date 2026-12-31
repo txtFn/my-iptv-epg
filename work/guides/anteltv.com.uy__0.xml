@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261227">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261231">
 <channel id="MiMovilTV.uy@SD"><display-name>Mi Móvil TV</display-name><icon src="https://i.imgur.com/5yJ7CY7.png"/></channel>
 <channel id="Canal12Melo.uy@SD"><display-name>Canal 12 Melo</display-name><icon src="https://i.imgur.com/xwLWoSC.png"/></channel>
 <channel id="Canal4Chuy.uy@SD"><display-name>Canal 4 Chuy</display-name><icon src="https://i.imgur.com/oLKMwgm.png"/></channel>
@@ -53,407 +53,397 @@
 <channel id="MIEM.uy@SD"><display-name>MIEM</display-name><icon src="https://i.imgur.com/4MEN4EI.png"/></channel>
 <channel id="2stzy"><display-name>Inti TV</display-name></channel>
 <channel id="22s13"><display-name>T5 SATELITAL</display-name></channel>
-<programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - BOLETO DE VUELTA</title></programme>
-<programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ELLAS HOY - EN FOCO</title></programme>
-<programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EL DEBATE</title></programme>
-<programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="2s68w"><title lang="es">ESPECIAL</title></programme>
-<programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN 5 MINUTOS - ESPECIAL</title></programme>
-<programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - EN FOCO</title></programme>
-<programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - DESINFORMANDO - EN PRIMERA PLANA</title></programme>
-<programme start="20261227063000 +0000" stop="20261227070000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN PRIMERA PLANA - EN FOCO</title></programme>
-<programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CULTURA - EN 5 MINUTOS</title></programme>
-<programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ASÍ ES ASIA - CIENCIA Y TECNOLOGÍA</title></programme>
-<programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ELLAS HOY - EN FOCO</title></programme>
-<programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CARRUSEL DE LAS ARTES - EN FOCO</title></programme>
-<programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - BOLETO DE VUELTA</title></programme>
-<programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - EXPRESO DE ORIENTE - EN 5 MINUTOS</title></programme>
-<programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - EN PRIMERA PLANA</title></programme>
-<programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN PRIMERA PLANA - EN FOCO</title></programme>
-<programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MEDIO AMBIENTE - EN FOCO</title></programme>
-<programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
-<programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="2s68w"><title lang="es">NOTICIAS - DESINFORMANDO - EN FOCO</title></programme>
-<programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EXPRESO DE ORIENTE</title></programme>
-<programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CIENCIA Y TECNOLOGÍA</title></programme>
-<programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
-<programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - ENLACE</title></programme>
-<programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ÁFRICA 7 DÍAS</title></programme>
-<programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ASÍ ES ASIA</title></programme>
-<programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
-<programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN PRIMERA PLANA</title></programme>
-<programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LOS OBSERVADORES - EN FOCO</title></programme>
-<programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EXPRESO DE ORIENTE</title></programme>
-<programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CARRUSEL DE LAS ARTES</title></programme>
-<programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
-<programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MIGRANTES - EN 5 MINUTOS</title></programme>
-<programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
-<programme start="20261227220000 +0000" stop="20261227223000 +0000" channel="2s68w"><title lang="es">NOTICIAS - DESINFORMANDO</title></programme>
-<programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
-<programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ECONOMÍA - MEDIO AMBIENTE</title></programme>
-<programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
-<programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="2s68w"><title lang="es">NOTICIAS - DESINFORMANDO - EN FOCO</title></programme>
-<programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EXPRESO DE ORIENTE</title></programme>
-<programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN FOCO - EL DEBATE</title></programme>
-<programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="2s68w"><title lang="es">MEDIO AMBIENTE</title></programme>
-<programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN 5 MINUTOS - EN PRIMERA PLANA</title></programme>
-<programme start="20261228023000 +0000" stop="20261228025900 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN PRIMERA PLANA - EN FOCO</title></programme>
-<programme start="20261228030000 +0000" stop="20261228033000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - EN FOCO</title></programme>
-<programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CULTURA - EN FOCO</title></programme>
-<programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EL DEBATE</title></programme>
-<programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="2s68w"><title lang="es">ASÍ ES ASIA</title></programme>
-<programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - ENLACE</title></programme>
-<programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - BOLETO DE VUELTA</title></programme>
-<programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CIENCIA Y TECNOLOGÍA - CARRUSEL DE LAS ARTES</title></programme>
-<programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LA ENTREVISTA</title></programme>
-<programme start="20261228070000 +0000" stop="20261228073000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - DESINFORMANDO</title></programme>
-<programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ELLAS HOY - LOS OBSERVADORES</title></programme>
-<programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MEDIO AMBIENTE - EN PRIMERA PLANA</title></programme>
-<programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN PRIMERA PLANA - EN FOCO</title></programme>
-<programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - ESPECIAL - EN FOCO</title></programme>
-<programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - ESCALA EN PARIS</title></programme>
-<programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
-<programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS - EN FOCO</title></programme>
-<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN PRIMERA PLANA</title></programme>
-<programme start="20261228130000 +0000" stop="20261228133000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
-<programme start="20261228133000 +0000" stop="20261228140000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
-<programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
-<programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
-<programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="2s68w"><title lang="es">NOTICIAS - FRANCIA EN FOCO</title></programme>
-<programme start="20261228163000 +0000" stop="20261228173000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
-<programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CARRUSEL DE LAS ARTES</title></programme>
-<programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - LOS OBSERVADORES</title></programme>
-<programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN PRIMERA PLANA</title></programme>
-<programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LOS OBSERVADORES - FRANCIA EN FOCO</title></programme>
-<programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - HISTORIA - MIGRANTES</title></programme>
-<programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ENLACE</title></programme>
-<programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
-<programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ÁFRICA 7 DÍAS</title></programme>
-<programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - EN 5 MINUTOS</title></programme>
-<programme start="20261229003000 +0000" stop="20261229010000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LA ENTREVISTA</title></programme>
-<programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - HISTORIA - EL DEBATE</title></programme>
-<programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="2s68w"><title lang="es">EN FOCO</title></programme>
-<programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - BOLETO DE VUELTA</title></programme>
-<programme start="20261229023000 +0000" stop="20261229025900 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - EN FOCO</title></programme>
-<programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - HISTORIA - ESPECIAL</title></programme>
-<programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESCALA EN PARIS - EN 5 MINUTOS</title></programme>
-<programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EL DEBATE</title></programme>
-<programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="2s68w"><title lang="es">LA ENTREVISTA</title></programme>
-<programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN PRIMERA PLANA</title></programme>
-<programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN PRIMERA PLANA - EN FOCO</title></programme>
-<programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - HISTORIA</title></programme>
-<programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - MIGRANTES</title></programme>
-<programme start="20261229070000 +0000" stop="20261229073000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ENLACE - ESPECIAL</title></programme>
-<programme start="20261229073000 +0000" stop="20261229080000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LA ENTREVISTA - EN 5 MINUTOS</title></programme>
-<programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CARRUSEL DE LAS ARTES</title></programme>
-<programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - BOLETO DE VUELTA</title></programme>
-<programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - ÁFRICA 7 DÍAS - EN FOCO</title></programme>
-<programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - HISTORIA - LA ENTREVISTA</title></programme>
-<programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
-<programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS - EN FOCO</title></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
-<programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
-<programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
-<programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
-<programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
-<programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
-<programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
-<programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="2s68w"><title lang="es">NOTICIAS - FRANCIA EN FOCO</title></programme>
-<programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - HISTORIA</title></programme>
-<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ÁFRICA 7 DÍAS</title></programme>
-<programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LA ENTREVISTA</title></programme>
-<programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261229183000 +0000" stop="20261229193000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN PRIMERA PLANA</title></programme>
-<programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - MIGRANTES</title></programme>
-<programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LA ENTREVISTA</title></programme>
-<programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
-<programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="2s68w"><title lang="es">NOTICIAS - HISTORIA - FRANCIA EN FOCO</title></programme>
-<programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - MEDIO AMBIENTE - LOS OBSERVADORES</title></programme>
-<programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
-<programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
-<programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
-<programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EXPRESO DE ORIENTE</title></programme>
-<programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - MIGRANTES</title></programme>
-<programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ELLAS HOY</title></programme>
-<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MEDIO AMBIENTE - EL DEBATE</title></programme>
-<programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="2s68w"><title lang="es">EN FOCO</title></programme>
-<programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - EN 5 MINUTOS</title></programme>
-<programme start="20261230023000 +0000" stop="20261230025900 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ELLAS HOY</title></programme>
-<programme start="20261227030000 +0000" stop="20261227120000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
-<programme start="20261227120000 +0000" stop="20261228025900 +0000" channel="ANPITV.uy@SD"><title lang="es">Coctel Tv (repetición)</title></programme>
-<programme start="20261228030000 +0000" stop="20261228070000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
-<programme start="20261228070000 +0000" stop="20261228110000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
-<programme start="20261228110000 +0000" stop="20261228150000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
-<programme start="20261228150000 +0000" stop="20261228190000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
-<programme start="20261228190000 +0000" stop="20261228230000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
-<programme start="20261228230000 +0000" stop="20261229025900 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
-<programme start="20261229040000 +0000" stop="20261230025900 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
-<programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias debidas</title></programme>
-<programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="Canal5.uy@SD"><title lang="es">Y tú,tú qué vas a hacer?</title></programme>
-<programme start="20261227043000 +0000" stop="20261227053000 +0000" channel="Canal5.uy@SD"><title lang="es">Exlibris: Conversaciones entre libros</title></programme>
-<programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="Canal5.uy@SD"><title lang="es">Aprendices</title></programme>
-<programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="Canal5.uy@SD"><title lang="es">Arquetipas</title></programme>
-<programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="Canal5.uy@SD"><title lang="es">A fonda</title></programme>
-<programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="Canal5.uy@SD"><title lang="es">Uruguay por dentro</title></programme>
-<programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias propias T10</title></programme>
-<programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="Canal5.uy@SD"><title lang="es">Agroinforme</title></programme>
-<programme start="20261227110000 +0000" stop="20261227123000 +0000" channel="Canal5.uy@SD"><title lang="es">El Canal de la niñez</title></programme>
-<programme start="20261227123000 +0000" stop="20261227133000 +0000" channel="Canal5.uy@SD"><title lang="es">Baby deportivo</title></programme>
-<programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="Canal5.uy@SD"><title lang="es">Conciencia vial rep.</title></programme>
-<programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="Canal5.uy@SD"><title lang="es">Uruguay por dentro</title></programme>
-<programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="Canal5.uy@SD"><title lang="es">Agroinforme</title></programme>
-<programme start="20261227160000 +0000" stop="20261227183000 +0000" channel="Canal5.uy@SD"><title lang="es">Dale que va!</title></programme>
-<programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="Canal5.uy@SD"><title lang="es">Pueblando</title></programme>
-<programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="Canal5.uy@SD"><title lang="es">Y tú, tú qué vas a hacer?</title></programme>
-<programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="Canal5.uy@SD"><title lang="es">Aprendices</title></programme>
-<programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="Canal5.uy@SD"><title lang="es">La ciudad es mi letra</title></programme>
-<programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="Canal5.uy@SD"><title lang="es">El mitote librero</title></programme>
-<programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="Canal5.uy@SD"><title lang="es">Exlibris: Conversaciones entre libros</title></programme>
-<programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Domingo</title></programme>
-<programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="Canal5.uy@SD"><title lang="es">Especial 200 guitarras, una misma voz</title></programme>
-<programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Cultura 21</title></programme>
-<programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias propias T10</title></programme>
-<programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="Canal5.uy@SD"><title lang="es">La hora de los deportes</title></programme>
-<programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias debidas</title></programme>
-<programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="Canal5.uy@SD"><title lang="es">Y tú, tú qué vas a hacer?</title></programme>
-<programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="Canal5.uy@SD"><title lang="es">De que las hay, las hay</title></programme>
-<programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="Canal5.uy@SD"><title lang="es">Pueblando</title></programme>
-<programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Cultura 21</title></programme>
-<programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Enlaces</title></programme>
-<programme start="20261228063000 +0000" stop="20261228073000 +0000" channel="Canal5.uy@SD"><title lang="es">Arquetipas</title></programme>
-<programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="Canal5.uy@SD"><title lang="es">La ciudad es mi letra</title></programme>
-<programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="Canal5.uy@SD"><title lang="es">El monitor plástico</title></programme>
-<programme start="20261228083000 +0000" stop="20261228093000 +0000" channel="Canal5.uy@SD"><title lang="es">Exlibris: Conversaciones entre libros</title></programme>
-<programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. En forma</title></programme>
-<programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Primera Edición</title></programme>
-<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos</title></programme>
-<programme start="20261228120000 +0000" stop="20261228133000 +0000" channel="Canal5.uy@SD"><title lang="es">Deportes 5</title></programme>
-<programme start="20261228133000 +0000" stop="20261228150000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo</title></programme>
-<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Segunda Edición</title></programme>
-<programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="Canal5.uy@SD"><title lang="es">Buscadores</title></programme>
-<programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Cultura 21</title></programme>
-<programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="Canal5.uy@SD"><title lang="es">El canal de la niñez</title></programme>
-<programme start="20261228200000 +0000" stop="20261228213000 +0000" channel="Canal5.uy@SD"><title lang="es">¿Cómo estamos hoy?</title></programme>
-<programme start="20261228213000 +0000" stop="20261228233000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Central</title></programme>
-<programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="Canal5.uy@SD"><title lang="es">EPA</title></programme>
-<programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias propias T10</title></programme>
-<programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="Canal5.uy@SD"><title lang="es">Dong</title></programme>
-<programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="Canal5.uy@SD"><title lang="es">Aprendices</title></programme>
-<programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="Canal5.uy@SD"><title lang="es">El monitor plástico</title></programme>
-<programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Todo deporte</title></programme>
-<programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Central rep.</title></programme>
-<programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos rep.</title></programme>
-<programme start="20261229060000 +0000" stop="20261229073000 +0000" channel="Canal5.uy@SD"><title lang="es">Deportes 5 rep.</title></programme>
-<programme start="20261229073000 +0000" stop="20261229090000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo rep.</title></programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="Canal5.uy@SD"><title lang="es">A fonda</title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Primera Edición</title></programme>
-<programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos</title></programme>
-<programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos</title></programme>
-<programme start="20261229120000 +0000" stop="20261229133000 +0000" channel="Canal5.uy@SD"><title lang="es">Deportes 5</title></programme>
-<programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo</title></programme>
-<programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo</title></programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Segunda Edición</title></programme>
-<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="Canal5.uy@SD"><title lang="es">Buscadores</title></programme>
-<programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. En forma</title></programme>
-<programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="Canal5.uy@SD"><title lang="es">El canal de la niñez</title></programme>
-<programme start="20261229200000 +0000" stop="20261229213000 +0000" channel="Canal5.uy@SD"><title lang="es">¿Cómo estamos hoy?</title></programme>
-<programme start="20261229213000 +0000" stop="20261229233000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Central</title></programme>
-<programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="Canal5.uy@SD"><title lang="es">EPA</title></programme>
-<programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="Canal5.uy@SD"><title lang="es">A la Maravilla</title></programme>
-<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="Canal5.uy@SD"><title lang="es">Antártida, el continente de todos</title></programme>
-<programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. En forma</title></programme>
-<programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Canal5.uy@SD"><title lang="es">Las voces del fútbol</title></programme>
+<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CIENCIA Y TECNOLOGÍA - EXPRESO DE ORIENTE</title></programme>
+<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CARRUSEL DE LAS ARTES - EN FOCO</title></programme>
+<programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EL DEBATE</title></programme>
+<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="2s68w"><title lang="es">ELLAS HOY</title></programme>
+<programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MEDIO AMBIENTE - ASÍ ES ASIA</title></programme>
+<programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LA ENTREVISTA - EN 5 MINUTOS</title></programme>
+<programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - EN FOCO</title></programme>
+<programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - BOLETO DE VUELTA</title></programme>
+<programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CARRUSEL DE LAS ARTES - CIENCIA Y TECNOLOGÍA</title></programme>
+<programme start="20261231073000 +0000" stop="20261231080000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MIGRANTES - LOS OBSERVADORES - EN FOCO</title></programme>
+<programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - CIENCIA Y TECNOLOGÍA</title></programme>
+<programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LA ENTREVISTA - EN FOCO</title></programme>
+<programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - ASÍ ES ASIA - EN FOCO</title></programme>
+<programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - CIENCIA Y TECNOLOGÍA - CARRUSEL DE LAS ARTES</title></programme>
+<programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
+<programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS - EN FOCO</title></programme>
+<programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ASÍ ES ASIA</title></programme>
+<programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MIGRANTES - EN FOCO</title></programme>
+<programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
+<programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
+<programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
+<programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LA ENTREVISTA</title></programme>
+<programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
+<programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="2s68w"><title lang="es">NOTICIAS - FRANCIA EN FOCO</title></programme>
+<programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - CIENCIA Y TECNOLOGÍA</title></programme>
+<programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ASÍ ES ASIA</title></programme>
+<programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ELLAS HOY</title></programme>
+<programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LA ENTREVISTA</title></programme>
+<programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EXPRESO DE ORIENTE</title></programme>
+<programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CARRUSEL DE LAS ARTES</title></programme>
+<programme start="20261231203000 +0000" stop="20261231210000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MEDIO AMBIENTE - EN FOCO</title></programme>
+<programme start="20261231210000 +0000" stop="20261231213000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CIENCIA Y TECNOLOGÍA - FRANCIA EN FOCO</title></programme>
+<programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - CULTURA</title></programme>
+<programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
+<programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
+<programme start="20261231230000 +0000" stop="20261231233000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20261231233000 +0000" stop="20270101000000 +0000" channel="2s68w"><title lang="es">NOTICIAS - VENTANA A EUROPA</title></programme>
+<programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - ENLACE</title></programme>
+<programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
+<programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN 5 MINUTOS - EL DEBATE</title></programme>
+<programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="2s68w"><title lang="es">EN FOCO</title></programme>
+<programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LOS OBSERVADORES - ESPECIAL</title></programme>
+<programme start="20270101023000 +0000" stop="20270101025900 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - BOLETO DE VUELTA</title></programme>
+<programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CULTURA - EN FOCO</title></programme>
+<programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MIGRANTES - EN FOCO - EN 5 MINUTOS</title></programme>
+<programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EL DEBATE</title></programme>
+<programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="2s68w"><title lang="es">EXPRESO DE ORIENTE</title></programme>
+<programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CIENCIA Y TECNOLOGÍA - ÁFRICA 7 DÍAS</title></programme>
+<programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MEDIO AMBIENTE - ELLAS HOY</title></programme>
+<programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - ENLACE</title></programme>
+<programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ASÍ ES ASIA - EN FOCO</title></programme>
+<programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESCALA EN PARIS - EN FOCO</title></programme>
+<programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - EN FOCO</title></programme>
+<programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LA ENTREVISTA - HISTORIA</title></programme>
+<programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ÁFRICA 7 DÍAS - EN 5 MINUTOS</title></programme>
+<programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - ESPECIAL - EN FOCO</title></programme>
+<programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - CULTURA</title></programme>
+<programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
+<programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS - EN FOCO</title></programme>
+<programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CIENCIA Y TECNOLOGÍA - EN FOCO</title></programme>
+<programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
+<programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
+<programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS</title></programme>
+<programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESCALA EN PARIS</title></programme>
+<programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
+<programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="2s68w"><title lang="es">NOTICIAS - FRANCIA EN FOCO</title></programme>
+<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - CULTURA</title></programme>
+<programme start="20270101170000 +0000" stop="20270101183000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ELLAS HOY</title></programme>
+<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ASÍ ES ASIA</title></programme>
+<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ÁFRICA 7 DÍAS</title></programme>
+<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MIGRANTES - EN 5 MINUTOS</title></programme>
+<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CIENCIA Y TECNOLOGÍA - EN FOCO</title></programme>
+<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN 5 MINUTOS - FRANCIA EN FOCO</title></programme>
+<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - ESPECIAL</title></programme>
+<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
+<programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
+<programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ECONOMÍA - EN FOCO</title></programme>
+<programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - EN PRIMERA PLANA</title></programme>
+<programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="2s68w"><title lang="es">EN PRIMERA PLANA - ENLACE</title></programme>
+<programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - LOS OBSERVADORES - EL DEBATE</title></programme>
+<programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="2s68w"><title lang="es">EN FOCO</title></programme>
+<programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - MIGRANTES - EXPRESO DE ORIENTE</title></programme>
+<programme start="20270102023000 +0000" stop="20270102025900 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - ENLACE</title></programme>
+<programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ASÍ ES ASIA</title></programme>
+<programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - REPORTEROS - HISTORIA</title></programme>
+<programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EL DEBATE</title></programme>
+<programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="2s68w"><title lang="es">ESPECIAL</title></programme>
+<programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CULTURA - CARRUSEL DE LAS ARTES</title></programme>
+<programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CIENCIA Y TECNOLOGÍA - ÁFRICA 7 DÍAS</title></programme>
+<programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESCALA EN PARIS - CIENCIA Y TECNOLOGÍA</title></programme>
+<programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - ENLACE</title></programme>
+<programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EXPRESO DE ORIENTE - EN FOCO</title></programme>
+<programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CULTURA - EN PRIMERA PLANA</title></programme>
+<programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN PRIMERA PLANA - MIGRANTES</title></programme>
+<programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESPECIAL - HISTORIA</title></programme>
+<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - REPORTEROS - MIGRANTES</title></programme>
+<programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN MATINAL - ESPECIAL - ENLACE</title></programme>
+<programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN 5 MINUTOS - ELLAS HOY</title></programme>
+<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CIENCIA Y TECNOLOGÍA - EN FOCO</title></programme>
+<programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CARRUSEL DE LAS ARTES</title></programme>
+<programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="2s68w"><title lang="es">NOTICIAS - HISTORIA - EN FOCO</title></programme>
+<programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ASÍ ES ASIA</title></programme>
+<programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN 5 MINUTOS</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
+<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO - MIGRANTES</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EXPRESO DE ORIENTE</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ELLAS HOY</title></programme>
+<programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN PRIMERA PLANA</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="2s68w"><title lang="es">NOTICIAS - CARRUSEL DE LAS ARTES</title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MIGRANTES - EN FOCO</title></programme>
+<programme start="20270102183000 +0000" stop="20270102200000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ÁFRICA 7 DÍAS</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="2s68w"><title lang="es">NOTICIAS - LOS OBSERVADORES - ENLACE</title></programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="2s68w"><title lang="es">NOTICIAS - REPORTEROS - EN 5 MINUTOS</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="2s68w"><title lang="es">NOTICIAS - EN FOCO</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="2s68w"><title lang="es">EL DEBATE</title></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ECONOMÍA - HISTORIA</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="2s68w"><title lang="es">NOTICIAS - BOLETO DE VUELTA</title></programme>
+<programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="2s68w"><title lang="es">NOTICIAS - MEDIO AMBIENTE - LOS OBSERVADORES</title></programme>
+<programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="2s68w"><title lang="es">NOTICIAS - ESPECIAL</title></programme>
+<programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - EN FOCO - EL DEBATE</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="2s68w"><title lang="es">HISTORIA</title></programme>
+<programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - ESCALA EN PARIS</title></programme>
+<programme start="20270103023000 +0000" stop="20270103025900 +0000" channel="2s68w"><title lang="es">NOTICIAS EDICIÓN NOCTURNA - CARRUSEL DE LAS ARTES - EN FOCO</title></programme>
+<programme start="20261231030000 +0000" stop="20261231070000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
+<programme start="20261231070000 +0000" stop="20261231110000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
+<programme start="20261231110000 +0000" stop="20261231150000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
+<programme start="20261231150000 +0000" stop="20261231190000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
+<programme start="20261231190000 +0000" stop="20261231230000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
+<programme start="20261231230000 +0000" stop="20270101025900 +0000" channel="ANPITV.uy@SD"><title lang="es">Especial año nuevo</title></programme>
+<programme start="20270101030000 +0000" stop="20270102025900 +0000" channel="ANPITV.uy@SD"><title lang="es">Especial año nuevo</title></programme>
+<programme start="20270102030000 +0000" stop="20270102070000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
+<programme start="20270102070000 +0000" stop="20270102110000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
+<programme start="20270102110000 +0000" stop="20270102150000 +0000" channel="ANPITV.uy@SD"><title lang="es">Variedades</title></programme>
+<programme start="20270102150000 +0000" stop="20270103000000 +0000" channel="ANPITV.uy@SD"><title lang="es">Programación variada familiar</title></programme>
+<programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="ANPITV.uy@SD"><title lang="es">Coctel Tv ESTRENO</title></programme>
+<programme start="20270103020000 +0000" stop="20270103025900 +0000" channel="ANPITV.uy@SD"><title lang="es">Coctel Tv (repetición)</title></programme>
+<programme start="20261231030000 +0000" stop="20261231050000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Central rep.</title></programme>
+<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos rep.</title></programme>
+<programme start="20261231060000 +0000" stop="20261231073000 +0000" channel="Canal5.uy@SD"><title lang="es">Deportes 5 rep.</title></programme>
+<programme start="20261231073000 +0000" stop="20261231090000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo rep.</title></programme>
+<programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="Canal5.uy@SD"><title lang="es">A fonda</title></programme>
+<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Primera Edición</title></programme>
+<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos</title></programme>
+<programme start="20261231120000 +0000" stop="20261231133000 +0000" channel="Canal5.uy@SD"><title lang="es">Deportes 5</title></programme>
+<programme start="20261231133000 +0000" stop="20261231150000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo</title></programme>
+<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Segunda Edición</title></programme>
+<programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="Canal5.uy@SD"><title lang="es">Buscadores</title></programme>
+<programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Todo deporte</title></programme>
+<programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="Canal5.uy@SD"><title lang="es">El canal de la niñez</title></programme>
+<programme start="20261231200000 +0000" stop="20261231213000 +0000" channel="Canal5.uy@SD"><title lang="es">¿Cómo estamos hoy?</title></programme>
+<programme start="20261231213000 +0000" stop="20261231230000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Central</title></programme>
+<programme start="20261231230000 +0000" stop="20270101040000 +0000" channel="Canal5.uy@SD"><title lang="es">Especial Fin de Año</title></programme>
+<programme start="20261231230000 +0000" stop="20270101040000 +0000" channel="Canal5.uy@SD"><title lang="es">Especial Fin de Año</title></programme>
+<programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="Canal5.uy@SD"><title lang="es">Atlántico Sur</title></programme>
+<programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="Canal5.uy@SD"><title lang="es">5 Sentidos rep.</title></programme>
+<programme start="20270101060000 +0000" stop="20270101073000 +0000" channel="Canal5.uy@SD"><title lang="es">Deportes 5 rep.</title></programme>
+<programme start="20270101073000 +0000" stop="20270101090000 +0000" channel="Canal5.uy@SD"><title lang="es">El Recreo rep.</title></programme>
+<programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="Canal5.uy@SD"><title lang="es">A fonda</title></programme>
+<programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="Canal5.uy@SD"><title lang="es">Pueblando</title></programme>
+<programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="Canal5.uy@SD"><title lang="es">Atlántico Sur</title></programme>
+<programme start="20270101113000 +0000" stop="20270101130000 +0000" channel="Canal5.uy@SD"><title lang="es">Sampayo 100 Años</title></programme>
+<programme start="20270101130000 +0000" stop="20270101170000 +0000" channel="Canal5.uy@SD"><title lang="es">Vamos que hay Fiesta: La Movida 2026</title></programme>
+<programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="Canal5.uy@SD"><title lang="es">Buscadores</title></programme>
+<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Escápate!</title></programme>
+<programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="Canal5.uy@SD"><title lang="es">El canal de la niñez</title></programme>
+<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Canal5.uy@SD"><title lang="es">Especial 200 guitarras</title></programme>
+<programme start="20270101213000 +0000" stop="20270101233000 +0000" channel="Canal5.uy@SD"><title lang="es">Jodido Bushinshe (Espacios MEC)</title></programme>
+<programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="Canal5.uy@SD"><title lang="es">DW. Cultura 21</title></programme>
+<programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="Canal5.uy@SD"><title lang="es">Honores policiales</title></programme>
+<programme start="20270102010000 +0000" stop="20270102023000 +0000" channel="Canal5.uy@SD"><title lang="es">El cine de los uruguayos: &quot;Dios local&quot;</title></programme>
+<programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="Canal5.uy@SD"><title lang="es">Sesiones Z</title></programme>
+<programme start="20270102030000 +0000" stop="20270102070000 +0000" channel="Canal5.uy@SD"><title lang="es">Vamos que hay Fiesta: Festival La Movida 2026</title></programme>
+<programme start="20270102070000 +0000" stop="20270102083000 +0000" channel="Canal5.uy@SD"><title lang="es">Sampayo 100 Años</title></programme>
+<programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="Canal5.uy@SD"><title lang="es">Sesiones Z</title></programme>
+<programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias debidas</title></programme>
+<programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="Canal5.uy@SD"><title lang="es">Agroinforme</title></programme>
+<programme start="20270102110000 +0000" stop="20270102133000 +0000" channel="Canal5.uy@SD"><title lang="es">El canal de la niñez</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="Canal5.uy@SD"><title lang="es">Aprendices</title></programme>
+<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="Canal5.uy@SD"><title lang="es">Y tú, tú qué vas a hacer?</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="Canal5.uy@SD"><title lang="es">Quién es quién rep.</title></programme>
+<programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="Canal5.uy@SD"><title lang="es">Agroinforme</title></programme>
+<programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Canal5.uy@SD"><title lang="es">Historias debidas</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Canal5.uy@SD"><title lang="es">Materia prima</title></programme>
+<programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="Canal5.uy@SD"><title lang="es">Patrimonio silencioso Uruguay</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Canal5.uy@SD"><title lang="es">Italiana TV Magazine 2026</title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="Canal5.uy@SD"><title lang="es">Dong</title></programme>
+<programme start="20270102193000 +0000" stop="20270102220000 +0000" channel="Canal5.uy@SD"><title lang="es">Dale que va!</title></programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Canal5.uy@SD"><title lang="es">Noticias 5 Edición Sábado</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="Canal5.uy@SD"><title lang="es">100 Años de Made in Italy</title></programme>
+<programme start="20270103000000 +0000" stop="20270103023000 +0000" channel="Canal5.uy@SD"><title lang="es">Fonoplatea Babel 5</title></programme>
+<programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="Canal5.uy@SD"><title lang="es">Sesiones Z</title></programme>
 <programme start="20260318023000 +0000" stop="20270318033000 +0000" channel="Canal8Rivera.uy@SD"><title lang="es">Rivera Noticias</title></programme>
 <programme start="20260318023000 +0000" stop="20270318033000 +0000" channel="Canal8Rivera.uy@SD"><title lang="es">Rivera Noticias</title></programme>
 <programme start="20260318023000 +0000" stop="20270318033000 +0000" channel="Canal8Rivera.uy@SD"><title lang="es">Rivera Noticias</title></programme>
-<programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias - DW Analiza</title></programme>
-<programme start="20261227033000 +0000" stop="20261227043000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227060000 +0000" stop="20261227063000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261227063000 +0000" stop="20261227080000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261227083000 +0000" stop="20261227090000 +0000" channel="DW.de@Espanol"><title lang="es">Más destacados de DW</title></programme>
-<programme start="20261227090000 +0000" stop="20261227093000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
-<programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte - El reportero</title></programme>
-<programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
-<programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza</title></programme>
-<programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
-<programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
-<programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="DW.de@Espanol"><title lang="es">Más destacados de DW</title></programme>
-<programme start="20261227163000 +0000" stop="20261227180000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
-<programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
-<programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza</title></programme>
-<programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261227213000 +0000" stop="20261227220000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
-<programme start="20261227220000 +0000" stop="20261227223000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
-<programme start="20261227230000 +0000" stop="20261227233000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
-<programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261228003000 +0000" stop="20261228010000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias - DW Analiza</title></programme>
-<programme start="20261228023000 +0000" stop="20261228025900 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias - El reportero</title></programme>
-<programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
-<programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
-<programme start="20261228060000 +0000" stop="20261228063000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261228063000 +0000" stop="20261228070000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
-<programme start="20261228070000 +0000" stop="20261228073000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
-<programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
-<programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
-<programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
-<programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
-<programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228123000 +0000" stop="20261228130000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
-<programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261228143000 +0000" stop="20261228150000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero - Todo deporte</title></programme>
-<programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
-<programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
-<programme start="20261228170000 +0000" stop="20261228173000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
-<programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte</title></programme>
-<programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
-<programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
-<programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229003000 +0000" stop="20261229013000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229023000 +0000" stop="20261229025900 +0000" channel="DW.de@Espanol"><title lang="es">Primer plano</title></programme>
-<programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
-<programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229063000 +0000" stop="20261229073000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261229073000 +0000" stop="20261229080000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="DW.de@Espanol"><title lang="es">Primer plano</title></programme>
-<programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
-<programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="DW.de@Espanol"><title lang="es">Primer plano</title></programme>
-<programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
-<programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
-<programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
-<programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
-<programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
-<programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
-<programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="DW.de@Espanol"><title lang="es">Primer plano</title></programme>
-<programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
-<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
-<programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
-<programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
-<programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
-<programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
-<programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
-<programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="DW.de@Espanol"><title lang="es">Primer plano</title></programme>
-<programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
-<programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza</title></programme>
-<programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
-<programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
-<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
-<programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
-<programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
-<programme start="20261230023000 +0000" stop="20261230025900 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
-<programme start="20261227020000 +0000" stop="20261227033000 +0000" channel="TVCiudad.uy@SD"><title lang="es">ENDGAME</title></programme>
-<programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="TVCiudad.uy@SD"><title lang="es">SESIONES PEGASO</title><sub-title lang="es">Zeballos</sub-title></programme>
-<programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="TVCiudad.uy@SD"><title lang="es">SESIONES PEGASO</title><sub-title lang="es">Papina de Palma</sub-title></programme>
-<programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="TVCiudad.uy@SD"><title lang="es">SESIONES PEGASO</title><sub-title lang="es">Milongas extremas</sub-title></programme>
-<programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MI CIUDAD EN BICICLETA</title><sub-title lang="es">Ep.3</sub-title></programme>
-<programme start="20261227113000 +0000" stop="20261227120000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MONUMENTOS</title><sub-title lang="es">Restauración</sub-title></programme>
-<programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
-<programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EN MOVIMIENTO</title></programme>
-<programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LA VUELTA AL PLATO - 2017</title><sub-title lang="es">País Vasco: Bacalao a la vizcaina</sub-title></programme>
-<programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EL FOGON</title><sub-title lang="es">Ep. 4</sub-title><desc lang="es">David Ruíz</desc></programme>
-<programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LA RAÍZ DOBLE</title><sub-title lang="es">Temp. 1 Ep. 4</sub-title></programme>
-<programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PROTECTORES DE VIDA</title><sub-title lang="es">Ep. 6 Diversificación de cultivos</sub-title></programme>
-<programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="TVCiudad.uy@SD"><title lang="es">UNA CANCHA LLAMADA MEDELLÍN</title><sub-title lang="es">Ep.5</sub-title></programme>
-<programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MATERIA PRIMA</title><sub-title lang="es">Ep.5</sub-title></programme>
-<programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 2</title></programme>
-<programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC SALUD</title></programme>
-<programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EL ARQUITECTO</title><sub-title lang="es">Ep. 24</sub-title></programme>
-<programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="TVCiudad.uy@SD"><title lang="es">AMAZONIA</title><sub-title lang="es">EP 2</sub-title></programme>
-<programme start="20261227220000 +0000" stop="20261227225000 +0000" channel="TVCiudad.uy@SD"><title lang="es">CAMINANDO LA HISTORIA</title><sub-title lang="es">Ep. 4</sub-title></programme>
-<programme start="20261227225000 +0000" stop="20261227230000 +0000" channel="TVCiudad.uy@SD"><title lang="es">METAHORÓSCOPO</title><sub-title lang="es">Ep. 21</sub-title></programme>
-<programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="TVCiudad.uy@SD"><title lang="es">APRENDICES</title><sub-title lang="es">Gladys Marquisio</sub-title></programme>
-<programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Prgm. 4</sub-title></programme>
-<programme start="20261228020000 +0000" stop="20261228030000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MEMORIA TROPICAL</title><sub-title lang="es">Ep. 10 Marhiel Barboza</sub-title></programme>
-<programme start="20261228100000 +0000" stop="20261228110000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
-<programme start="20261228110000 +0000" stop="20261228113000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 1</title></programme>
-<programme start="20261228120000 +0000" stop="20261228140000 +0000" channel="TVCiudad.uy@SD"><title lang="es">CIUDAD VIVA - VIVO</title></programme>
-<programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EN MOVIMIENTO</title></programme>
-<programme start="20261228170000 +0000" stop="20261228180000 +0000" channel="TVCiudad.uy@SD"><title lang="es">CAMINANDO LA HISTORIA</title><sub-title lang="es">Ep. 4</sub-title></programme>
-<programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
-<programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MVD NOTICIAS EDICIÓN CENTRAL - VIVO</title></programme>
-<programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LADO B</title><sub-title lang="es">Lucía Topolansky</sub-title></programme>
-<programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LA CAJA NEGRA</title><sub-title lang="es">Gustavo Poyet</sub-title></programme>
-<programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Prgm. 5</sub-title></programme>
-<programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Programa 5</sub-title></programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LA CAJA NEGRA (repetición)</title><sub-title lang="es">Gustavo Poyet</sub-title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
-<programme start="20261229110000 +0000" stop="20261229111500 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC EN ÓRBITA</title></programme>
-<programme start="20261229111500 +0000" stop="20261229113000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC CULTURA EN MOVIMIENTO</title></programme>
-<programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="TVCiudad.uy@SD"><title lang="es">CIUDAD VIVA - VIVO</title></programme>
-<programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EN MOVIMIENTO</title></programme>
-<programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Prgm. 5</sub-title></programme>
-<programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
-<programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LADO B</title><sub-title lang="es">Laura Canoura</sub-title></programme>
-<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC SALUD</title><sub-title lang="es">Marcha</sub-title></programme>
-<programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="TVCiudad.uy@SD"><title lang="es">APRENDICES</title><sub-title lang="es">Alvaro Galiana</sub-title></programme>
+<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
+<programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza</title></programme>
+<programme start="20261231073000 +0000" stop="20261231080000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
+<programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte</title></programme>
+<programme start="20261231103000 +0000" stop="20261231113000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
+<programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
+<programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
+<programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte</title></programme>
+<programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
+<programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
+<programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
+<programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
+<programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza</title></programme>
+<programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
+<programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
+<programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
+<programme start="20261231193000 +0000" stop="20261231210000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231210000 +0000" stop="20261231213000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20261231213000 +0000" stop="20261231220000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
+<programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20261231223000 +0000" stop="20261231233000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20261231233000 +0000" stop="20270101000000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
+<programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
+<programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
+<programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101023000 +0000" stop="20270101025900 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
+<programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
+<programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
+<programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
+<programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
+<programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
+<programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
+<programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
+<programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
+<programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
+<programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
+<programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
+<programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
+<programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
+<programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
+<programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
+<programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
+<programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
+<programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="DW.de@Espanol"><title lang="es">Fuerza Latina</title></programme>
+<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="DW.de@Espanol"><title lang="es">Hecho en Alemania</title></programme>
+<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
+<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
+<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
+<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
+<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
+<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270101223000 +0000" stop="20270102000000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte</title></programme>
+<programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
+<programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102023000 +0000" stop="20270102025900 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
+<programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
+<programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
+<programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
+<programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte</title></programme>
+<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102093000 +0000" stop="20270102110000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
+<programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="DW.de@Espanol"><title lang="es">En forma</title></programme>
+<programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
+<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="DW.de@Espanol"><title lang="es">Todo deporte - Más destacados de DW</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="DW.de@Espanol"><title lang="es">Economía</title></programme>
+<programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="DW.de@Espanol"><title lang="es">RPM</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
+<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="DW.de@Espanol"><title lang="es">Global Es</title></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="DW.de@Espanol"><title lang="es">Euromaxx</title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="DW.de@Espanol"><title lang="es">Visión futuro</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="DW.de@Espanol"><title lang="es">Eco Latinoamérica</title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="DW.de@Espanol"><title lang="es">Aquí estoy</title></programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="DW.de@Espanol"><title lang="es">El reportero</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="DW.de@Espanol"><title lang="es">Enfoque Europa</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="DW.de@Espanol"><title lang="es">Más destacados de DW - Todo deporte</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="DW.de@Espanol"><title lang="es">¿Cómo te afecta?</title></programme>
+<programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias</title></programme>
+<programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="DW.de@Espanol"><title lang="es">ZonaDocu</title></programme>
+<programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="DW.de@Espanol"><title lang="es">DW Analiza - El reportero</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="DW.de@Espanol"><title lang="es">Enlaces</title></programme>
+<programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="DW.de@Espanol"><title lang="es">DW noticias - Más destacados de DW</title></programme>
+<programme start="20270103023000 +0000" stop="20270103025900 +0000" channel="DW.de@Espanol"><title lang="es">¡Escápate!</title></programme>
+<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Prgm. 6</sub-title></programme>
+<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
+<programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC REPORTE CLIMÁTICO</title></programme>
+<programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 1</title></programme>
+<programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EN MOVIMIENTO</title></programme>
+<programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 2</title></programme>
+<programme start="20261231163000 +0000" stop="20261231170000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC SALUD</title></programme>
+<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Prgm. 6</sub-title></programme>
+<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
+<programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 1</title></programme>
+<programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC REPORTE CLIMÁTICO</title></programme>
+<programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LADO B</title><sub-title lang="es">Luis Parodi</sub-title></programme>
+<programme start="20270101000000 +0000" stop="20270101014500 +0000" channel="TVCiudad.uy@SD"><title lang="es">MIRA MONTEVIDEO ESPECIAL 31/12</title></programme>
+<programme start="20270101014500 +0000" stop="20270101031000 +0000" channel="TVCiudad.uy@SD"><title lang="es">ESPECIAL RUBEN RADA</title><sub-title lang="es">Mercociudades</sub-title></programme>
+<programme start="20270101014500 +0000" stop="20270101031000 +0000" channel="TVCiudad.uy@SD"><title lang="es">ESPECIAL RUBEN RADA</title><sub-title lang="es">Mercociudades</sub-title></programme>
+<programme start="20270101031000 +0000" stop="20270101060000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MIRA MONTEVIDEO ESPECIAL 31/12</title></programme>
+<programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
+<programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC SALUD</title></programme>
+<programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 1</title></programme>
+<programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EN MOVIMIENTO</title></programme>
+<programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC REPORTE CLIMÁTICO</title></programme>
+<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 2</title></programme>
+<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MALO PERO NUESTRO - 2002</title></programme>
+<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
+<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 1</title></programme>
+<programme start="20270101223000 +0000" stop="20270101225000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC REPORTE CLIMÁTICO</title></programme>
+<programme start="20270101225000 +0000" stop="20270101230000 +0000" channel="TVCiudad.uy@SD"><title lang="es">METAHORÓSCOPO</title><sub-title lang="es">Ep. 22</sub-title></programme>
+<programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LADO B</title><sub-title lang="es">Final de temporada</sub-title></programme>
+<programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="TVCiudad.uy@SD"><title lang="es">QUE NUNCA FALTE 2003</title><sub-title lang="es">Músicos en la medicina: Drexler, Pelufo.</sub-title></programme>
+<programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LOS 7 PECADOS CAPITALES</title><sub-title lang="es">Ep.8</sub-title></programme>
+<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="TVCiudad.uy@SD"><title lang="es">QUE NUNCA FALTE 2003</title><sub-title lang="es">Músicos en la medicina: Drexler, Pelufo.</sub-title></programme>
+<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="TVCiudad.uy@SD"><title lang="es">OTRA PARTE DE LA HISTORIA</title><sub-title lang="es">Ep.8</sub-title></programme>
+<programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PUEBLANDO</title><sub-title lang="es">Ep.2</sub-title></programme>
+<programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PASEO ANIMADO</title></programme>
+<programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="TVCiudad.uy@SD"><title lang="es">EN MOVIMIENTO</title></programme>
+<programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LA VUELTA AL PLATO - 2019</title><sub-title lang="es">Prgm. 26 Japón: tempura japonesa</sub-title></programme>
+<programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="TVCiudad.uy@SD"><title lang="es">A FONDA</title><sub-title lang="es">Ep.7</sub-title></programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="TVCiudad.uy@SD"><title lang="es">UNA APP EN MI CABEZA</title><sub-title lang="es">Ep.8</sub-title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="TVCiudad.uy@SD"><title lang="es">SONIDOS DEL REFUGIO</title><sub-title lang="es">Ep. 5</sub-title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MATERIA PRIMA</title><sub-title lang="es">Ep. 18</sub-title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="TVCiudad.uy@SD"><title lang="es">PARQUES NATURALES</title><sub-title lang="es">Ep. 10</sub-title></programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="TVCiudad.uy@SD"><title lang="es">CIUDADANOS INTELIGENTES</title><sub-title lang="es">Ep. 7</sub-title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC 1</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="TVCiudad.uy@SD"><title lang="es">NCC REPORTE CLIMÁTICO</title></programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="TVCiudad.uy@SD"><title lang="es">INFO CAPITAL ESPECIAL NAVIDAD</title></programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="TVCiudad.uy@SD"><title lang="es">LA CAJA NEGRA (repetición)</title><sub-title lang="es">Gustavo Poyet</sub-title></programme>
+<programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="TVCiudad.uy@SD"><title lang="es">TODO CARNAVAL ENSAYOS</title><sub-title lang="es">Ep. 5</sub-title></programme>
+<programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="TVCiudad.uy@SD"><title lang="es">MIRÁ MONTEVIDEO ESPECIAL MÚSICA</title><sub-title lang="es">Ep. 1</sub-title></programme>
 </tv>
