@@ -1,359 +1,336 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261228">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20270101">
 <channel id="76"><display-name>HOY 國際財經台</display-name></channel>
 <channel id="HOYTV.hk@SD"><display-name>HOY TV</display-name><icon src="https://i.imgur.com/NfVZPTT.png"/></channel>
 <channel id="78"><display-name>HOY 資訊台</display-name></channel>
-<programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
-<programme start="20261228010000 +0000" stop="20261228040000 +0000" channel="76"><title lang="zh">香港公開跳水錦標賽 2026</title></programme>
-<programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="76"><title lang="zh">第46屆黃金海岸馬拉松精華</title></programme>
-<programme start="20261228043000 +0000" stop="20261228043500 +0000" channel="76"><title lang="zh">香港設計中心 呈獻：DFA設計獎2026</title></programme>
-<programme start="20261228043500 +0000" stop="20261228050000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
-<programme start="20261228050000 +0000" stop="20261228055500 +0000" channel="76"><title lang="zh">2026 FIM 世界越野摩托錦標賽</title></programme>
-<programme start="20261228055500 +0000" stop="20261228080000 +0000" channel="76"><title lang="zh">澳洲女子職業足球聯賽-西悉尼流浪者 對 坎培拉聯[直播]</title></programme>
-<programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
-<programme start="20261228083000 +0000" stop="20261228103000 +0000" channel="76"><title lang="zh">女子欖球國際賽 2026-中國香港 對 湯加</title></programme>
-<programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="76"><title lang="zh">第46屆黃金海岸馬拉松精華</title></programme>
-<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228120000 +0000" stop="20261228121500 +0000" channel="76"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261228121500 +0000" stop="20261228150000 +0000" channel="76"><title lang="zh">運動大看台 : 阿根廷甲組足球聯賽次階段附加賽決賽-羅沙里奧中央 對 河床</title></programme>
-<programme start="20261228150000 +0000" stop="20261228151500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228151500 +0000" stop="20261228160000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228170000 +0000" stop="20261228173000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228190000 +0000" stop="20261228200000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228210000 +0000" stop="20261228220000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="76"><title lang="zh">亞洲勒芒系列賽</title></programme>
-<programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
-<programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
-<programme start="20261229010000 +0000" stop="20261229034500 +0000" channel="76"><title lang="zh">香港公開跳水錦標賽 2026</title></programme>
-<programme start="20261229034500 +0000" stop="20261229040000 +0000" channel="76"><title lang="zh">FIBA 女籃定格 - 費比芝(德國)</title></programme>
-<programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="76"><title lang="zh">第46屆黃金海岸馬拉松精華</title></programme>
-<programme start="20261229043000 +0000" stop="20261229043500 +0000" channel="76"><title lang="zh">香港設計中心 呈獻：DFA設計獎2026</title></programme>
-<programme start="20261229043500 +0000" stop="20261229050000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
-<programme start="20261229050000 +0000" stop="20261229070000 +0000" channel="76"><title lang="zh">澳洲女子職業足球聯賽-FC悉尼 對 中岸水手</title></programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="76"><title lang="zh">亞洲利曼盃</title></programme>
-<programme start="20261229080000 +0000" stop="20261229094500 +0000" channel="76"><title lang="zh">世界欖球國家盃-美國 對 中國香港</title></programme>
-<programme start="20261229094500 +0000" stop="20261229100000 +0000" channel="76"><title lang="zh">FIBA 女籃定格 - 辛達拉仙妮(意大利)</title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229120000 +0000" stop="20261229121500 +0000" channel="76"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261229121500 +0000" stop="20261229125000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229125000 +0000" stop="20261229150000 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽- FC沙迦 對 阿爾納沙[直播]</title></programme>
-<programme start="20261229150000 +0000" stop="20261229151500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229151500 +0000" stop="20261229154000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229154000 +0000" stop="20261229174500 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽-艾阿恩 對 阿吉曼會[直播]</title></programme>
-<programme start="20261229174500 +0000" stop="20261229180000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="76"><title lang="zh">亞洲勒芒系列賽</title></programme>
-<programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
-<programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
-<programme start="20261230010000 +0000" stop="20261230024500 +0000" channel="76"><title lang="zh">香港公開跳水錦標賽 2026</title></programme>
-<programme start="20261230024500 +0000" stop="20261230030000 +0000" channel="76"><title lang="zh">Sports Life</title></programme>
-<programme start="20261230030000 +0000" stop="20261230050000 +0000" channel="76"><title lang="zh">東亞超級籃球聯賽-琉球黃金帝王 對 阿布拉編織者</title></programme>
-<programme start="20261230050000 +0000" stop="20261230051500 +0000" channel="76"><title lang="zh">Sports Life</title></programme>
-<programme start="20261230051500 +0000" stop="20261230054500 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
-<programme start="20261230054500 +0000" stop="20261230075000 +0000" channel="76"><title lang="zh">澳洲女子職業足球聯賽-布里斯班獅吼 對 珀斯光輝[直播]</title></programme>
-<programme start="20261230075000 +0000" stop="20261230080000 +0000" channel="76"><title lang="zh">FIBA 女籃定格 - 辛達拉仙妮(意大利)</title></programme>
-<programme start="20261230080000 +0000" stop="20261230094500 +0000" channel="76"><title lang="zh">世界欖球國家盃-加拿大 對 中國香港</title></programme>
-<programme start="20261230094500 +0000" stop="20261230100000 +0000" channel="76"><title lang="zh">FIBA 女籃定格 - 張子宇(中國)</title></programme>
-<programme start="20261230100000 +0000" stop="20261230105500 +0000" channel="76"><title lang="zh">亞洲利曼盃</title></programme>
-<programme start="20261230105500 +0000" stop="20261230125500 +0000" channel="76"><title lang="zh">泰國甲組足球聯賽-武里南聯 對 巴吞聯[直播]</title></programme>
-<programme start="20261230125500 +0000" stop="20261230134000 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽-杜拜艾阿里 對 卡爾巴FC[直播]</title></programme>
-<programme start="20261230134000 +0000" stop="20261230135500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230135500 +0000" stop="20261230150000 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽-杜拜艾阿里 對 卡爾巴FC[直播]</title></programme>
-<programme start="20261230150000 +0000" stop="20261230151500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230151500 +0000" stop="20261230154000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261230154000 +0000" stop="20261230174500 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽- 艾查捷拉 對 賓尼耶斯[直播]</title></programme>
-<programme start="20261230174500 +0000" stop="20261230180000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
-<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="76"><title lang="zh">2026 FIM 世界越野摩托錦標賽</title></programme>
-<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
-<programme start="20261228000000 +0000" stop="20261228002500 +0000" channel="78"><title lang="zh">Cable 早晨[直播]</title></programme>
-<programme start="20261228002500 +0000" stop="20261228003000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228003000 +0000" stop="20261228005500 +0000" channel="78"><title lang="zh">Cable 早晨</title></programme>
-<programme start="20261228005500 +0000" stop="20261228010000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228010000 +0000" stop="20261228015500 +0000" channel="78"><title lang="zh">股市直播室[直播]</title></programme>
-<programme start="20261228015500 +0000" stop="20261228020000 +0000" channel="78"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
-<programme start="20261228020000 +0000" stop="20261228032000 +0000" channel="78"><title lang="zh">時事HOY角度[直播]</title><desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc></programme>
-<programme start="20261228032000 +0000" stop="20261228033000 +0000" channel="78"><title lang="zh">周大福人壽特約 : 世代．解碼</title></programme>
-<programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 講樓 ‧港巿</title></programme>
-<programme start="20261228040000 +0000" stop="20261228042500 +0000" channel="78"><title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261228042500 +0000" stop="20261228043000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="78"><title lang="zh">家國天下</title></programme>
-<programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="78"><title lang="zh">五平方Squarefoot優質樓盤專區特約 : 樓盤傳真</title></programme>
-<programme start="20261228060000 +0000" stop="20261228072500 +0000" channel="78"><title lang="zh">財經HOY視野[直播]</title><desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc></programme>
-<programme start="20261228072500 +0000" stop="20261228073000 +0000" channel="78"><title lang="zh">周大福人壽特約 : 世代．解碼</title></programme>
-<programme start="20261228073000 +0000" stop="20261228080000 +0000" channel="78"><title lang="zh">財經HOY視野[直播]</title><desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc></programme>
-<programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="78"><title lang="zh">股市直播室[直播]</title></programme>
-<programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="78"><title lang="zh">股市直播室</title></programme>
-<programme start="20261228100000 +0000" stop="20261228105500 +0000" channel="78"><title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261228105500 +0000" stop="20261228110000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228110000 +0000" stop="20261228112000 +0000" channel="78"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261228112000 +0000" stop="20261228113000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 每日樓市[直播]</title></programme>
-<programme start="20261228113000 +0000" stop="20261228115000 +0000" channel="78"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261228115000 +0000" stop="20261228120000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 每日樓市</title></programme>
-<programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261228123000 +0000" stop="20261228130000 +0000" channel="78"><title lang="zh">手語新聞報道[直播]</title></programme>
-<programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="78"><title lang="zh">九點1小時新聞[直播]</title></programme>
-<programme start="20261228140000 +0000" stop="20261228142500 +0000" channel="78"><title lang="zh">國際最前線[直播]</title></programme>
-<programme start="20261228142500 +0000" stop="20261228143000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228143000 +0000" stop="20261228145500 +0000" channel="78"><title lang="zh">國際最前線</title></programme>
-<programme start="20261228145500 +0000" stop="20261228150000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228163000 +0000" stop="20261228170000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228170000 +0000" stop="20261228173000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228180000 +0000" stop="20261228183000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228190000 +0000" stop="20261228193000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228200000 +0000" stop="20261228203000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228210000 +0000" stop="20261228213000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="78"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="78"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261229000000 +0000" stop="20261229002500 +0000" channel="78"><title lang="zh">Cable 早晨[直播]</title></programme>
-<programme start="20261229002500 +0000" stop="20261229003000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229003000 +0000" stop="20261229005500 +0000" channel="78"><title lang="zh">Cable 早晨</title></programme>
-<programme start="20261229005500 +0000" stop="20261229010000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="78"><title lang="zh">股市直播室[直播]</title></programme>
-<programme start="20261229020000 +0000" stop="20261229024000 +0000" channel="78"><title lang="zh">時事HOY角度[直播]</title><desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc></programme>
-<programme start="20261229024000 +0000" stop="20261229024500 +0000" channel="78"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
-<programme start="20261229024500 +0000" stop="20261229032500 +0000" channel="78"><title lang="zh">時事HOY角度[直播]</title><desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc></programme>
-<programme start="20261229032500 +0000" stop="20261229033000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="78"><title lang="zh">財智．商傳</title><desc lang="zh">每星期均請來財金專家、著名評論員或商界領袖，分享對金融市場的獨特見解，以及他們的營商之道。在半小時的節目內，主持亦會與嘉賓深入淺出地，探討最新金融議題及投資理論。</desc></programme>
-<programme start="20261229040000 +0000" stop="20261229042500 +0000" channel="78"><title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261229042500 +0000" stop="20261229043000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 講樓 ‧港巿</title></programme>
-<programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261229060000 +0000" stop="20261229072500 +0000" channel="78"><title lang="zh">財經HOY視野[直播]</title><desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc></programme>
-<programme start="20261229072500 +0000" stop="20261229073000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229073000 +0000" stop="20261229080000 +0000" channel="78"><title lang="zh">財經HOY視野[直播]</title><desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc></programme>
-<programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="78"><title lang="zh">股市直播室[直播]</title></programme>
-<programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="78"><title lang="zh">股市直播室</title></programme>
-<programme start="20261229100000 +0000" stop="20261229105500 +0000" channel="78"><title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261229105500 +0000" stop="20261229110000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229110000 +0000" stop="20261229112000 +0000" channel="78"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261229112000 +0000" stop="20261229113000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 每日樓市[直播]</title></programme>
-<programme start="20261229113000 +0000" stop="20261229115000 +0000" channel="78"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261229115000 +0000" stop="20261229120000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 每日樓市</title></programme>
-<programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="78"><title lang="zh">手語新聞報道[直播]</title></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="78"><title lang="zh">九點1小時新聞[直播]</title></programme>
-<programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="78"><title lang="zh">國際最前線[直播]</title></programme>
-<programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="78"><title lang="zh">國際最前線</title></programme>
-<programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229180000 +0000" stop="20261229183000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229183000 +0000" stop="20261229190000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229203000 +0000" stop="20261229210000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="78"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="78"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261230000000 +0000" stop="20261230002500 +0000" channel="78"><title lang="zh">Cable 早晨[直播]</title></programme>
-<programme start="20261230002500 +0000" stop="20261230003000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230003000 +0000" stop="20261230005500 +0000" channel="78"><title lang="zh">Cable 早晨</title></programme>
-<programme start="20261230005500 +0000" stop="20261230010000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="78"><title lang="zh">股市直播室[直播]</title></programme>
-<programme start="20261230020000 +0000" stop="20261230032000 +0000" channel="78"><title lang="zh">時事HOY角度[直播]</title><desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc></programme>
-<programme start="20261230032000 +0000" stop="20261230033000 +0000" channel="78"><title lang="zh">周大福人壽特約 : 世代．解碼</title></programme>
-<programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="78"><title lang="zh">智‧創未來</title></programme>
-<programme start="20261230040000 +0000" stop="20261230042500 +0000" channel="78"><title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261230042500 +0000" stop="20261230043000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="78"><title lang="zh">家國天下</title></programme>
-<programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261230060000 +0000" stop="20261230072500 +0000" channel="78"><title lang="zh">財經HOY視野[直播]</title><desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc></programme>
-<programme start="20261230072500 +0000" stop="20261230073000 +0000" channel="78"><title lang="zh">周大福人壽特約 : 世代．解碼</title></programme>
-<programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="78"><title lang="zh">財經HOY視野[直播]</title><desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc></programme>
-<programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="78"><title lang="zh">股市直播室[直播]</title></programme>
-<programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="78"><title lang="zh">股市直播室</title></programme>
-<programme start="20261230100000 +0000" stop="20261230105500 +0000" channel="78"><title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261230105500 +0000" stop="20261230110000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230110000 +0000" stop="20261230112000 +0000" channel="78"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261230112000 +0000" stop="20261230113000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 每日樓市[直播]</title></programme>
-<programme start="20261230113000 +0000" stop="20261230115000 +0000" channel="78"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261230115000 +0000" stop="20261230120000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 每日樓市</title></programme>
-<programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="78"><title lang="zh">手語新聞報道[直播]</title></programme>
-<programme start="20261230130000 +0000" stop="20261230135500 +0000" channel="78"><title lang="zh">九點1小時新聞[直播]</title></programme>
-<programme start="20261230135500 +0000" stop="20261230140000 +0000" channel="78"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
-<programme start="20261230140000 +0000" stop="20261230142500 +0000" channel="78"><title lang="zh">國際最前線[直播]</title></programme>
-<programme start="20261230142500 +0000" stop="20261230143000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230143000 +0000" stop="20261230145500 +0000" channel="78"><title lang="zh">國際最前線</title></programme>
-<programme start="20261230145500 +0000" stop="20261230150000 +0000" channel="78"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
-<programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
-<programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
-<programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="78"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="78"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261228000000 +0000" stop="20261228002500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨[直播]</title></programme>
-<programme start="20261228002500 +0000" stop="20261228003000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228003000 +0000" stop="20261228005500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨</title></programme>
-<programme start="20261228005500 +0000" stop="20261228010000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="HOYTV.hk@SD"><title lang="zh">龍豐集團呈獻 : 臥底旅行團 6.0</title><desc lang="zh">臥底濟州快閃4天團最後兩日，自費晚餐臥底一定搵好嘢食，點解最後全隊人會踎係酒店房食杯麵，究竟發生咗咩事？連串購物點妹姐最終都失守，仲有乜嘢可以打動妹姐荷包呢？名師打造嘅玻璃屋、濟州最靚彩虹海岸風景、風之山坡薰衣草園，妹姐打卡打到手軟。最後一晚入住5星</desc></programme>
-<programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
-<programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="HOYTV.hk@SD"><title lang="zh">犯罪者們[PG]</title><desc lang="zh">根據政府統計處的數據，2024年，全港就有946名10至15歲的少年因干犯刑事罪行被捕！到了2025年，這個數字更升至1,038人！今集，我們深入剖析兩宗轟動的童黨殺人案，分別是2004年藍田虐殺少女案，以及2007年觀塘玉蓮臺毆殺少年案。這兩宗案件</desc></programme>
-<programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第12集</sub-title></programme>
-<programme start="20261228040000 +0000" stop="20261228042500 +0000" channel="HOYTV.hk@SD"><title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261228042500 +0000" stop="20261228043000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228043000 +0000" stop="20261228050000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 臨海峯答問大會</title></programme>
-<programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="HOYTV.hk@SD"><title lang="zh">2026 娛樂點算</title></programme>
-<programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">聖誕節想感受頂級滋味？今集名廚張錦祥與Jacky先帶大家走進米芝蓮星級食府萬豪金殿，試食總廚鄧家濠的匠心粵菜，包括崑崙鮑甫、綠柳垂絲、老菜脯燒鵝及薑蔥汁煎蟹鉗，偷師傳統與現代融合的秘訣！二人隨即回廠迎接時尚女神周汶錡Kathy，親手呈獻香氣四溢的「檸</desc></programme>
-<programme start="20261228060000 +0000" stop="20261228062500 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">腰酸背痛、腳底又熱又刺痛，香港人往往會去做推拿、甚至做物理治療。可是徵狀依然沒有消失，原來有一種病「骶骨囊腫」，病徵很相似，容易被誤診為椎間盤突出。嚴重骶骨囊腫甚至會影響到排尿、甚至令到病人失禁！手術係是否惟一治療手段？物理治療在治療上扮演甚麼角色？</desc></programme>
-<programme start="20261228062500 +0000" stop="20261228063000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
-<programme start="20261228063000 +0000" stop="20261228080000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
-<programme start="20261228080000 +0000" stop="20261228083000 +0000" channel="HOYTV.hk@SD"><title lang="zh">恐龍大牧場</title></programme>
-<programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神勇小白鼠</title></programme>
-<programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="HOYTV.hk@SD"><title lang="zh">友夫日記</title></programme>
-<programme start="20261228093000 +0000" stop="20261228100000 +0000" channel="HOYTV.hk@SD"><title lang="zh">小怪獸阿蒙</title></programme>
-<programme start="20261228100000 +0000" stop="20261228105500 +0000" channel="HOYTV.hk@SD"><title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261228105500 +0000" stop="20261228110000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261228110000 +0000" stop="20261228112000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261228112000 +0000" stop="20261228113000 +0000" channel="HOYTV.hk@SD"><title lang="zh">28Hse 搵樓App 特約 : 每日樓市[直播]</title></programme>
-<programme start="20261228113000 +0000" stop="20261228120000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 臨海峯答問大會</title></programme>
-<programme start="20261228120000 +0000" stop="20261228123000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第37集</sub-title><desc lang="zh">抱病的邱副在當值時偷偷賭馬，豈料贏馬後怪事隨即發生。 一名神秘女子突然在保安室神出鬼沒，嚇得邱副以為撞鬼，就連只信AI、不信鬼神的李寶安亦嚇破膽，二人唯有急向長江大師求救。 這名神秘女子究竟是何方神聖？為何屢在保安室流連？她與二人有何淵源，又到底是人</desc></programme>
-<programme start="20261228123000 +0000" stop="20261228130000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
-<programme start="20261228130000 +0000" stop="20261228133000 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">本集由星級名廚張錦祥及Jacky師傅領軍，來到中環「紅棉」細味名廚邵德龍的匠心佳餚，從脆皮嫩滑的「紅棉蔥油雞」到刀工精湛的「松茸浮萍菊花」，感受頂級食材的純粹本味！試食過後，兩位大廚隨即回廠大顯身手，分別示範香氣四溢的「紅酒栗子炆雞」及入味嫩滑的「養</desc></programme>
-<programme start="20261228133000 +0000" stop="20261228140000 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">一般人覺得「有頭皮屑」就等於「頭皮不乾淨」或「沒洗頭」。從皮膚科醫生的角度來看，常見的頭皮屑成因卻有很多。嚴重的頭皮問題，可能源自免疫系統問題，常見的有銀屑病。當銀屑病發生在頭皮上時，它的皮屑跟一般的頭皮屑原來有肉眼可見的分別。現時嚴重頭皮銀屑病，有</desc></programme>
-<programme start="20261228140000 +0000" stop="20261228143000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
-<programme start="20261228143000 +0000" stop="20261228153000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第13集</sub-title></programme>
-<programme start="20261228153000 +0000" stop="20261228154500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
-<programme start="20261228154500 +0000" stop="20261228164500 +0000" channel="HOYTV.hk@SD"><title lang="zh">晚安晚安</title></programme>
-<programme start="20261228164500 +0000" stop="20261228181500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
-<programme start="20261228181500 +0000" stop="20261228184500 +0000" channel="HOYTV.hk@SD"><title lang="zh">發酵魔法</title></programme>
-<programme start="20261228184500 +0000" stop="20261228190000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
-<programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="HOYTV.hk@SD"><title lang="zh">魚樂無限</title></programme>
-<programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="HOYTV.hk@SD"><title lang="zh">長相思 第一季[PG]</title><sub-title lang="zh">第25集</sub-title></programme>
-<programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
-<programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261229000000 +0000" stop="20261229002500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨[直播]</title></programme>
-<programme start="20261229002500 +0000" stop="20261229003000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229003000 +0000" stop="20261229005500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨</title></programme>
-<programme start="20261229005500 +0000" stop="20261229010000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229010000 +0000" stop="20261229013000 +0000" channel="HOYTV.hk@SD"><title lang="zh">酒勻全亞洲[PG]</title><desc lang="zh">世一酒吧就在香港	酒勻羅馬及古巴風情鄺芷凡Omi同男神馬志威首度合作，帶領觀眾走勻港澳人氣酒吧，享受各式各樣雞尾酒，認識調酒師們的故事。首次見面二人相約在別具羅馬風情的「世一酒吧」，馬生笑言自己乃「兼職演員」，在節目內盡展演技，莫非這就是「奧斯卡級數</desc></programme>
-<programme start="20261229013000 +0000" stop="20261229020000 +0000" channel="HOYTV.hk@SD"><title lang="zh">西卡防水，放心！特約 : 安居樂業</title><desc lang="zh">今集走訪紅磡一個單幢式一人住宅單位，設計總監Pong在有限空間中打造一應俱全的生活角落，房間的閣樓組合更為戶主向上爭取空間，提升儲物容量。年尾將至，主持趁機向維修達人Simon請教家居維修與DIY技巧，從解決接駁位漏水，到用電鑽自己裝層板，一次學齊實</desc></programme>
-<programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
-<programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第13集</sub-title></programme>
-<programme start="20261229040000 +0000" stop="20261229042500 +0000" channel="HOYTV.hk@SD"><title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261229042500 +0000" stop="20261229043000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第37集</sub-title><desc lang="zh">抱病的邱副在當值時偷偷賭馬，豈料贏馬後怪事隨即發生。 一名神秘女子突然在保安室神出鬼沒，嚇得邱副以為撞鬼，就連只信AI、不信鬼神的李寶安亦嚇破膽，二人唯有急向長江大師求救。 這名神秘女子究竟是何方神聖？為何屢在保安室流連？她與二人有何淵源，又到底是人</desc></programme>
-<programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
-<programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">本集由星級名廚張錦祥及Jacky師傅領軍，來到中環「紅棉」細味名廚邵德龍的匠心佳餚，從脆皮嫩滑的「紅棉蔥油雞」到刀工精湛的「松茸浮萍菊花」，感受頂級食材的純粹本味！試食過後，兩位大廚隨即回廠大顯身手，分別示範香氣四溢的「紅酒栗子炆雞」及入味嫩滑的「養</desc></programme>
-<programme start="20261229060000 +0000" stop="20261229062500 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">一般人覺得「有頭皮屑」就等於「頭皮不乾淨」或「沒洗頭」。從皮膚科醫生的角度來看，常見的頭皮屑成因卻有很多。嚴重的頭皮問題，可能源自免疫系統問題，常見的有銀屑病。當銀屑病發生在頭皮上時，它的皮屑跟一般的頭皮屑原來有肉眼可見的分別。現時嚴重頭皮銀屑病，有</desc></programme>
-<programme start="20261229062500 +0000" stop="20261229063000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
-<programme start="20261229063000 +0000" stop="20261229080000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
-<programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="HOYTV.hk@SD"><title lang="zh">恐龍大牧場</title></programme>
-<programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神勇小白鼠</title></programme>
-<programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="HOYTV.hk@SD"><title lang="zh">友夫日記</title></programme>
-<programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="HOYTV.hk@SD"><title lang="zh">小怪獸阿蒙</title></programme>
-<programme start="20261229100000 +0000" stop="20261229105500 +0000" channel="HOYTV.hk@SD"><title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261229105500 +0000" stop="20261229110000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261229110000 +0000" stop="20261229112000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261229112000 +0000" stop="20261229113000 +0000" channel="HOYTV.hk@SD"><title lang="zh">28Hse 搵樓App 特約 : 每日樓市[直播]</title></programme>
-<programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第37集</sub-title><desc lang="zh">抱病的邱副在當值時偷偷賭馬，豈料贏馬後怪事隨即發生。 一名神秘女子突然在保安室神出鬼沒，嚇得邱副以為撞鬼，就連只信AI、不信鬼神的李寶安亦嚇破膽，二人唯有急向長江大師求救。 這名神秘女子究竟是何方神聖？為何屢在保安室流連？她與二人有何淵源，又到底是人</desc></programme>
-<programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第38集</sub-title><desc lang="zh">兩個對外星文明極度痴迷的UFO狂熱者 Danny與 Summer，某夜意外目擊不明飛行物體降落在「臨海峰」。為追尋真相，兩人冒險潛入調查，卻發現目標人物竟藏在看似平凡的保安室內！究竟誰才是潛伏在保安室的「蜥蜴人」？面對未知的外星威脅，他們又可否將蜥蜴</desc></programme>
-<programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
-<programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">平平無奇的豆腐竟然可以千變萬化？今集由名廚張錦祥與Jacky師傅帶路，來到北角拜訪年逾七十仍熱愛下廚的「阿一高徒」李文基師傅，細味「鴛鴦香酥骨」與「自家煮豆腐」背後的匠心故事！試食過後，兩位名廚立即返回錄影廠大顯身手，分別示範嫩滑香辣的「豆腐燒椒滑雞</desc></programme>
-<programme start="20261229133000 +0000" stop="20261229135200 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">經歷創傷之後，時間會治癒創傷？不幸演變成創傷後遺症，反而會令情緒系統徹底崩潰！如果及早發現病情呢？經歷同一件事，為何有些人會留下心理創傷，有些人卻可以很快平復？是否跟個人性格、心理承受能力，甚至成長背景有關？創傷後遺症又有沒有所謂潛伏期呢？</desc></programme>
-<programme start="20261229135200 +0000" stop="20261229140000 +0000" channel="HOYTV.hk@SD"><title lang="zh">周大福人壽呈獻 : 健康每一步</title></programme>
-<programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
-<programme start="20261229143000 +0000" stop="20261229153000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第14集</sub-title></programme>
-<programme start="20261229153000 +0000" stop="20261229154500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
-<programme start="20261229154500 +0000" stop="20261229164500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Better Together</title></programme>
-<programme start="20261229164500 +0000" stop="20261229181500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
-<programme start="20261229181500 +0000" stop="20261229184500 +0000" channel="HOYTV.hk@SD"><title lang="zh">酒勻全亞洲[PG]</title><desc lang="zh">世一酒吧就在香港	酒勻羅馬及古巴風情鄺芷凡Omi同男神馬志威首度合作，帶領觀眾走勻港澳人氣酒吧，享受各式各樣雞尾酒，認識調酒師們的故事。首次見面二人相約在別具羅馬風情的「世一酒吧」，馬生笑言自己乃「兼職演員」，在節目內盡展演技，莫非這就是「奧斯卡級數</desc></programme>
-<programme start="20261229184500 +0000" stop="20261229190000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
-<programme start="20261229190000 +0000" stop="20261229220000 +0000" channel="HOYTV.hk@SD"><title lang="zh">魚樂無限</title></programme>
-<programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="HOYTV.hk@SD"><title lang="zh">長相思 第一季[PG]</title><sub-title lang="zh">第26集</sub-title></programme>
-<programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
-<programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261230000000 +0000" stop="20261230002500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨[直播]</title></programme>
-<programme start="20261230002500 +0000" stop="20261230003000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230003000 +0000" stop="20261230005500 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨</title></programme>
-<programme start="20261230005500 +0000" stop="20261230010000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="HOYTV.hk@SD"><title lang="zh">酒勻全亞洲[PG]</title><desc lang="zh">香港分子雞尾酒傳奇	眼球味蕾雙重衝擊Omi同馬志威拜訪香港調酒界傳奇人物Antonio，探索分子雞尾酒的驚人魅力，熱賣十餘年的「伯爵茶魚子醬雞尾酒」實力依然，新推出的「屯門」和「黃大仙」視覺效果驚人，連威哥都飲到有少少醉。Antonio帶二人認識調酒</desc></programme>
-<programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="HOYTV.hk@SD"><title lang="zh">非一般婚禮</title></programme>
-<programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
-<programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第14集</sub-title></programme>
-<programme start="20261230040000 +0000" stop="20261230042500 +0000" channel="HOYTV.hk@SD"><title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261230042500 +0000" stop="20261230043000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第38集</sub-title><desc lang="zh">兩個對外星文明極度痴迷的UFO狂熱者 Danny與 Summer，某夜意外目擊不明飛行物體降落在「臨海峰」。為追尋真相，兩人冒險潛入調查，卻發現目標人物竟藏在看似平凡的保安室內！究竟誰才是潛伏在保安室的「蜥蜴人」？面對未知的外星威脅，他們又可否將蜥蜴</desc></programme>
-<programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
-<programme start="20261230053000 +0000" stop="20261230055500 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">平平無奇的豆腐竟然可以千變萬化？今集由名廚張錦祥與Jacky師傅帶路，來到北角拜訪年逾七十仍熱愛下廚的「阿一高徒」李文基師傅，細味「鴛鴦香酥骨」與「自家煮豆腐」背後的匠心故事！試食過後，兩位名廚立即返回錄影廠大顯身手，分別示範嫩滑香辣的「豆腐燒椒滑雞</desc></programme>
-<programme start="20261230055500 +0000" stop="20261230060000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
-<programme start="20261230060000 +0000" stop="20261230062200 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">經歷創傷之後，時間會治癒創傷？不幸演變成創傷後遺症，反而會令情緒系統徹底崩潰！如果及早發現病情呢？經歷同一件事，為何有些人會留下心理創傷，有些人卻可以很快平復？是否跟個人性格、心理承受能力，甚至成長背景有關？創傷後遺症又有沒有所謂潛伏期呢？</desc></programme>
-<programme start="20261230062200 +0000" stop="20261230063000 +0000" channel="HOYTV.hk@SD"><title lang="zh">周大福人壽呈獻 : 健康每一步</title></programme>
-<programme start="20261230063000 +0000" stop="20261230080000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
-<programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="HOYTV.hk@SD"><title lang="zh">恐龍大牧場</title></programme>
-<programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神勇小白鼠</title></programme>
-<programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="HOYTV.hk@SD"><title lang="zh">友夫日記</title></programme>
-<programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="HOYTV.hk@SD"><title lang="zh">小怪獸阿蒙</title></programme>
-<programme start="20261230100000 +0000" stop="20261230105500 +0000" channel="HOYTV.hk@SD"><title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title></programme>
-<programme start="20261230105500 +0000" stop="20261230110000 +0000" channel="HOYTV.hk@SD"><title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title></programme>
-<programme start="20261230110000 +0000" stop="20261230112000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺[直播]</title></programme>
-<programme start="20261230112000 +0000" stop="20261230113000 +0000" channel="HOYTV.hk@SD"><title lang="zh">28Hse 搵樓App 特約 : 每日樓市[直播]</title></programme>
-<programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第38集</sub-title><desc lang="zh">兩個對外星文明極度痴迷的UFO狂熱者 Danny與 Summer，某夜意外目擊不明飛行物體降落在「臨海峰」。為追尋真相，兩人冒險潛入調查，卻發現目標人物竟藏在看似平凡的保安室內！究竟誰才是潛伏在保安室的「蜥蜴人」？面對未知的外星威脅，他們又可否將蜥蜴</desc></programme>
-<programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第39集</sub-title><desc lang="zh">方小龍在會所偶遇唱歌的靜言，二人一拍即合，更約定再次合唱，令他首次嚐到心動滋味！為了在女神面前一展歌喉，他先後拜麥峰和占士邦邦為師：一個講求情感投入，一個主張舞台魅力。兩大師傅各有各教，方小龍更偷偷兩邊拜師，結果訓練變成災難！今次他能否唱出真心，成功</desc></programme>
-<programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
-<programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">本集張錦祥與Jacky師傅直擊荔枝角「大公館」，展開頂尖廚藝交流！挑戰行政總廚陳偉庭的創意中菜，試食顛覆味蕾的「脆皮花膠扒拌發酵有機番茄醬」與「野香煎焗白鱔」！偷師歸來，兩位名廚立即回廠獻技，張錦祥以西式手法炮製「煎脆鱔伴香蔥薯茸」，Jacky師傅則</desc></programme>
-<programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">通常發生喺腋下，會令人誤以為是臭狐的一種皮膚病，名為「化膿性汗腺炎」。發病的部位常見於腋下，大腿內側等等「不見天」的部位。這種病原來跟肥胖很有關係，而且會反覆發作，令人非常困擾。化膿性汗腺炎的症狀，有時甚不起眼，看來只是普通暗瘡，後來卻會紅腫流膿。患</desc></programme>
-<programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
-<programme start="20261230143000 +0000" stop="20261230153000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第15集</sub-title></programme>
-<programme start="20261230153000 +0000" stop="20261230154500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
-<programme start="20261230154500 +0000" stop="20261230161500 +0000" channel="HOYTV.hk@SD"><title lang="zh">拾回感動</title><desc lang="zh">鄭嬋琦(Grace)深信藝術不止於展覽館中給欣賞，多年來在醫院繪畫多幅大型壁畫，見證生命由黑白化為彩色，原來她本人也曾經歷換腎手術，最終成為與病友感同身受的正能量。主持人劉玉翠與精神健康復元人士合作繪畫，體會藝術帶來的安慰力量。</desc></programme>
-<programme start="20261230161500 +0000" stop="20261230174500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
-<programme start="20261230174500 +0000" stop="20261230181500 +0000" channel="HOYTV.hk@SD"><title lang="zh">酒勻全亞洲[PG]</title><desc lang="zh">香港分子雞尾酒傳奇	眼球味蕾雙重衝擊Omi同馬志威拜訪香港調酒界傳奇人物Antonio，探索分子雞尾酒的驚人魅力，熱賣十餘年的「伯爵茶魚子醬雞尾酒」實力依然，新推出的「屯門」和「黃大仙」視覺效果驚人，連威哥都飲到有少少醉。Antonio帶二人認識調酒</desc></programme>
-<programme start="20261230181500 +0000" stop="20261230184500 +0000" channel="HOYTV.hk@SD"><title lang="zh">女神同行</title><desc lang="zh">沒有什麼比晨間瑜伽更能開始慢城生活的第二天，但今天的行程是到鳳林旁邊的壽豐去玩。有別於第一天，這天完全不是悠閒路線，先是去樹層走吊橋冒險，苡萱笑說康師傅慢到像是隻樹瀨。接著三人去體驗輕航機，有教練在旁邊，即使是懼高的John和康師傅跟著教練飛行在高空</desc></programme>
-<programme start="20261230184500 +0000" stop="20261230190000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
-<programme start="20261230190000 +0000" stop="20261230220000 +0000" channel="HOYTV.hk@SD"><title lang="zh">魚樂無限</title></programme>
-<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="HOYTV.hk@SD"><title lang="zh">長相思 第一季[PG]</title><sub-title lang="zh">第27集</sub-title></programme>
-<programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
-<programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title></programme>
+<programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
+<programme start="20270101010000 +0000" stop="20270101024500 +0000" channel="76"><title lang="zh">2026-2027賽季全國男⼦籃球聯賽-香港金牛 對 焦作雲台山</title></programme>
+<programme start="20270101024500 +0000" stop="20270101030000 +0000" channel="76"><title lang="zh">Sports Life</title></programme>
+<programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="76"><title lang="zh">第46屆黃金海岸馬拉松精華</title></programme>
+<programme start="20270101033000 +0000" stop="20270101043000 +0000" channel="76"><title lang="zh">亞洲勒芒系列賽</title></programme>
+<programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽雜誌</title></programme>
+<programme start="20270101050000 +0000" stop="20270101055500 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
+<programme start="20270101055500 +0000" stop="20270101080000 +0000" channel="76"><title lang="zh">澳洲女子職業足球聯賽-紐卡素噴射機 對 威靈頓鳳凰[直播]</title></programme>
+<programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="76"><title lang="zh">沙特職業足球聯賽-艾哈森 對 艾卡迪沙</title></programme>
+<programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="76"><title lang="zh">亞洲勒芒系列賽</title></programme>
+<programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101120000 +0000" stop="20270101121500 +0000" channel="76"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101121500 +0000" stop="20270101130000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101133000 +0000" stop="20270101134500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101134500 +0000" stop="20270101135500 +0000" channel="76"><title lang="zh">Green Touch</title></programme>
+<programme start="20270101135500 +0000" stop="20270101160000 +0000" channel="76"><title lang="zh">沙特職業足球聯賽-尼奧姆 對 吉達艾阿里[直播]</title></programme>
+<programme start="20270101160000 +0000" stop="20270101162500 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101162500 +0000" stop="20270101183000 +0000" channel="76"><title lang="zh">沙特職業足球聯賽-艾納斯 對 希拉爾[直播]</title></programme>
+<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="76"><title lang="zh">Bloomberg 時段[直播]</title></programme>
+<programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
+<programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
+<programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
+<programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="76"><title lang="zh">香港聯賽盃-理文 對 東區</title></programme>
+<programme start="20270102030000 +0000" stop="20270102044500 +0000" channel="76"><title lang="zh">東亞超級籃球聯賽-高陽天空槍手 對 台鋼獵鷹</title></programme>
+<programme start="20270102044500 +0000" stop="20270102050000 +0000" channel="76"><title lang="zh">Sports Life</title></programme>
+<programme start="20270102050000 +0000" stop="20270102064500 +0000" channel="76"><title lang="zh">東亞泰拳錦標賽 2026[PG]</title></programme>
+<programme start="20270102064500 +0000" stop="20270102065500 +0000" channel="76"><title lang="zh">FIBA 女籃定格 - 辛達拉仙妮(意大利)</title></programme>
+<programme start="20270102065500 +0000" stop="20270102090000 +0000" channel="76"><title lang="zh">澳洲女子職業足球聯賽- 西悉尼流浪者 對 阿德萊德聯[直播]</title></programme>
+<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="76"><title lang="zh">第46屆黃金海岸馬拉松精華</title></programme>
+<programme start="20270102093000 +0000" stop="20270102103000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
+<programme start="20270102103000 +0000" stop="20270102105000 +0000" channel="76"><title lang="zh">FIBA 女籃定格 - 費比芝(德國)</title></programme>
+<programme start="20270102105000 +0000" stop="20270102110000 +0000" channel="76"><title lang="zh">香港設計中心 呈獻：DFA設計獎2026</title></programme>
+<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="76"><title lang="zh">歐洲大觀</title></programme>
+<programme start="20270102113000 +0000" stop="20270102115500 +0000" channel="76"><title lang="zh">小空間大活用 3</title></programme>
+<programme start="20270102115500 +0000" stop="20270102140000 +0000" channel="76"><title lang="zh">2026-2027賽季全國男⼦籃球聯賽-香港金牛 對 貴州猛龍[直播]</title></programme>
+<programme start="20270102140000 +0000" stop="20270102141500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102141500 +0000" stop="20270102143000 +0000" channel="76"><title lang="zh">Green Touch</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="76"><title lang="zh">動物魔法師第2季</title></programme>
+<programme start="20270102150000 +0000" stop="20270102151500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102151500 +0000" stop="20270102153000 +0000" channel="76"><title lang="zh">Sports Life</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="76"><title lang="zh">Made In Germany</title></programme>
+<programme start="20270102160000 +0000" stop="20270102162500 +0000" channel="76"><title lang="zh">Green Touch</title></programme>
+<programme start="20270102162500 +0000" stop="20270102183000 +0000" channel="76"><title lang="zh">沙特職業足球聯賽-艾卡迪沙 對 卡赫利[直播]</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="76"><title lang="zh">歐洲大觀</title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="76"><title lang="zh">動物魔法師第2季</title></programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="76"><title lang="zh">動物魔法師第2季</title></programme>
+<programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="76"><title lang="zh">女子欖球國際賽 2026-中國香港 對 湯加</title></programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="76"><title lang="zh">亞洲利曼盃</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
+<programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
+<programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="76"><title lang="zh">香港聯賽盃-東方 對 至尊沙田</title></programme>
+<programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="76"><title lang="zh">CGTN 紀錄片[直播]</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="76"><title lang="zh">大眾參與 2026</title></programme>
+<programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="76"><title lang="zh">東亞泰拳錦標賽 2026[PG]</title></programme>
+<programme start="20270103070000 +0000" stop="20270103090000 +0000" channel="76"><title lang="zh">泰國甲組足球聯賽-曼谷聯 對 春武里</title></programme>
+<programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="76"><title lang="zh">東亞超級籃球聯賽- 桃園領航猿 對 香港東方[直播]</title></programme>
+<programme start="20270103110000 +0000" stop="20270103115500 +0000" channel="76"><title lang="zh">行動起來</title></programme>
+<programme start="20270103115500 +0000" stop="20270103140000 +0000" channel="76"><title lang="zh">泰國甲組足球聯賽-巴吞聯 對 拉查武里[直播]</title></programme>
+<programme start="20270103140000 +0000" stop="20270103141500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103141500 +0000" stop="20270103143000 +0000" channel="76"><title lang="zh">Sports Life</title></programme>
+<programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="76"><title lang="zh">動物魔法師第2季</title></programme>
+<programme start="20270103150000 +0000" stop="20270103151500 +0000" channel="76"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103151500 +0000" stop="20270103154000 +0000" channel="76"><title lang="zh">小空間大活用 3</title></programme>
+<programme start="20270103154000 +0000" stop="20270103174500 +0000" channel="76"><title lang="zh">阿聯酋職業足球聯賽-阿爾華達 對 艾查捷拉[直播]</title></programme>
+<programme start="20270103174500 +0000" stop="20270103180000 +0000" channel="76"><title lang="zh">Green Touch</title></programme>
+<programme start="20270103180000 +0000" stop="20270103200000 +0000" channel="76"><title lang="zh">東亞超級籃球聯賽-琉球黃金帝王 對 阿布拉編織者</title></programme>
+<programme start="20270103200000 +0000" stop="20270103220000 +0000" channel="76"><title lang="zh">世界欖球國家盃-中國香港 對 湯加</title></programme>
+<programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="76"><title lang="zh">2026 FIM 世界越野摩托錦標賽</title></programme>
+<programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="76"><title lang="zh">CGTN 時段[直播]</title></programme>
+<programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="78"><title lang="zh">Cable 早晨</title></programme>
+<programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="78"><title lang="zh">Cable 早晨</title></programme>
+<programme start="20270101010000 +0000" stop="20270101013000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="78"><title lang="zh">智‧創未來</title></programme>
+<programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="78"><title lang="zh">午間新聞[直播]</title></programme>
+<programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="78"><title lang="zh">家國天下</title></programme>
+<programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
+<programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101073000 +0000" stop="20270101075500 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101075500 +0000" stop="20270101080000 +0000" channel="78"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
+<programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="78"><title lang="zh">智‧創未來</title></programme>
+<programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
+<programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="78"><title lang="zh">手語新聞報道[直播]</title></programme>
+<programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
+<programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="78"><title lang="zh">家國天下</title></programme>
+<programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="78"><title lang="zh">有理有得傾</title><desc lang="zh">香港特別行政區走過26年，經歷跌宕起伏，2019年社會運動再緊接全球肆虐新冠肺炎，無論經濟、民心都可算墮入低谷，各界都思考良策如何令香港尋回八、九十年代經濟起飛的動力，有線新聞籌備新論政節目《有理有得傾》，請來各界重量級嘉賓，用30分鐘時間討論當前重</desc></programme>
+<programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="78"><title lang="zh">午間新聞[直播]</title></programme>
+<programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="78"><title lang="zh">午間新聞</title></programme>
+<programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="78"><title lang="zh">一線搜查</title></programme>
+<programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="78"><title lang="zh">有理有得傾</title><desc lang="zh">香港特別行政區走過26年，經歷跌宕起伏，2019年社會運動再緊接全球肆虐新冠肺炎，無論經濟、民心都可算墮入低谷，各界都思考良策如何令香港尋回八、九十年代經濟起飛的動力，有線新聞籌備新論政節目《有理有得傾》，請來各界重量級嘉賓，用30分鐘時間討論當前重</desc></programme>
+<programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="78"><title lang="zh">手語新聞報道[直播]</title></programme>
+<programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 講樓 ‧港巿</title></programme>
+<programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="78"><title lang="zh">五平方Squarefoot優質樓盤專區特約 : 樓盤傳真</title></programme>
+<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="78"><title lang="zh">中國光大集團呈獻 : 智‧創未來</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="78"><title lang="zh">有理有得傾</title><desc lang="zh">香港特別行政區走過26年，經歷跌宕起伏，2019年社會運動再緊接全球肆虐新冠肺炎，無論經濟、民心都可算墮入低谷，各界都思考良策如何令香港尋回八、九十年代經濟起飛的動力，有線新聞籌備新論政節目《有理有得傾》，請來各界重量級嘉賓，用30分鐘時間討論當前重</desc></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="78"><title lang="zh">中國光大集團呈獻 : 智‧創未來</title></programme>
+<programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="78"><title lang="zh">財智．商傳</title><desc lang="zh">每星期均請來財金專家、著名評論員或商界領袖，分享對金融市場的獨特見解，以及他們的營商之道。在半小時的節目內，主持亦會與嘉賓深入淺出地，探討最新金融議題及投資理論。</desc></programme>
+<programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="78"><title lang="zh">午間新聞[直播]</title></programme>
+<programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="78"><title lang="zh">午間新聞</title></programme>
+<programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="78"><title lang="zh">五平方Squarefoot優質樓盤專區特約 : 樓盤傳真</title></programme>
+<programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="78"><title lang="zh">財智．商傳</title><desc lang="zh">每星期均請來財金專家、著名評論員或商界領袖，分享對金融市場的獨特見解，以及他們的營商之道。在半小時的節目內，主持亦會與嘉賓深入淺出地，探討最新金融議題及投資理論。</desc></programme>
+<programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103110000 +0000" stop="20270103112500 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103112500 +0000" stop="20270103113000 +0000" channel="78"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
+<programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="78"><title lang="zh">手語新聞報道[直播]</title></programme>
+<programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="78"><title lang="zh">五平方Squarefoot優質樓盤專區特約 : 樓盤傳真</title></programme>
+<programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 講樓 ‧港巿</title></programme>
+<programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="78"><title lang="zh">中國石化SINOPEC呈獻 : 家國天下</title></programme>
+<programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="78"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103173000 +0000" stop="20270103180000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103190000 +0000" stop="20270103193000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103193000 +0000" stop="20270103200000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103200000 +0000" stop="20270103203000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103203000 +0000" stop="20270103210000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103210000 +0000" stop="20270103213000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103213000 +0000" stop="20270103220000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103220000 +0000" stop="20270103223000 +0000" channel="78"><title lang="zh">有線新聞</title></programme>
+<programme start="20270103223000 +0000" stop="20270103230000 +0000" channel="78"><title lang="zh">28Hse搵樓App特約 : 講樓 ‧港巿</title></programme>
+<programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="78"><title lang="zh">Cable 早晨[直播]</title></programme>
+<programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="78"><title lang="zh">Cable 早晨</title></programme>
+<programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨</title></programme>
+<programme start="20270101003000 +0000" stop="20270101010000 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨</title></programme>
+<programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="HOYTV.hk@SD"><title lang="zh">日本廚師大對決</title></programme>
+<programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
+<programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
+<programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第16集</sub-title></programme>
+<programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="HOYTV.hk@SD"><title lang="zh">午間新聞[直播]</title></programme>
+<programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第40集</sub-title><desc lang="zh">麥峰擔心真崎在酒吧打碟遇上麻煩，自薦當她的貼身保鑣，誰知大頭森早已捷足先登，成為真崎的十蚊雞保鏢！麥峰心有不甘，跑到酒吧跟大頭森鬥殷勤。誰知龍蛇雲集的酒吧爆發衝突，兩個臨時拉夫的烏龍保鑣捲入江湖恩怨，真崎更慘遭下毒……究竟這對冤家能否聯手救出真崎？</desc></programme>
+<programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
+<programme start="20270101053000 +0000" stop="20270101055500 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">除夕夜想在家中炮製豐盛佳餚倒數迎新年？今集名廚張錦祥與Jacky師傅先帶大家走進北角「尚萃軒」，細味總廚陳偉傑的匠心代表作「紅蟳米香」，偷師鎖住蟹膏滑嫩的秘訣！二人隨即回廠迎接親手示範香氣四溢的「荷香奄仔糯米飯」及香脆「中泰蟹肉魚餅」。三人邊煮邊聊，</desc></programme>
+<programme start="20270101055500 +0000" stop="20270101060000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
+<programme start="20270101060000 +0000" stop="20270101062200 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">口腔生痱滋超過一個月不痊癒、聲沙持續超過兩個禮拜、吞口水覺得卡住痛？無端端流鼻血，或者頸部摸到無痛硬塊？千祈不要以為只是普通『熱氣』或者上火！如果情況持續嚴重，好可能是『頭頸癌』早期警號！</desc></programme>
+<programme start="20270101062200 +0000" stop="20270101063000 +0000" channel="HOYTV.hk@SD"><title lang="zh">周大福人壽呈獻 : 健康每一步</title></programme>
+<programme start="20270101063000 +0000" stop="20270101080000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
+<programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="HOYTV.hk@SD"><title lang="zh">恐龍大牧場</title></programme>
+<programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神勇小白鼠</title></programme>
+<programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="HOYTV.hk@SD"><title lang="zh">友夫日記</title></programme>
+<programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="HOYTV.hk@SD"><title lang="zh">小怪獸阿蒙</title></programme>
+<programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="HOYTV.hk@SD"><title lang="zh">日式流行</title><desc lang="zh">今次主持唔只係喺香港玩咁簡單，係真真正正飛出香港，開展我哋嘅首次海外拍攝之旅啦！第一次出國拍節目，梗係要選擇大家最有共鳴、又至鍾意嘅日本！第一集我哋會喺東京四圍走，帶大家睇吓東京依家最新、最in嘅玩法。講到最新，東京2025年9月先正式開放嘅全新地標</desc></programme>
+<programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title><sub-title lang="zh">第40集</sub-title><desc lang="zh">麥峰擔心真崎在酒吧打碟遇上麻煩，自薦當她的貼身保鑣，誰知大頭森早已捷足先登，成為真崎的十蚊雞保鏢！麥峰心有不甘，跑到酒吧跟大頭森鬥殷勤。誰知龍蛇雲集的酒吧爆發衝突，兩個臨時拉夫的烏龍保鑣捲入江湖恩怨，真崎更慘遭下毒……究竟這對冤家能否聯手救出真崎？</desc></programme>
+<programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="HOYTV.hk@SD"><title lang="zh">X Wallet 呈獻 : 臨海峯答問大會</title></programme>
+<programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
+<programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="HOYTV.hk@SD"><title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title><desc lang="zh">元旦佳節想在家中炮製體面又好意頭的賀年菜？一月一日播出的《煮題Cook 10》，名廚張錦祥與Jacky師傅先帶大家走進佐敦「凱日精品粵菜」，細味陳永瀚師傅的功夫名菜「翠盞金錢雞」及「趣脆有米龍蝦」！二人隨即回廠迎接美女嘉賓徐菁遙Suki，親手示範香氣</desc></programme>
+<programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="HOYTV.hk@SD"><title lang="zh">港怡醫療呈獻 : 健康關注組</title><desc lang="zh">長期鼻塞、流鼻水，可能是慢性鼻竇炎引致。如果不幸同時患上鼻瘜肉，患者甚至會失去味覺。那些人是會同時患上慢性鼻竇炎及鼻瘜肉的高危人士？對於這些患者，醫生有甚麼治療方案？中醫學方面，有沒有方法令鼻瘜肉變小呢？過往使用的手術治療，可以針對源頭，新一代手術有</desc></programme>
+<programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="HOYTV.hk@SD"><title lang="zh">電視大翻生</title></programme>
+<programme start="20270101143000 +0000" stop="20270101153000 +0000" channel="HOYTV.hk@SD"><title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪[PG]</title><sub-title lang="zh">第17集</sub-title></programme>
+<programme start="20270101153000 +0000" stop="20270101154500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
+<programme start="20270101154500 +0000" stop="20270101164500 +0000" channel="HOYTV.hk@SD"><title lang="zh">晚安晚安</title></programme>
+<programme start="20270101164500 +0000" stop="20270101181500 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY 枱啦[PG]</title></programme>
+<programme start="20270101181500 +0000" stop="20270101184500 +0000" channel="HOYTV.hk@SD"><title lang="zh">日式流行</title><desc lang="zh">今次主持唔只係喺香港玩咁簡單，係真真正正飛出香港，開展我哋嘅首次海外拍攝之旅啦！第一次出國拍節目，梗係要選擇大家最有共鳴、又至鍾意嘅日本！第一集我哋會喺東京四圍走，帶大家睇吓東京依家最新、最in嘅玩法。講到最新，東京2025年9月先正式開放嘅全新地標</desc></programme>
+<programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂[PG]</title></programme>
+<programme start="20270101190000 +0000" stop="20270101220000 +0000" channel="HOYTV.hk@SD"><title lang="zh">魚樂無限</title></programme>
+<programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="HOYTV.hk@SD"><title lang="zh">道地生豆乳特約 : 健康原因講多D</title></programme>
+<programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="HOYTV.hk@SD"><title lang="zh">少年Z的煩惱[PG]</title></programme>
+<programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="HOYTV.hk@SD"><title lang="zh">地膽帶路日本遊</title></programme>
+<programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="HOYTV.hk@SD"><title lang="zh">領廚爭霸戰</title><desc lang="zh">《領廚爭霸戰》繼續第五場初賽，Annie和SK為大家帶來「茶記美食」，二人會在香港的傳統味道上加入甚麼創意？Annie和SK創作的茶記美味似乎有異曲同工之妙，到底誰會技高一籌，率先晉級複賽？來到初賽最終回，有家庭主夫阿聰對家庭主婦Iris，二人要在限</desc></programme>
+<programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="HOYTV.hk@SD"><title lang="zh">邊走邊煮滋味行</title><desc lang="zh">今天來一探雲林人的美味餐桌，有全台品質第一的新鮮白蝦！還有雲林製造煮食必備的調味料，也是全台第一！Arthur和林莎來到雲林，探索無毒白蝦的養殖技術，並學習百年醬油工廠的甘醇秘方，他們親手參與醬油的釀造過程，古法製作的黑豆醬油原來是這樣來的，堅持18</desc></programme>
+<programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神秘物種</title></programme>
+<programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="HOYTV.hk@SD"><title lang="zh">知整發電男</title></programme>
+<programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="HOYTV.hk@SD"><title lang="zh">立邦抗甲醛淨味兒童漆系列特約 : 空間改造王</title></programme>
+<programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="HOYTV.hk@SD"><title lang="zh">四遊記</title><desc lang="zh">黃德斌到訪四國，正式展開「四國遍路」朝聖之旅！首集去到德島縣，到訪遍路第一間寺廟－靈山寺，買齊裝備準備出發！其後到訪金泉寺，寺廟內有個黃金井，據聞如果在井內看不見自己的倒影，三年內就會在世界上消失！德斌最後可以看到自己的倒影嗎？德斌更首次挑戰瀑布修行</desc></programme>
+<programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="HOYTV.hk@SD"><title lang="zh">女神同行</title><desc lang="zh">音樂系女神上晏帶阿倫和康師傅去小時候會跟家人去的田尾腳踏車和逛花市，接著去到一個田邊的隱世cafe, 上晏笑康師傅喝什麼都要加糖，應該是生活真的很苦，讓康師傅答不出來。接著說要帶兩人去吃蠔，但到了現場發現原來是要自己去採。彰化必吃的台灣小吃是肉圓，但</desc></programme>
+<programme start="20270102040000 +0000" stop="20270102043500 +0000" channel="HOYTV.hk@SD"><title lang="zh">午間新聞[直播]</title></programme>
+<programme start="20270102043500 +0000" stop="20270102050000 +0000" channel="HOYTV.hk@SD"><title lang="zh">地膽帶路日本遊</title></programme>
+<programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="HOYTV.hk@SD"><title lang="zh">一線搜查</title></programme>
+<programme start="20270102053000 +0000" stop="20270102055500 +0000" channel="HOYTV.hk@SD"><title lang="zh">嘻哈馬場[PG]</title></programme>
+<programme start="20270102055500 +0000" stop="20270102080000 +0000" channel="HOYTV.hk@SD"><title lang="zh">澳洲女子職業足球聯賽 - 坎培拉聯 對 墨爾本勝利[直播]</title></programme>
+<programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="HOYTV.hk@SD"><title lang="zh">恐龍大牧場</title></programme>
+<programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神勇小白鼠</title></programme>
+<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="HOYTV.hk@SD"><title lang="zh">友夫日記</title></programme>
+<programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="HOYTV.hk@SD"><title lang="zh">寶可夢 地平線：第三季 - 希望昇空</title></programme>
+<programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞</title></programme>
+<programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港設計中心呈獻 : 設計營商周 2026 — 設計共話: 從連繫到蛻變</title></programme>
+<programme start="20270102120000 +0000" stop="20270102122500 +0000" channel="HOYTV.hk@SD"><title lang="zh">西卡防水，放心！特約 : 安居樂業</title><desc lang="zh">今集來到老牌私人屋苑杏花邨。為了配合屋主現有需要，設計師 Shin 微調了原則間隔，分別從飯廳和客廳挪用窄長位置，用來擴大廚房及加建小雜物房，令家居更見使。隨後到訪元朗單位，設計師 Donald 大膽運用鮮明色彩，以藍綠色客廳配搭紅調廚房，再配合透明</desc></programme>
+<programme start="20270102122500 +0000" stop="20270102123000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
+<programme start="20270102123000 +0000" stop="20270102133000 +0000" channel="HOYTV.hk@SD"><title lang="zh">道地蜂蜜綠茶特約 : 山旮旯睇樓團</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="HOYTV.hk@SD"><title lang="zh">運動關注組</title><desc lang="zh">跑步、跳躍、操練，你以為練得越多越進步？有啲人會以為係「操得太少」或者「鞋唔夠好」，亦都有人會夾硬繼續練，但原來當骨骼反覆承受壓力，微小裂痕隨時悄悄出現，唔止腳痛咁簡單！甚至演變成疲勞性骨折！</desc></programme>
+<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="HOYTV.hk@SD"><title lang="zh">金牌食相</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="HOYTV.hk@SD"><title lang="zh">緊急候命[PG]</title></programme>
+<programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂一周[PG]</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="HOYTV.hk@SD"><title lang="zh">四遊記</title><desc lang="zh">黃德斌到訪四國，正式展開「四國遍路」朝聖之旅！首集去到德島縣，到訪遍路第一間寺廟－靈山寺，買齊裝備準備出發！其後到訪金泉寺，寺廟內有個黃金井，據聞如果在井內看不見自己的倒影，三年內就會在世界上消失！德斌最後可以看到自己的倒影嗎？德斌更首次挑戰瀑布修行</desc></programme>
+<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="HOYTV.hk@SD"><title lang="zh">地膽帶路日本遊</title></programme>
+<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="HOYTV.hk@SD"><title lang="zh">知整發電男</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="HOYTV.hk@SD"><title lang="zh">領廚爭霸戰</title><desc lang="zh">《領廚爭霸戰》繼續第五場初賽，Annie和SK為大家帶來「茶記美食」，二人會在香港的傳統味道上加入甚麼創意？Annie和SK創作的茶記美味似乎有異曲同工之妙，到底誰會技高一籌，率先晉級複賽？來到初賽最終回，有家庭主夫阿聰對家庭主婦Iris，二人要在限</desc></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="HOYTV.hk@SD"><title lang="zh">邊走邊煮滋味行</title><desc lang="zh">今天來一探雲林人的美味餐桌，有全台品質第一的新鮮白蝦！還有雲林製造煮食必備的調味料，也是全台第一！Arthur和林莎來到雲林，探索無毒白蝦的養殖技術，並學習百年醬油工廠的甘醇秘方，他們親手參與醬油的釀造過程，古法製作的黑豆醬油原來是這樣來的，堅持18</desc></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="HOYTV.hk@SD"><title lang="zh">名廚秘方</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="HOYTV.hk@SD"><title lang="zh">發酵魔法</title></programme>
+<programme start="20270102190000 +0000" stop="20270102220000 +0000" channel="HOYTV.hk@SD"><title lang="zh">魚樂無限</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="HOYTV.hk@SD"><title lang="zh">日旅大比拼</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="HOYTV.hk@SD"><title lang="zh">馬田煮場</title><desc lang="zh">要食得健康？相信大部分人都會想食蔬菜。但係知道如果烹調才最有營養嗎？今集煮場美味秘密將會為大家拆解：「時令菜最佳選擇」、「未煮熟蔬菜最有營養？」、「完美炒菜秘技」及「焯菜蒸菜哪種較有營養？」。生食蔬菜更有益？有沒有人不適合生食蔬菜？馬田將拜訪註冊中醫</desc></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="HOYTV.hk@SD"><title lang="zh">發酵魔法</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="HOYTV.hk@SD"><title lang="zh">地膽帶路日本遊</title></programme>
+<programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="HOYTV.hk@SD"><title lang="zh">道地蜂蜜綠茶特約 : 山旮旯睇樓團</title></programme>
+<programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="HOYTV.hk@SD"><title lang="zh">道地生豆乳特約 : 健康原因講多D</title></programme>
+<programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="HOYTV.hk@SD"><title lang="zh">緊急候命[PG]</title></programme>
+<programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="HOYTV.hk@SD"><title lang="zh">金牌食相</title></programme>
+<programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="HOYTV.hk@SD"><title lang="zh">GEN F 球迷會</title></programme>
+<programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY娛樂一周[PG]</title></programme>
+<programme start="20270103040000 +0000" stop="20270103043500 +0000" channel="HOYTV.hk@SD"><title lang="zh">午間新聞[直播]</title></programme>
+<programme start="20270103043500 +0000" stop="20270103050000 +0000" channel="HOYTV.hk@SD"><title lang="zh">地膽帶路日本遊</title></programme>
+<programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="HOYTV.hk@SD"><title lang="zh">毒網[PG]</title><sub-title lang="zh">第7集</sub-title></programme>
+<programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="HOYTV.hk@SD"><title lang="zh">日旅大比拼</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="HOYTV.hk@SD"><title lang="zh">馬田煮場</title><desc lang="zh">要食得健康？相信大部分人都會想食蔬菜。但係知道如果烹調才最有營養嗎？今集煮場美味秘密將會為大家拆解：「時令菜最佳選擇」、「未煮熟蔬菜最有營養？」、「完美炒菜秘技」及「焯菜蒸菜哪種較有營養？」。生食蔬菜更有益？有沒有人不適合生食蔬菜？馬田將拜訪註冊中醫</desc></programme>
+<programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="HOYTV.hk@SD"><title lang="zh">運動關注組</title><desc lang="zh">跑步、跳躍、操練，你以為練得越多越進步？有啲人會以為係「操得太少」或者「鞋唔夠好」，亦都有人會夾硬繼續練，但原來當骨骼反覆承受壓力，微小裂痕隨時悄悄出現，唔止腳痛咁簡單！甚至演變成疲勞性骨折！</desc></programme>
+<programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="HOYTV.hk@SD"><title lang="zh">少年Z的煩惱[PG]</title></programme>
+<programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="HOYTV.hk@SD"><title lang="zh">恐龍大牧場</title></programme>
+<programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="HOYTV.hk@SD"><title lang="zh">神勇小白鼠</title></programme>
+<programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="HOYTV.hk@SD"><title lang="zh">友夫日記</title></programme>
+<programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="HOYTV.hk@SD"><title lang="zh">寶可夢 地平線：第三季 - 希望昇空</title></programme>
+<programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="HOYTV.hk@SD"><title lang="zh">發酵魔法</title></programme>
+<programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="HOYTV.hk@SD"><title lang="zh">有線新聞[直播]</title></programme>
+<programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="HOYTV.hk@SD"><title lang="zh">五平方Squarefoot 優質樓盤專區特約 : 樓盤傳真</title></programme>
+<programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="HOYTV.hk@SD"><title lang="zh">立邦抗甲醛淨味兒童漆系列特約 : 空間改造王</title></programme>
+<programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="HOYTV.hk@SD"><title lang="zh">龍豐集團呈獻 : 臥底旅行團 6.0</title><desc lang="zh">臥底勇闖《世界自然遺產》張家界、鳳凰古城5天團，總部安排阿正妹頭出發坐高鐵商務位，全程躺平，係咪先甜後苦，之後行山行到嗌救命？去到土司城，點解佢哋對於土皇帝擁有初夜權咁興致勃勃呢？係七十二奇樓夜市食生果食到「痰」，咁核突得唔得架?上天子山、袁家界睇阿</desc></programme>
+<programme start="20270103140000 +0000" stop="20270103145500 +0000" channel="HOYTV.hk@SD"><title lang="zh">道地生豆乳特約 : 健康原因講多D</title></programme>
+<programme start="20270103145500 +0000" stop="20270103150000 +0000" channel="HOYTV.hk@SD"><title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title></programme>
+<programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="HOYTV.hk@SD"><title lang="zh">日本奇職</title></programme>
+<programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="HOYTV.hk@SD"><title lang="zh">GEN F 球迷會</title></programme>
+<programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="HOYTV.hk@SD"><title lang="zh">地膽帶路日本遊</title></programme>
+<programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="HOYTV.hk@SD"><title lang="zh">五平方Squarefoot 優質樓盤專區特約 : 樓盤傳真</title></programme>
+<programme start="20270103170000 +0000" stop="20270103173000 +0000" channel="HOYTV.hk@SD"><title lang="zh">嘻哈馬場[PG]</title></programme>
+<programme start="20270103173000 +0000" stop="20270103180000 +0000" channel="HOYTV.hk@SD"><title lang="zh">日旅大比拼</title></programme>
+<programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="HOYTV.hk@SD"><title lang="zh">馬田煮場</title><desc lang="zh">要食得健康？相信大部分人都會想食蔬菜。但係知道如果烹調才最有營養嗎？今集煮場美味秘密將會為大家拆解：「時令菜最佳選擇」、「未煮熟蔬菜最有營養？」、「完美炒菜秘技」及「焯菜蒸菜哪種較有營養？」。生食蔬菜更有益？有沒有人不適合生食蔬菜？馬田將拜訪註冊中醫</desc></programme>
+<programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="HOYTV.hk@SD"><title lang="zh">發酵魔法</title></programme>
+<programme start="20270103190000 +0000" stop="20270103220000 +0000" channel="HOYTV.hk@SD"><title lang="zh">魚樂無限</title></programme>
+<programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="HOYTV.hk@SD"><title lang="zh">長相思 第一季[PG]</title><sub-title lang="zh">第29集</sub-title></programme>
+<programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="HOYTV.hk@SD"><title lang="zh">HOY始做運動</title></programme>
+<programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="HOYTV.hk@SD"><title lang="zh">Cable早晨</title></programme>
 </tv>
