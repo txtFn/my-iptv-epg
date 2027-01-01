@@ -214,3 +214,4 @@ cycle_signature,site,reason,attempted_utc
 "tcm.com@0","invalid_or_empty_xml","2027-01-01T17:21:04Z"
 "tvbrasil.ebc.com.br@0","invalid_or_empty_xml","2027-01-01T18:03:04Z"
 "whattowatch.com@0","invalid_or_empty_xml","2027-01-01T23:21:31Z"
+"dstv.com@1","timeout","2027-01-01T23:54:28Z"
