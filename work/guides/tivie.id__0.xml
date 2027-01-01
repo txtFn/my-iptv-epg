@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261228">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20270101">
 <channel id="ANTV.id@SD"><display-name>ANTV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png"/></channel>
 <channel id="AXNAsia.sg@Indonesia"><display-name>AXN</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"/></channel>
 <channel id="beINSports1.qa@Indonesia"><display-name>beIN Sports 1</display-name><icon src="https://i.imgur.com/Vtk2cGI.png"/></channel>
@@ -54,46 +54,65 @@
 <channel id="VTV.id@SD"><display-name>VTV</display-name><icon src="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png"/></channel>
 <channel id="WarnerTVAsia.us@SD"><display-name>Warner TV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&amp;utm_campaign=imageinfo&amp;utm_content=original"/></channel>
 <channel id="ZeeBioskop.id@SD"><display-name>Zee Bioskop</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Zee_Bioskop_%282025%29.svg"/></channel>
-<programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
-<programme start="20261227180000 +0000" stop="20261227193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261227193000 +0000" stop="20261227203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261227203000 +0000" stop="20261227213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261227213000 +0000" stop="20261227230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261227230000 +0000" stop="20261228023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261228023000 +0000" stop="20261228060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261228070000 +0000" stop="20261228083000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261228083000 +0000" stop="20261228101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261228101500 +0000" stop="20261228121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261228121500 +0000" stop="20261228131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261228131500 +0000" stop="20261228150000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
-<programme start="20261228170000 +0000" stop="20261228183000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
-<programme start="20261228183000 +0000" stop="20261228193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261228193000 +0000" stop="20261228203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261228203000 +0000" stop="20261228213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261228213000 +0000" stop="20261228230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261228230000 +0000" stop="20261229023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261229023000 +0000" stop="20261229060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261229070000 +0000" stop="20261229083000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261229083000 +0000" stop="20261229101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261229101500 +0000" stop="20261229121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261229121500 +0000" stop="20261229131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261229131500 +0000" stop="20261229150000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
-<programme start="20261229170000 +0000" stop="20261229183000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
-<programme start="20261229183000 +0000" stop="20261229193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261229193000 +0000" stop="20261229203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261229203000 +0000" stop="20261229213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261229213000 +0000" stop="20261229230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261229230000 +0000" stop="20261230023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261230023000 +0000" stop="20261230060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
-<programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
-<programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="ANTV.id@SD"><title lang="id">Jhanak</title></programme>
-<programme start="20261230083000 +0000" stop="20261230101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
-<programme start="20261230101500 +0000" stop="20261230121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
-<programme start="20261230121500 +0000" stop="20261230131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit of Jade</title></programme>
-<programme start="20261230131500 +0000" stop="20261230150000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">AFCON Qualifiers South Sudan vs Angola</title></programme>
+<programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">AFCON Qualifiers Burundi vs Zambia</title></programme>
+<programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Racing On The Edge, Ep. 8</title><episode-num system="xmltv_ns">0.7.0/1</episode-num><episode-num system="onscreen">S01E08</episode-num></programme>
+<programme start="20261231203000 +0000" stop="20261231220000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">SailGP New York, USA Day 2</title></programme>
+<programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Arsenal vs Man Utd</title></programme>
+<programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Man Utd vs Sheff Wed</title></programme>
+<programme start="20261231230000 +0000" stop="20270101005000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Women&apos;s Champions League Servette vs Paris</title></programme>
+<programme start="20270101005000 +0000" stop="20270101024000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa League 2026/27</title></programme>
+<programme start="20270101024000 +0000" stop="20270101030000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV One Love: Common Ground</title></programme>
+<programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Highlights: Crystal Palace vs Man United</title></programme>
+<programme start="20270101033000 +0000" stop="20270101053000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Man United vs Sunderland</title></programme>
+<programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Match Day Review: Man United vs Sunderland</title></programme>
+<programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa/Conference League Highlights</title></programme>
+<programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League Highlights</title></programme>
+<programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League Highlights</title></programme>
+<programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Women&apos;s Champions League Highlights MD6</title></programme>
+<programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League Magazine Show</title></programme>
+<programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa/Conference League Magazine Show</title></programme>
+<programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Women&apos;s Super League Highlights Matchday 13</title></programme>
+<programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Racing On The Edge, Ep. 8</title><episode-num system="xmltv_ns">0.7.0/1</episode-num><episode-num system="onscreen">S01E08</episode-num></programme>
+<programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Highlights: Crystal Palace vs Man United</title></programme>
+<programme start="20270101130000 +0000" stop="20270101150000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Man United vs Sunderland</title></programme>
+<programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Match Day Review: Man United vs Sunderland</title></programme>
+<programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Man Utd vs Leeds</title></programme>
+<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">AFCON Qualifiers Ethiopia vs Mozambique</title></programme>
+<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">AFCON Qualifiers Ethiopia vs Mozambique</title></programme>
+<programme start="20270101180000 +0000" stop="20270101200000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">AFCON Qualifiers Tanzania vs Nigeria</title></programme>
+<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Man Utd vs Arsenal</title></programme>
+<programme start="20270101203000 +0000" stop="20270101220000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">SailGP Halifax, Canada Day 1</title></programme>
+<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Juventus vs Man Utd</title></programme>
+<programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Leeds vs Man Utd</title></programme>
+<programme start="20270101230000 +0000" stop="20270102005000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Women&apos;s Champions League Man City vs Austria Wien</title></programme>
+<programme start="20270102005000 +0000" stop="20270102024000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa League 2026/27</title></programme>
+<programme start="20270102024000 +0000" stop="20270102043000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League 2026/27</title></programme>
+<programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Highlights: Crystal Palace vs Man United</title></programme>
+<programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Man United vs Sunderland</title></programme>
+<programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Match Day Review: Man United vs Sunderland</title></programme>
+<programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Man Utd vs Arsenal</title></programme>
+<programme start="20270102080000 +0000" stop="20270102095000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League 2026/27</title></programme>
+<programme start="20270102095000 +0000" stop="20270102114000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League 2026/27</title></programme>
+<programme start="20270102114000 +0000" stop="20270102133000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League 2026/27</title></programme>
+<programme start="20270102133000 +0000" stop="20270102153000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UCI Women&apos;s World Tour Tour de France Femmes - Stage 9</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Tour de France Highlights Weekly Highlights 3</title></programme>
+<programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">CAF WCL FUS Rabat Women vs Lekie Football Filles</title></programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">CAF WCL FUS Rabat Women vs Lekie Football Filles</title></programme>
+<programme start="20270102180000 +0000" stop="20270102195000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Pacific Nations Cup Fiji vs Canada</title></programme>
+<programme start="20270102195000 +0000" stop="20270102200000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEL Bremen vs Valencia (2009/10)</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Coventry vs Man Utd</title></programme>
+<programme start="20270102203000 +0000" stop="20270102220000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">SailGP Halifax, Canada Day 2</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Man Utd vs Aston Villa</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">MUTV Treble Twenty: Liverpool vs Man Utd</title></programme>
+<programme start="20270102230000 +0000" stop="20270103005000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Women&apos;s Champions League OH Leuven vs Chelsea</title></programme>
+<programme start="20270103005000 +0000" stop="20270103024000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa League 2026/27</title></programme>
+<programme start="20270103024000 +0000" stop="20270103043000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Champions League 2026/27</title></programme>
+<programme start="20270103043000 +0000" stop="20270103071500 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">One Last Backhand: Stan Wawrinka Farewell Programme</title></programme>
+<programme start="20270103071500 +0000" stop="20270103074500 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Tour de France Highlights Weekly Highlights 3</title></programme>
+<programme start="20270103074500 +0000" stop="20270103093500 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa League 2026/27</title></programme>
+<programme start="20270103093500 +0000" stop="20270103112500 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa League 2026/27</title></programme>
+<programme start="20270103112500 +0000" stop="20270103131500 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">UEFA Europa League 2026/27</title></programme>
+<programme start="20270103131500 +0000" stop="20270103160000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">One Last Backhand: Stan Wawrinka Farewell Programme</title></programme>
+<programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="beINSports3.qa@Indonesia"><title lang="id">Tour de France Criterium Highlights Singapore</title></programme>
 </tv>
