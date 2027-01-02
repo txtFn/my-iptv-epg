@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261229">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20270102">
 <channel id="LasEstrellasLatinAmerica.mx@SD"><display-name>CANAL DE LAS ESTRELLAS</display-name><icon src="https://i.imgur.com/g5ShxZ7.png"/></channel>
 <channel id="LifetimeLatinAmerica.us@Panregional"><display-name>LIFETIME</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png"/></channel>
 <channel id="MTVLatinAmerica.us@Panregional"><display-name>MTV</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"/></channel>
@@ -43,407 +43,777 @@
 <channel id="WarnerChannel.us@Panregional"><display-name>WARNER CHANNEL</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png"/></channel>
 <channel id="WinSports.co@SD"><display-name>WIN SPORTS</display-name><icon src="https://i.imgur.com/DuSSrHV.png"/></channel>
 <channel id="Zoom.co@SD"><display-name>ZOOM TV</display-name><icon src="https://i.imgur.com/euy5zp6.png"/></channel>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Una Familia De Diez</title></programme>
-<programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Una Familia De Diez</title></programme>
-<programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">En Punto Con Enrique Acevedo</title></programme>
-<programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Laura Sin Censura</title></programme>
-<programme start="20261229060000 +0000" stop="20261229074000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
-<programme start="20261229074000 +0000" stop="20261229083000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261229083000 +0000" stop="20261229092000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261229092000 +0000" stop="20261229111000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
-<programme start="20261229111000 +0000" stop="20261229120000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Las Noticias</title></programme>
-<programme start="20261229130000 +0000" stop="20261229150000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Despierta</title></programme>
-<programme start="20261229150000 +0000" stop="20261229155000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
-<programme start="20261229155000 +0000" stop="20261229164000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
-<programme start="20261229164000 +0000" stop="20261229173000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261229173000 +0000" stop="20261229182000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261229182000 +0000" stop="20261229191000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261229191000 +0000" stop="20261229200000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
-<programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Chavo</title></programme>
-<programme start="20261229220000 +0000" stop="20261229234000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
-<programme start="20261229234000 +0000" stop="20261230003000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
-<programme start="20261230003000 +0000" stop="20261230012000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261230012000 +0000" stop="20261230021000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261230021000 +0000" stop="20261230030000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
-<programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
-<programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">En Punto Con Enrique Acevedo</title></programme>
-<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Laura Sin Censura</title></programme>
-<programme start="20261230060000 +0000" stop="20261230074000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
-<programme start="20261230074000 +0000" stop="20261230083000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261230083000 +0000" stop="20261230092000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261230092000 +0000" stop="20261230111000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
-<programme start="20261230111000 +0000" stop="20261230120000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Las Noticias</title></programme>
-<programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Despierta</title></programme>
-<programme start="20261230150000 +0000" stop="20261230155000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
-<programme start="20261230155000 +0000" stop="20261230164000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
-<programme start="20261230164000 +0000" stop="20261230173000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261230173000 +0000" stop="20261230182000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261230182000 +0000" stop="20261230191000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261230191000 +0000" stop="20261230200000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
-<programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Chavo</title></programme>
-<programme start="20261230220000 +0000" stop="20261230234000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
-<programme start="20261230234000 +0000" stop="20261231003000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
-<programme start="20261231003000 +0000" stop="20261231012000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261231012000 +0000" stop="20261231021000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261231021000 +0000" stop="20261231030000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Vecinos</title></programme>
-<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Vecinos</title></programme>
-<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Vecinos</title></programme>
-<programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Vecinos</title></programme>
-<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">En Punto Con Enrique Acevedo</title></programme>
-<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Laura Sin Censura</title></programme>
-<programme start="20261231060000 +0000" stop="20261231074000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
-<programme start="20261231074000 +0000" stop="20261231083000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261231083000 +0000" stop="20261231092000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261231092000 +0000" stop="20261231111000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
-<programme start="20261231111000 +0000" stop="20261231120000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Las Noticias</title></programme>
-<programme start="20261231130000 +0000" stop="20261231150000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Despierta</title></programme>
-<programme start="20261231150000 +0000" stop="20261231155000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
-<programme start="20261231155000 +0000" stop="20261231164000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
-<programme start="20261231164000 +0000" stop="20261231173000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20261231173000 +0000" stop="20261231182000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20261231182000 +0000" stop="20261231191000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20261231191000 +0000" stop="20261231200000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
-<programme start="20261231200000 +0000" stop="20261231220000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Chavo</title></programme>
-<programme start="20261231220000 +0000" stop="20261231234000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
-<programme start="20261231234000 +0000" stop="20270101003000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
-<programme start="20270101003000 +0000" stop="20270101012000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
-<programme start="20270101012000 +0000" stop="20270101021000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
-<programme start="20270101021000 +0000" stop="20270101030000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
-<programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
-<programme start="20261229020000 +0000" stop="20261229034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Imperfecta</title></programme>
-<programme start="20261229034000 +0000" stop="20261229051500 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Acción Para Navidad</title></programme>
-<programme start="20261229051500 +0000" stop="20261229065500 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Cuento De Navidad Country</title></programme>
-<programme start="20261229065500 +0000" stop="20261229082500 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Clase De Santa Claus</title></programme>
-<programme start="20261229082500 +0000" stop="20261229100000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Imperfecta</title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Navidad En Familia</title></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
-<programme start="20261229140000 +0000" stop="20261229153000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Concurso De Navidad</title></programme>
-<programme start="20261229153000 +0000" stop="20261229170000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Había Una Vez En Navidad</title></programme>
-<programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Navidad En Familia</title></programme>
-<programme start="20261229180000 +0000" stop="20261229193000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Clase De Santa Claus</title></programme>
-<programme start="20261229193000 +0000" stop="20261229210000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Imperfecta</title></programme>
-<programme start="20261229210000 +0000" stop="20261229224000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Reservación Para Navidad</title></programme>
-<programme start="20261229224000 +0000" stop="20261230002000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Hotel Navidad</title></programme>
-<programme start="20261230002000 +0000" stop="20261230020000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Magia De La Navidad</title></programme>
-<programme start="20261230020000 +0000" stop="20261230034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Propósito De Navidad</title></programme>
-<programme start="20261230020000 +0000" stop="20261230034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Propósito De Navidad</title></programme>
-<programme start="20261230034000 +0000" stop="20261230052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Real Navidad Corgi</title></programme>
-<programme start="20261230052000 +0000" stop="20261230070000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Buscando A La Señora Claus</title></programme>
-<programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Magia De La Navidad</title></programme>
-<programme start="20261230083000 +0000" stop="20261230100000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Real Navidad Corgi</title></programme>
-<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Dulce Amor Para Navidad</title></programme>
-<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
-<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
-<programme start="20261230140000 +0000" stop="20261230153000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Reservación Para Navidad</title></programme>
-<programme start="20261230153000 +0000" stop="20261230170000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Hotel Navidad</title></programme>
-<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Dulce Amor Para Navidad</title></programme>
-<programme start="20261230180000 +0000" stop="20261230193000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Magia De La Navidad</title></programme>
-<programme start="20261230193000 +0000" stop="20261230210000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Propósito De Navidad</title></programme>
-<programme start="20261230210000 +0000" stop="20261230224000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Suéter Para La Navidad</title></programme>
-<programme start="20261230224000 +0000" stop="20261231001000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Reencuentro Navideño</title></programme>
-<programme start="20261231001000 +0000" stop="20261231010500 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261231010500 +0000" stop="20261231020000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261231020000 +0000" stop="20261231034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad En El Lejano Oeste</title></programme>
-<programme start="20261231020000 +0000" stop="20261231034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad En El Lejano Oeste</title></programme>
-<programme start="20261231034000 +0000" stop="20261231052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Había Una Vez En Navidad</title></programme>
-<programme start="20261231052000 +0000" stop="20261231065000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Suéter Para La Navidad</title></programme>
-<programme start="20261231065000 +0000" stop="20261231083000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Con Mi Ex</title></programme>
-<programme start="20261231083000 +0000" stop="20261231100000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad En El Lejano Oeste</title></programme>
-<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
-<programme start="20261231140000 +0000" stop="20261231153000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Temporada De Amor</title></programme>
-<programme start="20261231153000 +0000" stop="20261231170000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Reencuentro Navideño</title></programme>
-<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
-<programme start="20261231180000 +0000" stop="20261231193000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Suéter Para La Navidad</title></programme>
-<programme start="20261231193000 +0000" stop="20261231210000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad En El Lejano Oeste</title></programme>
-<programme start="20261231210000 +0000" stop="20261231224000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Cita Perfecta En Navidad</title></programme>
-<programme start="20261231224000 +0000" stop="20270101002000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Los Doce Árboles De Navidad</title></programme>
-<programme start="20270101002000 +0000" stop="20270101020000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">El Regalo De Navidad</title></programme>
-<programme start="20270101020000 +0000" stop="20270101034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Aviones Trenes Y Árboles De Navidad</title></programme>
-<programme start="20261229030000 +0000" stop="20261229044500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Misión Siria</title></programme>
-<programme start="20261229044500 +0000" stop="20261229063000 +0000" channel="MultiPremier.mx@SD"><title lang="es">En Busca De Venganza</title></programme>
-<programme start="20261229063000 +0000" stop="20261229075000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Juego De Amor</title></programme>
-<programme start="20261229075000 +0000" stop="20261229100000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Más Allá Del Tiempo</title></programme>
-<programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="MultiPremier.mx@SD"><title lang="es">La Conversación</title></programme>
-<programme start="20261229120000 +0000" stop="20261229134500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Yo Soy Zlatan</title></programme>
-<programme start="20261229134500 +0000" stop="20261229152000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Avalancha De Amor</title></programme>
-<programme start="20261229152000 +0000" stop="20261229175000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Dos Corazones</title></programme>
-<programme start="20261229175000 +0000" stop="20261229193000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Querida Zoe</title></programme>
-<programme start="20261229193000 +0000" stop="20261229211500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Yo Soy Zlatan</title></programme>
-<programme start="20261229211500 +0000" stop="20261229225000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Avalancha De Amor</title></programme>
-<programme start="20261229225000 +0000" stop="20261230012000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Dos Corazones</title></programme>
-<programme start="20261230012000 +0000" stop="20261230030000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Querida Zoe</title></programme>
-<programme start="20261230030000 +0000" stop="20261230044000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Una Mañana Con Velvet</title></programme>
-<programme start="20261230030000 +0000" stop="20261230044000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Una Mañana Con Velvet</title></programme>
-<programme start="20261230044000 +0000" stop="20261230064500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Lee Miller: Retratos De Guerra</title></programme>
-<programme start="20261230064500 +0000" stop="20261230080000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Fantasía Moderna</title></programme>
-<programme start="20261230080000 +0000" stop="20261230094500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Yo Soy Zlatan</title></programme>
-<programme start="20261230094500 +0000" stop="20261230101500 +0000" channel="MultiPremier.mx@SD"><title lang="es">A Través De Mi Vida</title></programme>
-<programme start="20261230101500 +0000" stop="20261230120000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Querida Zoe</title></programme>
-<programme start="20261230120000 +0000" stop="20261230134000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Este Pequeño Amor Mio</title></programme>
-<programme start="20261230134000 +0000" stop="20261230153000 +0000" channel="MultiPremier.mx@SD"><title lang="es">El Milagro De Tyson</title></programme>
-<programme start="20261230153000 +0000" stop="20261230174500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Camino De Fe</title></programme>
-<programme start="20261230174500 +0000" stop="20261230193000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Aquí</title></programme>
-<programme start="20261230193000 +0000" stop="20261230211000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Este Pequeño Amor Mio</title></programme>
-<programme start="20261230211000 +0000" stop="20261230230000 +0000" channel="MultiPremier.mx@SD"><title lang="es">El Milagro De Tyson</title></programme>
-<programme start="20261230230000 +0000" stop="20261231011500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Camino De Fe</title></programme>
-<programme start="20261231011500 +0000" stop="20261231030000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Aquí</title></programme>
-<programme start="20261231030000 +0000" stop="20261231045500 +0000" channel="MultiPremier.mx@SD"><title lang="es">I Am Michael</title></programme>
-<programme start="20261231030000 +0000" stop="20261231045500 +0000" channel="MultiPremier.mx@SD"><title lang="es">I Am Michael</title></programme>
-<programme start="20261231045500 +0000" stop="20261231072000 +0000" channel="MultiPremier.mx@SD"><title lang="es">A Su Lado</title></programme>
-<programme start="20261231072000 +0000" stop="20261231091500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Familia Política</title></programme>
-<programme start="20261231091500 +0000" stop="20261231094500 +0000" channel="MultiPremier.mx@SD"><title lang="es">A Través De Mi Vida</title></programme>
-<programme start="20261231094500 +0000" stop="20261231120000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Camino De Fe</title></programme>
-<programme start="20261231120000 +0000" stop="20261231135500 +0000" channel="MultiPremier.mx@SD"><title lang="es">El Amor Más Allá Del Tiempo</title></programme>
-<programme start="20261231135500 +0000" stop="20261231154000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Jack Y Jill, Pasos De Amor</title></programme>
-<programme start="20261231154000 +0000" stop="20261231173000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Camino A La Libertad</title></programme>
-<programme start="20261231173000 +0000" stop="20261231193000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Ellas Por Ellas</title></programme>
-<programme start="20261231193000 +0000" stop="20261231212500 +0000" channel="MultiPremier.mx@SD"><title lang="es">El Amor Más Allá Del Tiempo</title></programme>
-<programme start="20261231212500 +0000" stop="20261231231000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Jack Y Jill, Pasos De Amor</title></programme>
-<programme start="20261231231000 +0000" stop="20270101010000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Camino A La Libertad</title></programme>
-<programme start="20270101010000 +0000" stop="20270101030000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Ellas Por Ellas</title></programme>
-<programme start="20270101030000 +0000" stop="20270101044500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Nuevo Amanecer</title></programme>
-<programme start="20261229020400 +0000" stop="20261229030500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
-<programme start="20261229030500 +0000" stop="20261229040500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261229040500 +0000" stop="20261229050600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos</title></programme>
-<programme start="20261229050600 +0000" stop="20261229055000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261229055000 +0000" stop="20261229063700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261229063700 +0000" stop="20261229072200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Sólo Contra El Mundo</title></programme>
-<programme start="20261229072200 +0000" stop="20261229080600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261229080600 +0000" stop="20261229085000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261229085000 +0000" stop="20261229093400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
-<programme start="20261229093400 +0000" stop="20261229100000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
-<programme start="20261229100000 +0000" stop="20261229104400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
-<programme start="20261229104400 +0000" stop="20261229114400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
-<programme start="20261229114400 +0000" stop="20261229124700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261229124700 +0000" stop="20261229134800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas: El Gran Diluvio</title></programme>
-<programme start="20261229134800 +0000" stop="20261229144800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261229144800 +0000" stop="20261229155000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261229155000 +0000" stop="20261229165200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261229165200 +0000" stop="20261229175200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos</title></programme>
-<programme start="20261229175200 +0000" stop="20261229185300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Solo Contra El Mundo: Cruce De Los Andes</title></programme>
-<programme start="20261229185300 +0000" stop="20261229195400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261229195400 +0000" stop="20261229205700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261229205700 +0000" stop="20261229215800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas Con Albert Lin</title></programme>
-<programme start="20261229215800 +0000" stop="20261229225800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Roma</title></programme>
-<programme start="20261229225800 +0000" stop="20261229235800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
-<programme start="20261229235800 +0000" stop="20261230005200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Identidades Desconocidas</title></programme>
-<programme start="20261230005200 +0000" stop="20261230015200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
-<programme start="20261230015200 +0000" stop="20261230025300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De La Biblia</title></programme>
-<programme start="20261230025300 +0000" stop="20261230035600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261230025300 +0000" stop="20261230035600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261230035600 +0000" stop="20261230045600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos El Desafìo</title></programme>
-<programme start="20261230045600 +0000" stop="20261230055600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261230055600 +0000" stop="20261230064300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261230064300 +0000" stop="20261230072700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Sólo Contra El Mundo</title></programme>
-<programme start="20261230072700 +0000" stop="20261230081100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261230081100 +0000" stop="20261230085500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261230085500 +0000" stop="20261230100000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
-<programme start="20261230100000 +0000" stop="20261230104400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
-<programme start="20261230104400 +0000" stop="20261230114400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
-<programme start="20261230114400 +0000" stop="20261230124700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261230124700 +0000" stop="20261230134700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas Con Albert Lin</title></programme>
-<programme start="20261230134700 +0000" stop="20261230144700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261230144700 +0000" stop="20261230154800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261230154800 +0000" stop="20261230165200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261230165200 +0000" stop="20261230175200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos El Desafìo</title></programme>
-<programme start="20261230175200 +0000" stop="20261230185300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Solo Contra El Mundo: Cruce De Los Andes</title></programme>
-<programme start="20261230185300 +0000" stop="20261230195400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261230195400 +0000" stop="20261230205700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261230205700 +0000" stop="20261230215900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas Con Albert Lin</title></programme>
-<programme start="20261230215900 +0000" stop="20261230225900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Roma</title></programme>
-<programme start="20261230225900 +0000" stop="20261230235800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
-<programme start="20261230235800 +0000" stop="20261231010100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
-<programme start="20261231010100 +0000" stop="20261231020100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
-<programme start="20261231020100 +0000" stop="20261231030200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Bombardeo En Oklahoma: La Revelacion</title></programme>
-<programme start="20261231020100 +0000" stop="20261231030200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Bombardeo En Oklahoma: La Revelacion</title></programme>
-<programme start="20261231030200 +0000" stop="20261231040100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos - Aventuras Extremas</title></programme>
-<programme start="20261231040100 +0000" stop="20261231050200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos El Desafìo</title></programme>
-<programme start="20261231050200 +0000" stop="20261231054600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261231054600 +0000" stop="20261231063300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261231063300 +0000" stop="20261231071700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Sólo Contra El Mundo</title></programme>
-<programme start="20261231071700 +0000" stop="20261231080100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261231080100 +0000" stop="20261231084500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261231084500 +0000" stop="20261231092900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
-<programme start="20261231092900 +0000" stop="20261231100000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
-<programme start="20261231100000 +0000" stop="20261231104700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
-<programme start="20261231104700 +0000" stop="20261231114700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
-<programme start="20261231114700 +0000" stop="20261231125100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261231125100 +0000" stop="20261231135100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas Con Albert Lin</title></programme>
-<programme start="20261231135100 +0000" stop="20261231145100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261231145100 +0000" stop="20261231155200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
-<programme start="20261231155200 +0000" stop="20261231165500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261231165500 +0000" stop="20261231175500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos El Desafìo</title></programme>
-<programme start="20261231175500 +0000" stop="20261231185200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Solo Contra El Mundo: Cruce De Los Andes</title></programme>
-<programme start="20261231185200 +0000" stop="20261231195400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
-<programme start="20261231195400 +0000" stop="20261231205700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
-<programme start="20261231205700 +0000" stop="20261231215700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas Con Albert Lin</title></programme>
-<programme start="20261231215700 +0000" stop="20261231225800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Roma</title></programme>
-<programme start="20261231225800 +0000" stop="20261231235900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
-<programme start="20261231235900 +0000" stop="20270101010100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tucci En Italia</title></programme>
-<programme start="20270101010100 +0000" stop="20270101020100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20270101020100 +0000" stop="20270101025900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Los Mejores Trenes De La Historia</title></programme>
-<programme start="20270101025900 +0000" stop="20270101040100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
-<programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
-<programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="NTN24.co@SD"><title lang="es">La Mañana</title></programme>
-<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
-<programme start="20261229210000 +0000" stop="20261229230000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde</title></programme>
-<programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
-<programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
-<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230060000 +0000" stop="20261230080000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
-<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="NTN24.co@SD"><title lang="es">La Mañana</title></programme>
-<programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
-<programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde</title></programme>
-<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
-<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
-<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231060000 +0000" stop="20261231080000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
-<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="NTN24.co@SD"><title lang="es">La Mañana</title></programme>
-<programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
-<programme start="20261231210000 +0000" stop="20261231230000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde</title></programme>
-<programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
-<programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
-<programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
-<programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
-<programme start="20261229030000 +0000" stop="20261229040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261229050000 +0000" stop="20261229060000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
-<programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
-<programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
-<programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
-<programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
-<programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
-<programme start="20261229013600 +0000" stop="20261229030900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229030900 +0000" stop="20261229043700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229043700 +0000" stop="20261229061400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229061400 +0000" stop="20261229074300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229074300 +0000" stop="20261229090000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229090000 +0000" stop="20261229104100 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229104100 +0000" stop="20261229121300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229121300 +0000" stop="20261229133900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229133900 +0000" stop="20261229151400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229151400 +0000" stop="20261229165000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229165000 +0000" stop="20261229193900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229193900 +0000" stop="20261229211700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229211700 +0000" stop="20261229225800 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261229225800 +0000" stop="20261230004100 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261230004100 +0000" stop="20261230021100 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
-<programme start="20261230021100 +0000" stop="20261230034500 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">40 y 20</title></programme>
+<programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">En Punto Con Enrique Acevedo</title></programme>
+<programme start="20270102050000 +0000" stop="20270102055000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
+<programme start="20270102055000 +0000" stop="20270102061500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Relatos Macabrones</title></programme>
+<programme start="20270102061500 +0000" stop="20270102080000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
+<programme start="20270102080000 +0000" stop="20270102120500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
+<programme start="20270102120500 +0000" stop="20270102134500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Cine Familiar I</title></programme>
+<programme start="20270102134500 +0000" stop="20270102153000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Cine Familiar II</title></programme>
+<programme start="20270102153000 +0000" stop="20270102171000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
+<programme start="20270102171000 +0000" stop="20270102185500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Chapulín Colorado</title></programme>
+<programme start="20270102185500 +0000" stop="20270102201000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
+<programme start="20270102201000 +0000" stop="20270102210500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Pantera</title></programme>
+<programme start="20270102210500 +0000" stop="20270102224500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270102224500 +0000" stop="20270103003000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Juego De Voces</title></programme>
+<programme start="20270103003000 +0000" stop="20270103012000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Ellas Soy Yo</title></programme>
+<programme start="20270103012000 +0000" stop="20270103021000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
+<programme start="20270103021000 +0000" stop="20270103030000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Querida Herencia</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
+<programme start="20270103050000 +0000" stop="20270103055000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Por Confirmar</title></programme>
+<programme start="20270103055000 +0000" stop="20270103061500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Relatos Macabrones</title></programme>
+<programme start="20270103061500 +0000" stop="20270103080000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
+<programme start="20270103080000 +0000" stop="20270103120500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
+<programme start="20270103120500 +0000" stop="20270103134500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Película Especial I</title></programme>
+<programme start="20270103134500 +0000" stop="20270103153000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Película Especial II</title></programme>
+<programme start="20270103153000 +0000" stop="20270103171000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
+<programme start="20270103171000 +0000" stop="20270103185500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Chavo</title></programme>
+<programme start="20270103185500 +0000" stop="20270103192000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tú Crees?</title></programme>
+<programme start="20270103192000 +0000" stop="20270103194500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Una Familia De Diez</title></programme>
+<programme start="20270103194500 +0000" stop="20270103201000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Más Vale Sola</title></programme>
+<programme start="20270103201000 +0000" stop="20270103210500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Pantera</title></programme>
+<programme start="20270103210500 +0000" stop="20270103224500 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270103224500 +0000" stop="20270104003000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Juego De Voces</title></programme>
+<programme start="20270104003000 +0000" stop="20270104012000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Ellas Soy Yo</title></programme>
+<programme start="20270104012000 +0000" stop="20270104021000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
+<programme start="20270104021000 +0000" stop="20270104030000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270104030000 +0000" stop="20270104050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Querida Herencia</title></programme>
+<programme start="20270104030000 +0000" stop="20270104050000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Querida Herencia</title></programme>
+<programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Laura Sin Censura</title></programme>
+<programme start="20270104060000 +0000" stop="20270104074000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
+<programme start="20270104074000 +0000" stop="20270104083000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
+<programme start="20270104083000 +0000" stop="20270104092000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
+<programme start="20270104092000 +0000" stop="20270104111000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mujer Casos De La Vida Real</title></programme>
+<programme start="20270104111000 +0000" stop="20270104120000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270104120000 +0000" stop="20270104130000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Las Noticias</title></programme>
+<programme start="20270104130000 +0000" stop="20270104150000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Despierta</title></programme>
+<programme start="20270104150000 +0000" stop="20270104155000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
+<programme start="20270104155000 +0000" stop="20270104164000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
+<programme start="20270104164000 +0000" stop="20270104173000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270104173000 +0000" stop="20270104182000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
+<programme start="20270104182000 +0000" stop="20270104191000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
+<programme start="20270104191000 +0000" stop="20270104200000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Como Dice El Dicho</title></programme>
+<programme start="20270104200000 +0000" stop="20270104220000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">El Chavo</title></programme>
+<programme start="20270104220000 +0000" stop="20270104234000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Mi Corazón Es Tuyo</title></programme>
+<programme start="20270104234000 +0000" stop="20270105003000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Infinito Amor</title></programme>
+<programme start="20270105003000 +0000" stop="20270105012000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">La Rosa De Guadalupe</title></programme>
+<programme start="20270105012000 +0000" stop="20270105021000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Tan Cerca De Ti, Nace El Amor</title></programme>
+<programme start="20270105021000 +0000" stop="20270105030000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Guardián De Mi Vida</title></programme>
+<programme start="20270105030000 +0000" stop="20270105040000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Una Familia De Diez</title></programme>
+<programme start="20270105040000 +0000" stop="20270105043000 +0000" channel="LasEstrellasLatinAmerica.mx@SD"><title lang="es">Una Familia De Diez</title></programme>
+<programme start="20270102034000 +0000" stop="20270102052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Papá Navidad</title></programme>
+<programme start="20270102052000 +0000" stop="20270102070000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Príncipe Para La Navidad</title></programme>
+<programme start="20270102070000 +0000" stop="20270102083000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Feliz Navidad Real</title></programme>
+<programme start="20270102083000 +0000" stop="20270102100000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Temporada De Amor</title></programme>
+<programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
+<programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Navidad En Familia</title></programme>
+<programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
+<programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
+<programme start="20270102140000 +0000" stop="20270102153000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Los Doce Árboles De Navidad</title></programme>
+<programme start="20270102153000 +0000" stop="20270102170000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Papá Navidad</title></programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
+<programme start="20270102180000 +0000" stop="20270102193000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Príncipe Para La Navidad</title></programme>
+<programme start="20270102193000 +0000" stop="20270102210000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Feliz Navidad Real</title></programme>
+<programme start="20270102210000 +0000" stop="20270102224000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Había Una Vez En Navidad</title></programme>
+<programme start="20270102224000 +0000" stop="20270103002000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">El Regalo Menos Pensado</title></programme>
+<programme start="20270103002000 +0000" stop="20270103020000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Con Mi Ex</title></programme>
+<programme start="20270103020000 +0000" stop="20270103034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Encontrando El Amor En San Antonio</title></programme>
+<programme start="20270103034000 +0000" stop="20270103052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Acción Para Navidad</title></programme>
+<programme start="20270103034000 +0000" stop="20270103052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Acción Para Navidad</title></programme>
+<programme start="20270103052000 +0000" stop="20270103070000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Navidad Inesperada</title></programme>
+<programme start="20270103070000 +0000" stop="20270103083000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">El Regalo Menos Pensado</title></programme>
+<programme start="20270103083000 +0000" stop="20270103100000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Encontrando El Amor En San Antonio</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Dulce Amor Para Navidad</title></programme>
+<programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
+<programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
+<programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
+<programme start="20270103140000 +0000" stop="20270103153000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Acción Para Navidad</title></programme>
+<programme start="20270103153000 +0000" stop="20270103170000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">El Regalo Menos Pensado</title></programme>
+<programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Dulce Amor Para Navidad</title></programme>
+<programme start="20270103180000 +0000" stop="20270103193000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Con Mi Ex</title></programme>
+<programme start="20270103193000 +0000" stop="20270103210000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Una Navidad Inesperada</title></programme>
+<programme start="20270103210000 +0000" stop="20270103224000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Cuatro Navidades Y Un Amor</title></programme>
+<programme start="20270103224000 +0000" stop="20270104002000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Amor Y Dulces</title></programme>
+<programme start="20270104002000 +0000" stop="20270104020000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Encontrando El Amor En San Antonio</title></programme>
+<programme start="20270104020000 +0000" stop="20270104035000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Romance Escurridizo</title></programme>
+<programme start="20270104035000 +0000" stop="20270104052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Concurso De Navidad</title></programme>
+<programme start="20270104035000 +0000" stop="20270104052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Concurso De Navidad</title></programme>
+<programme start="20270104052000 +0000" stop="20270104065000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">El Regalo De Navidad</title></programme>
+<programme start="20270104065000 +0000" stop="20270104082000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Navidad Amor Y Dulces</title></programme>
+<programme start="20270104082000 +0000" stop="20270104100000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Romance Escurridizo</title></programme>
+<programme start="20270104100000 +0000" stop="20270104110000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
+<programme start="20270104110000 +0000" stop="20270104120000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
+<programme start="20270104120000 +0000" stop="20270104130000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
+<programme start="20270104130000 +0000" stop="20270104140000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Infomerciales</title></programme>
+<programme start="20270104140000 +0000" stop="20270104153000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Cuatro Navidades Y Un Amor</title></programme>
+<programme start="20270104153000 +0000" stop="20270104170000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Reservación Para Navidad</title></programme>
+<programme start="20270104170000 +0000" stop="20270104180000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Amor En Navidad</title></programme>
+<programme start="20270104180000 +0000" stop="20270104193000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Concurso De Navidad</title></programme>
+<programme start="20270104193000 +0000" stop="20270104210000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">El Regalo De Navidad</title></programme>
+<programme start="20270104210000 +0000" stop="20270104224000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Un Romance Escurridizo</title></programme>
+<programme start="20270104224000 +0000" stop="20270105002000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Estafa De Santa</title></programme>
+<programme start="20270105002000 +0000" stop="20270105020000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">La Magia De La Navidad</title></programme>
+<programme start="20270105020000 +0000" stop="20270105034000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Cuatro Navidades Y Un Amor</title></programme>
+<programme start="20270105034000 +0000" stop="20270105052000 +0000" channel="LifetimeLatinAmerica.us@Panregional"><title lang="es">Papá Navidad</title></programme>
+<programme start="20270102030000 +0000" stop="20270102045500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Laggies</title></programme>
+<programme start="20270102045500 +0000" stop="20270102070000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Virginia</title></programme>
+<programme start="20270102070000 +0000" stop="20270102081500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Lee Mis Labios</title></programme>
+<programme start="20270102081500 +0000" stop="20270102101000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Laggies</title></programme>
+<programme start="20270102101000 +0000" stop="20270102120000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Buenas Noches Y Buena Suerte</title></programme>
+<programme start="20270102120000 +0000" stop="20270102134500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Pacto Nupcial</title></programme>
+<programme start="20270102134500 +0000" stop="20270102154500 +0000" channel="MultiPremier.mx@SD"><title lang="es">El Amor Más Allá Del Tiempo</title></programme>
+<programme start="20270102154500 +0000" stop="20270102173500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Mi Vecino Adolf</title></programme>
+<programme start="20270102173500 +0000" stop="20270102193000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Yo Soy Zlatan</title></programme>
+<programme start="20270102193000 +0000" stop="20270102211500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Pacto Nupcial</title></programme>
+<programme start="20270102211500 +0000" stop="20270102231500 +0000" channel="MultiPremier.mx@SD"><title lang="es">El Amor Más Allá Del Tiempo</title></programme>
+<programme start="20270102231500 +0000" stop="20270103010500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Mi Vecino Adolf</title></programme>
+<programme start="20270103010500 +0000" stop="20270103030000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Yo Soy Zlatan</title></programme>
+<programme start="20270103030000 +0000" stop="20270103050500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Gracias Por Compartir</title></programme>
+<programme start="20270103030000 +0000" stop="20270103050500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Gracias Por Compartir</title></programme>
+<programme start="20270103050500 +0000" stop="20270103070500 +0000" channel="MultiPremier.mx@SD"><title lang="es">En La Playa De Chesil</title></programme>
+<programme start="20270103070500 +0000" stop="20270103083500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Estilo De Vida</title></programme>
+<programme start="20270103083500 +0000" stop="20270103101500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Pacto Nupcial</title></programme>
+<programme start="20270103101500 +0000" stop="20270103120000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Yo Soy Zlatan</title></programme>
+<programme start="20270103120000 +0000" stop="20270103134000 +0000" channel="MultiPremier.mx@SD"><title lang="es">El 4° Mosquetero</title></programme>
+<programme start="20270103134000 +0000" stop="20270103152500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Avalancha De Amor</title></programme>
+<programme start="20270103152500 +0000" stop="20270103174500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Camino De Fe</title></programme>
+<programme start="20270103174500 +0000" stop="20270103193500 +0000" channel="MultiPremier.mx@SD"><title lang="es">La Portera</title></programme>
+<programme start="20270103193500 +0000" stop="20270103211500 +0000" channel="MultiPremier.mx@SD"><title lang="es">El 4° Mosquetero</title></programme>
+<programme start="20270103211500 +0000" stop="20270103225500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Avalancha De Amor</title></programme>
+<programme start="20270103225500 +0000" stop="20270104011500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Camino De Fe</title></programme>
+<programme start="20270104011500 +0000" stop="20270104030000 +0000" channel="MultiPremier.mx@SD"><title lang="es">La Portera</title></programme>
+<programme start="20270104030000 +0000" stop="20270104045000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Ithaca</title></programme>
+<programme start="20270104030000 +0000" stop="20270104045000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Ithaca</title></programme>
+<programme start="20270104045000 +0000" stop="20270104064000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Ithaca</title></programme>
+<programme start="20270104064000 +0000" stop="20270104080500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Engañada</title></programme>
+<programme start="20270104080500 +0000" stop="20270104094500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Avalancha De Amor</title></programme>
+<programme start="20270104094500 +0000" stop="20270104120000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Un Camino De Fe</title></programme>
+<programme start="20270104120000 +0000" stop="20270104140500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Más Allá Del Tiempo</title></programme>
+<programme start="20270104140500 +0000" stop="20270104155000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Mi Vecino Adolf</title></programme>
+<programme start="20270104155000 +0000" stop="20270104173000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Gran Piano</title></programme>
+<programme start="20270104173000 +0000" stop="20270104193000 +0000" channel="MultiPremier.mx@SD"><title lang="es">La Conversación</title></programme>
+<programme start="20270104193000 +0000" stop="20270104213500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Más Allá Del Tiempo</title></programme>
+<programme start="20270104213500 +0000" stop="20270104232000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Mi Vecino Adolf</title></programme>
+<programme start="20270104232000 +0000" stop="20270105010000 +0000" channel="MultiPremier.mx@SD"><title lang="es">Gran Piano</title></programme>
+<programme start="20270105010000 +0000" stop="20270105030000 +0000" channel="MultiPremier.mx@SD"><title lang="es">La Conversación</title></programme>
+<programme start="20270105030000 +0000" stop="20270105044500 +0000" channel="MultiPremier.mx@SD"><title lang="es">Misión Siria</title></programme>
+<programme start="20270102040800 +0000" stop="20270102050800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos</title></programme>
+<programme start="20270102050800 +0000" stop="20270102055200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270102055200 +0000" stop="20270102063900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270102063900 +0000" stop="20270102072300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Sólo Contra El Mundo</title></programme>
+<programme start="20270102072300 +0000" stop="20270102080700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270102080700 +0000" stop="20270102085100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270102085100 +0000" stop="20270102093600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
+<programme start="20270102093600 +0000" stop="20270102100000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
+<programme start="20270102100000 +0000" stop="20270102111800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Perdidas Con Albert Lin</title></programme>
+<programme start="20270102111800 +0000" stop="20270102121800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
+<programme start="20270102121800 +0000" stop="20270102132200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270102132200 +0000" stop="20270102142200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Encontradas Con Albert Lin</title></programme>
+<programme start="20270102142200 +0000" stop="20270102152200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270102152200 +0000" stop="20270102162300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270102162300 +0000" stop="20270102171900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos - Aventuras Extremas</title></programme>
+<programme start="20270102171900 +0000" stop="20270102181800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Dra K: Animales Exóticos</title></programme>
+<programme start="20270102181800 +0000" stop="20270102191400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Leon</title></programme>
+<programme start="20270102191400 +0000" stop="20270102201000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Leon</title></programme>
+<programme start="20270102201000 +0000" stop="20270102210500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Leon</title></programme>
+<programme start="20270102210500 +0000" stop="20270102213900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Viaje A Traves De La Selva: El Ferrocarril China-Laos</title></programme>
+<programme start="20270102213900 +0000" stop="20270102221300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Viaje A Traves De La Selva: El Ferrocarril China-Laos</title></programme>
+<programme start="20270102221300 +0000" stop="20270102235900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">La Historia De Silyan</title></programme>
+<programme start="20270102235900 +0000" stop="20270103010100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Huracan Katrina</title></programme>
+<programme start="20270103010100 +0000" stop="20270103020400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Reinas Del Mundo Animal</title></programme>
+<programme start="20270103020400 +0000" stop="20270103030000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secretos De Los Pulpos</title></programme>
+<programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
+<programme start="20270103050100 +0000" stop="20270103054500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270103054500 +0000" stop="20270103063200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270103063200 +0000" stop="20270103071700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Sólo Contra El Mundo</title></programme>
+<programme start="20270103071700 +0000" stop="20270103080100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270103080100 +0000" stop="20270103084500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270103084500 +0000" stop="20270103092900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
+<programme start="20270103092900 +0000" stop="20270103100000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
+<programme start="20270103100000 +0000" stop="20270103105800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
+<programme start="20270103105800 +0000" stop="20270103120100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270103120100 +0000" stop="20270103130200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secretos De La Biblia Con Albert Lin</title></programme>
+<programme start="20270103130200 +0000" stop="20270103140200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270103140200 +0000" stop="20270103150300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270103150300 +0000" stop="20270103160700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
+<programme start="20270103160700 +0000" stop="20270103170700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Parques Nacionales De Estados Unidos</title></programme>
+<programme start="20270103170700 +0000" stop="20270103181400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secretos De Las Abejas</title></programme>
+<programme start="20270103181400 +0000" stop="20270103191600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secretos De Las Abejas</title></programme>
+<programme start="20270103191600 +0000" stop="20270103201700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Guepardos De Cerca Con Bertie Gregory</title></programme>
+<programme start="20270103201700 +0000" stop="20270103211800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tiburones De Cerca Con Bertie Gregory: Tiburon Martillo</title></programme>
+<programme start="20270103211800 +0000" stop="20270103221900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Expedicion</title></programme>
+<programme start="20270103221900 +0000" stop="20270103231900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Lobos De Cerca Con Bertie Gregory</title></programme>
+<programme start="20270103231900 +0000" stop="20270104005900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Billy Y Molly</title></programme>
+<programme start="20270104005900 +0000" stop="20270104014900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Animales Excentricos</title></programme>
+<programme start="20270104014900 +0000" stop="20270104023700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Animales Excentricos</title></programme>
+<programme start="20270104023700 +0000" stop="20270104032900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Animales Excentricos</title></programme>
+<programme start="20270104032900 +0000" stop="20270104042400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270104032900 +0000" stop="20270104042400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270104042400 +0000" stop="20270104050800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270104050800 +0000" stop="20270104055500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270104055500 +0000" stop="20270104063900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Sólo Contra El Mundo</title></programme>
+<programme start="20270104063900 +0000" stop="20270104072300 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270104072300 +0000" stop="20270104080700 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270104080700 +0000" stop="20270104085100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
+<programme start="20270104085100 +0000" stop="20270104091400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
+<programme start="20270104091400 +0000" stop="20270104093600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
+<programme start="20270104093600 +0000" stop="20270104100000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
+<programme start="20270104100000 +0000" stop="20270104111200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Egipto</title></programme>
+<programme start="20270104111200 +0000" stop="20270104114500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Hacia Lo Desconocido</title></programme>
+<programme start="20270104114500 +0000" stop="20270104124900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270104124900 +0000" stop="20270104134900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secretos De La Biblia Con Albert Lin</title></programme>
+<programme start="20270104134900 +0000" stop="20270104145000 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270104145000 +0000" stop="20270104155100 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto: Madrid</title></programme>
+<programme start="20270104155100 +0000" stop="20270104165200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
+<programme start="20270104165200 +0000" stop="20270104175200 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos</title></programme>
+<programme start="20270104175200 +0000" stop="20270104185400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Solo Contra El Mundo: Cruce De Los Andes</title></programme>
+<programme start="20270104185400 +0000" stop="20270104195400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Mayday: Catástrofes Aéreas</title></programme>
+<programme start="20270104195400 +0000" stop="20270104205800 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Secreto En Los Océanos</title></programme>
+<programme start="20270104205800 +0000" stop="20270104215900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Ciudades Encontradas Con Albert Lin</title></programme>
+<programme start="20270104215900 +0000" stop="20270104225900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Tesoros Perdidos De Roma</title></programme>
+<programme start="20270104225900 +0000" stop="20270104235900 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
+<programme start="20270104235900 +0000" stop="20270105010400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Contrabandistas Con Mariana Van Zeller</title></programme>
+<programme start="20270105010400 +0000" stop="20270105020400 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Alerta Aeropuerto</title></programme>
+<programme start="20270105020400 +0000" stop="20270105030500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Traficantes</title></programme>
+<programme start="20270105030500 +0000" stop="20270105040500 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Gordon Ramsay: Sabores Extremos</title></programme>
+<programme start="20270105040500 +0000" stop="20270105050600 +0000" channel="NationalGeographicLatinAmerica.us@Panregional"><title lang="es">Salvajemente Famosos</title></programme>
+<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
+<programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
+<programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="NTN24.co@SD"><title lang="es">Mujeres De Ataque</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="NTN24.co@SD"><title lang="es">Click Verde</title></programme>
+<programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="NTN24.co@SD"><title lang="es">Exclusivas Ntn24</title></programme>
+<programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="NTN24.co@SD"><title lang="es">Lo Mejor De Efecto Naím</title></programme>
+<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="NTN24.co@SD"><title lang="es">Click Verde</title></programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde Fds</title></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="NTN24.co@SD"><title lang="es">Mesa De Periodistas</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="NTN24.co@SD"><title lang="es">Razón De Estado</title></programme>
+<programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="NTN24.co@SD"><title lang="es">Nuestra Tele Deportes</title></programme>
+<programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="NTN24.co@SD"><title lang="es">Lo Mejor De Efecto Naím</title></programme>
+<programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="NTN24.co@SD"><title lang="es">Click Verde</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="NTN24.co@SD"><title lang="es">Nuestra Tele Deportes</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="NTN24.co@SD"><title lang="es">Nuestra Tele Deportes</title></programme>
+<programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="NTN24.co@SD"><title lang="es">Exclusivas Ntn24</title></programme>
+<programme start="20270103060000 +0000" stop="20270103080000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde Sábado</title></programme>
+<programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270103090000 +0000" stop="20270103100000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="NTN24.co@SD"><title lang="es">Nuestra Tele Deportes</title></programme>
+<programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="NTN24.co@SD"><title lang="es">Exclusivas Ntn24</title></programme>
+<programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="NTN24.co@SD"><title lang="es">Razón De Estado</title></programme>
+<programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="NTN24.co@SD"><title lang="es">Click Verde</title></programme>
+<programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="NTN24.co@SD"><title lang="es">Cómo Están? Los Protagonistas</title></programme>
+<programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270103180000 +0000" stop="20270103200000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
+<programme start="20270103200000 +0000" stop="20270103210000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270103210000 +0000" stop="20270103230000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde Fds</title></programme>
+<programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="NTN24.co@SD"><title lang="es">Mesa De Periodistas</title></programme>
+<programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="NTN24.co@SD"><title lang="es">Razón De Estado</title></programme>
+<programme start="20270104000000 +0000" stop="20270104010000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270104010000 +0000" stop="20270104020000 +0000" channel="NTN24.co@SD"><title lang="es">Nuestra Tele Deportes</title></programme>
+<programme start="20270104020000 +0000" stop="20270104030000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270104030000 +0000" stop="20270104033000 +0000" channel="NTN24.co@SD"><title lang="es">Cómo Están? Los Protagonistas</title></programme>
+<programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="NTN24.co@SD"><title lang="es">Razón De Estado</title></programme>
+<programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="NTN24.co@SD"><title lang="es">Razón De Estado</title></programme>
+<programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="NTN24.co@SD"><title lang="es">Lo Mejor De Efecto Naím</title></programme>
+<programme start="20270104050000 +0000" stop="20270104070000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde Lunes</title></programme>
+<programme start="20270104070000 +0000" stop="20270104073000 +0000" channel="NTN24.co@SD"><title lang="es">Lo Mejor De Efecto Naím</title></programme>
+<programme start="20270104073000 +0000" stop="20270104080000 +0000" channel="NTN24.co@SD"><title lang="es">Click Verde</title></programme>
+<programme start="20270104080000 +0000" stop="20270104090000 +0000" channel="NTN24.co@SD"><title lang="es">Nuestra Tele Deportes</title></programme>
+<programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="NTN24.co@SD"><title lang="es">Cómo Están? Los Protagonistas</title></programme>
+<programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270104100000 +0000" stop="20270104110000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270104110000 +0000" stop="20270104120000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270104120000 +0000" stop="20270104123000 +0000" channel="NTN24.co@SD"><title lang="es">Razón De Estado</title></programme>
+<programme start="20270104123000 +0000" stop="20270104130000 +0000" channel="NTN24.co@SD"><title lang="es">Mesa De Periodistas</title></programme>
+<programme start="20270104130000 +0000" stop="20270104140000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
+<programme start="20270104140000 +0000" stop="20270104143000 +0000" channel="NTN24.co@SD"><title lang="es">Cómo Están? Los Protagonistas</title></programme>
+<programme start="20270104143000 +0000" stop="20270104150000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270104150000 +0000" stop="20270104170000 +0000" channel="NTN24.co@SD"><title lang="es">La Mañana</title></programme>
+<programme start="20270104170000 +0000" stop="20270104190000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270104190000 +0000" stop="20270104210000 +0000" channel="NTN24.co@SD"><title lang="es">Club De Prensa</title></programme>
+<programme start="20270104210000 +0000" stop="20270104230000 +0000" channel="NTN24.co@SD"><title lang="es">La Tarde</title></programme>
+<programme start="20270104230000 +0000" stop="20270105000000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270105000000 +0000" stop="20270105010000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270105010000 +0000" stop="20270105020000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo Usa</title></programme>
+<programme start="20270105020000 +0000" stop="20270105030000 +0000" channel="NTN24.co@SD"><title lang="es">El Punto Clave De La Noticia</title></programme>
+<programme start="20270105030000 +0000" stop="20270105040000 +0000" channel="NTN24.co@SD"><title lang="es">El Informativo</title></programme>
+<programme start="20270105040000 +0000" stop="20270105050000 +0000" channel="NTN24.co@SD"><title lang="es">La Noche</title></programme>
+<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103070000 +0000" stop="20270103080000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103090000 +0000" stop="20270103100000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103140000 +0000" stop="20270103150000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270103200000 +0000" stop="20270103210000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270104000000 +0000" stop="20270104010000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270104010000 +0000" stop="20270104020000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270104020000 +0000" stop="20270104030000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104030000 +0000" stop="20270104040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104060000 +0000" stop="20270104070000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104070000 +0000" stop="20270104080000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270104080000 +0000" stop="20270104090000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270104090000 +0000" stop="20270104100000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270104100000 +0000" stop="20270104110000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270104110000 +0000" stop="20270104120000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270104120000 +0000" stop="20270104130000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104130000 +0000" stop="20270104140000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270104140000 +0000" stop="20270104150000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270104150000 +0000" stop="20270104160000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270104160000 +0000" stop="20270104170000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270104170000 +0000" stop="20270104180000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270104180000 +0000" stop="20270104190000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270104190000 +0000" stop="20270104200000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270104200000 +0000" stop="20270104210000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270104210000 +0000" stop="20270104220000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Un Mundo Maravilloso</title></programme>
+<programme start="20270104220000 +0000" stop="20270104230000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Bahar</title></programme>
+<programme start="20270104230000 +0000" stop="20270105000000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270105000000 +0000" stop="20270105010000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270105010000 +0000" stop="20270105020000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Tres Hermanas</title></programme>
+<programme start="20270105020000 +0000" stop="20270105030000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">La Chica Del Momento</title></programme>
+<programme start="20270105030000 +0000" stop="20270105040000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Corona De Lagrimas</title></programme>
+<programme start="20270105040000 +0000" stop="20270105050000 +0000" channel="PasionesLatinAmerica.us@SD"><title lang="es">Rosa Diamante</title></programme>
+<programme start="20270102030000 +0000" stop="20270102043300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102043300 +0000" stop="20270102060400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102060400 +0000" stop="20270102074800 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102074800 +0000" stop="20270102090000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102090000 +0000" stop="20270102102800 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102102800 +0000" stop="20270102115700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102115700 +0000" stop="20270102133800 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102133800 +0000" stop="20270102150900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102150900 +0000" stop="20270102164100 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102164100 +0000" stop="20270102181400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102181400 +0000" stop="20270102194900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102194900 +0000" stop="20270102213000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102213000 +0000" stop="20270102230600 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102230600 +0000" stop="20270103004200 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103004200 +0000" stop="20270103021800 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103021800 +0000" stop="20270103035600 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103035600 +0000" stop="20270103053400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103035600 +0000" stop="20270103053400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103053400 +0000" stop="20270103071300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103071300 +0000" stop="20270103090000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103090000 +0000" stop="20270103102500 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103102500 +0000" stop="20270103115300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103115300 +0000" stop="20270103132300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103132300 +0000" stop="20270103145400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103145400 +0000" stop="20270103162700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103162700 +0000" stop="20270103180400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103180400 +0000" stop="20270103193700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103193700 +0000" stop="20270103211200 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103211200 +0000" stop="20270103224800 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270103224800 +0000" stop="20270104001900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104001900 +0000" stop="20270104015500 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104015500 +0000" stop="20270104033200 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104033200 +0000" stop="20270104050300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104033200 +0000" stop="20270104050300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104050300 +0000" stop="20270104064000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104064000 +0000" stop="20270104081900 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104081900 +0000" stop="20270104090000 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104090000 +0000" stop="20270104103700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104103700 +0000" stop="20270104121700 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104121700 +0000" stop="20270104135300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104135300 +0000" stop="20270104153500 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104153500 +0000" stop="20270104170300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104170300 +0000" stop="20270104184200 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104184200 +0000" stop="20270104202300 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104202300 +0000" stop="20270104220400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104220400 +0000" stop="20270104234100 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270104234100 +0000" stop="20270105010400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270105010400 +0000" stop="20270105030200 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270105030200 +0000" stop="20270105043400 +0000" channel="PenthouseTV.us@SD"><title lang="es">Penthouse</title></programme>
+<programme start="20270102041700 +0000" stop="20270102044100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102044100 +0000" stop="20270102050700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102050700 +0000" stop="20270102053200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102053200 +0000" stop="20270102055700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102055700 +0000" stop="20270102062000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102062000 +0000" stop="20270102073400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102073400 +0000" stop="20270102082300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102082300 +0000" stop="20270102090000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102090000 +0000" stop="20270102102100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102102100 +0000" stop="20270102104700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102104700 +0000" stop="20270102111300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102111300 +0000" stop="20270102113800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102113800 +0000" stop="20270102120400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102120400 +0000" stop="20270102122800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102122800 +0000" stop="20270102125200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102125200 +0000" stop="20270102141700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102141700 +0000" stop="20270102154200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102154200 +0000" stop="20270102160800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102160800 +0000" stop="20270102163100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102163100 +0000" stop="20270102165400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102165400 +0000" stop="20270102171800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102171800 +0000" stop="20270102174200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102174200 +0000" stop="20270102182700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102182700 +0000" stop="20270102185300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102185300 +0000" stop="20270102191800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102191800 +0000" stop="20270102194200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102194200 +0000" stop="20270102200600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102200600 +0000" stop="20270102203200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102203200 +0000" stop="20270102205600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102205600 +0000" stop="20270102212000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102212000 +0000" stop="20270102214600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102214600 +0000" stop="20270102224200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102224200 +0000" stop="20270102230400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102230400 +0000" stop="20270102232800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102232800 +0000" stop="20270102235200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102235200 +0000" stop="20270103001800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103001800 +0000" stop="20270103004300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103004300 +0000" stop="20270103014000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103014000 +0000" stop="20270103020600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103020600 +0000" stop="20270103025100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103025100 +0000" stop="20270103031500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103031500 +0000" stop="20270103034000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103034000 +0000" stop="20270103040300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103040300 +0000" stop="20270103042700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103040300 +0000" stop="20270103042700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103042700 +0000" stop="20270103045100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103045100 +0000" stop="20270103061500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103061500 +0000" stop="20270103070400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103070400 +0000" stop="20270103075900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103075900 +0000" stop="20270103083300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103083300 +0000" stop="20270103090000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103090000 +0000" stop="20270103102300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103102300 +0000" stop="20270103104900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103104900 +0000" stop="20270103111400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103111400 +0000" stop="20270103113700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103113700 +0000" stop="20270103120300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103120300 +0000" stop="20270103122600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103122600 +0000" stop="20270103125000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103125000 +0000" stop="20270103134700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103134700 +0000" stop="20270103150900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103150900 +0000" stop="20270103153500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103153500 +0000" stop="20270103155800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103155800 +0000" stop="20270103162200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103162200 +0000" stop="20270103164600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103164600 +0000" stop="20270103171000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103171000 +0000" stop="20270103173600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103173600 +0000" stop="20270103180200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103180200 +0000" stop="20270103182700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103182700 +0000" stop="20270103185100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103185100 +0000" stop="20270103191600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103191600 +0000" stop="20270103194000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103194000 +0000" stop="20270103200500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103200500 +0000" stop="20270103202800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103202800 +0000" stop="20270103205400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103205400 +0000" stop="20270103221700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103221700 +0000" stop="20270103224100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103224100 +0000" stop="20270103230500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103230500 +0000" stop="20270103233000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103233000 +0000" stop="20270103235400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270103235400 +0000" stop="20270104002000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104002000 +0000" stop="20270104014300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104014300 +0000" stop="20270104020200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104020200 +0000" stop="20270104023000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104023000 +0000" stop="20270104025800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104025800 +0000" stop="20270104032500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104032500 +0000" stop="20270104034800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104034800 +0000" stop="20270104041300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104041300 +0000" stop="20270104043700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104041300 +0000" stop="20270104043700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104043700 +0000" stop="20270104050300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104050300 +0000" stop="20270104052400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104052400 +0000" stop="20270104054900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104054900 +0000" stop="20270104061300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104061300 +0000" stop="20270104073400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104073400 +0000" stop="20270104081900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104081900 +0000" stop="20270104090000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104090000 +0000" stop="20270104102400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104102400 +0000" stop="20270104105000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104105000 +0000" stop="20270104111500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104111500 +0000" stop="20270104114100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104114100 +0000" stop="20270104120400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104120400 +0000" stop="20270104122900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104122900 +0000" stop="20270104125100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104125100 +0000" stop="20270104141600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104141600 +0000" stop="20270104154000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104154000 +0000" stop="20270104160200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104160200 +0000" stop="20270104162700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104162700 +0000" stop="20270104164900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104164900 +0000" stop="20270104171200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104171200 +0000" stop="20270104173400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104173400 +0000" stop="20270104175500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104175500 +0000" stop="20270104182100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104182100 +0000" stop="20270104184600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104184600 +0000" stop="20270104190800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104190800 +0000" stop="20270104193000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104193000 +0000" stop="20270104195200 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104195200 +0000" stop="20270104201400 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104201400 +0000" stop="20270104204000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104204000 +0000" stop="20270104210300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104210300 +0000" stop="20270104222500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104222500 +0000" stop="20270104224700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104224700 +0000" stop="20270104231000 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104231000 +0000" stop="20270104233500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104233500 +0000" stop="20270104235700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270104235700 +0000" stop="20270105001800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105001800 +0000" stop="20270105003900 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105003900 +0000" stop="20270105015300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105015300 +0000" stop="20270105020700 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105020700 +0000" stop="20270105023300 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105023300 +0000" stop="20270105025600 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105025600 +0000" stop="20270105031800 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105031800 +0000" stop="20270105034100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105034100 +0000" stop="20270105040500 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270105040500 +0000" stop="20270105043100 +0000" channel="PlayboyTVLatinAmerica.us@SD"><title lang="es">Playboy (Adquiere 5 Canales Adultos por 30.900 mes,llama YA)</title></programme>
+<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Novia Para Dos</title></programme>
+<programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Francisco El Matemático</title></programme>
+<programme start="20270102080000 +0000" stop="20270102130000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Chepe Fortuna</title></programme>
+<programme start="20270102130000 +0000" stop="20270102180000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Regreso A La Guaca</title></programme>
+<programme start="20270102180000 +0000" stop="20270102230000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Novia Para Dos</title></programme>
+<programme start="20270102230000 +0000" stop="20270103040000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Francisco El Matemático</title></programme>
+<programme start="20270103040000 +0000" stop="20270103090000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270103040000 +0000" stop="20270103090000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270103090000 +0000" stop="20270103130000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Novia Para Dos</title></programme>
+<programme start="20270103130000 +0000" stop="20270103180000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Francisco El Matemático</title></programme>
+<programme start="20270103180000 +0000" stop="20270103230000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270103230000 +0000" stop="20270104040000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Regreso A La Guaca</title></programme>
+<programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270104050000 +0000" stop="20270104090000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270104090000 +0000" stop="20270104100000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Regreso A La Guaca</title></programme>
+<programme start="20270104100000 +0000" stop="20270104110000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270104110000 +0000" stop="20270104120000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Novia Para Dos</title></programme>
+<programme start="20270104120000 +0000" stop="20270104130000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270104130000 +0000" stop="20270104140000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Francisco El Matemático</title></programme>
+<programme start="20270104140000 +0000" stop="20270104150000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Chepe Fortuna</title></programme>
+<programme start="20270104150000 +0000" stop="20270104160000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Regreso A La Guaca</title></programme>
+<programme start="20270104160000 +0000" stop="20270104170000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270104170000 +0000" stop="20270104180000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Novia Para Dos</title></programme>
+<programme start="20270104180000 +0000" stop="20270104190000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270104190000 +0000" stop="20270104200000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Francisco El Matemático</title></programme>
+<programme start="20270104200000 +0000" stop="20270104210000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Chepe Fortuna</title></programme>
+<programme start="20270104210000 +0000" stop="20270104220000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Regreso A La Guaca</title></programme>
+<programme start="20270104220000 +0000" stop="20270104230000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270104230000 +0000" stop="20270105000000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Novia Para Dos</title></programme>
+<programme start="20270105000000 +0000" stop="20270105010000 +0000" channel="RCNNovelas.co@SD"><title lang="es">El Joe</title></programme>
+<programme start="20270105010000 +0000" stop="20270105020000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Francisco El Matemático</title></programme>
+<programme start="20270105020000 +0000" stop="20270105030000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Chepe Fortuna</title></programme>
+<programme start="20270105030000 +0000" stop="20270105040000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Regreso A La Guaca</title></programme>
+<programme start="20270105040000 +0000" stop="20270105050000 +0000" channel="RCNNovelas.co@SD"><title lang="es">Así Es La Vida</title></programme>
+<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="RedPlus.co@SD"><title lang="es">Contenido Red+</title></programme>
+<programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="RedPlus.co@SD"><title lang="es">Extraordinario</title></programme>
+<programme start="20270102060000 +0000" stop="20270102110000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270102110000 +0000" stop="20270102120000 +0000" channel="RedPlus.co@SD"><title lang="es">Canticuentos</title></programme>
+<programme start="20270102120000 +0000" stop="20270102130000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="RedPlus.co@SD"><title lang="es">En Vivo - Madrugon GranSan</title></programme>
+<programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="RedPlus.co@SD"><title lang="es">AGROAPASIONADOS</title></programme>
+<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="RedPlus.co@SD"><title lang="es">Canticuentos</title></programme>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="RedPlus.co@SD"><title lang="es">Extraordinario</title></programme>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="RedPlus.co@SD"><title lang="es">Enlaces</title></programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="RedPlus.co@SD"><title lang="es">Enlaces</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="RedPlus.co@SD"><title lang="es">Escapate DW</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="RedPlus.co@SD"><title lang="es">Informativo Insignia</title></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="RedPlus.co@SD"><title lang="es">EUROMAX</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="RedPlus.co@SD"><title lang="es">Podcast Te Lo Dice Cuervo</title></programme>
+<programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="RedPlus.co@SD"><title lang="es">Extraordinario</title></programme>
+<programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="RedPlus.co@SD"><title lang="es">Especiales Red+</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="RedPlus.co@SD"><title lang="es">Enlaces</title></programme>
+<programme start="20270103020000 +0000" stop="20270103033000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270103033000 +0000" stop="20270103043000 +0000" channel="RedPlus.co@SD"><title lang="es">+Kotikas</title></programme>
+<programme start="20270103033000 +0000" stop="20270103043000 +0000" channel="RedPlus.co@SD"><title lang="es">+Kotikas</title></programme>
+<programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="RedPlus.co@SD"><title lang="es">Contenido Red+</title></programme>
+<programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="RedPlus.co@SD"><title lang="es">Extraordinario</title></programme>
+<programme start="20270103060000 +0000" stop="20270103110000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="RedPlus.co@SD"><title lang="es">Misa Dominical</title></programme>
+<programme start="20270103120000 +0000" stop="20270103160000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="RedPlus.co@SD"><title lang="es">Canticuentos</title></programme>
+<programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="RedPlus.co@SD"><title lang="es">Canticuentos</title></programme>
+<programme start="20270103180000 +0000" stop="20270103210000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270103210000 +0000" stop="20270103213000 +0000" channel="RedPlus.co@SD"><title lang="es">Enlaces</title></programme>
+<programme start="20270103213000 +0000" stop="20270103220000 +0000" channel="RedPlus.co@SD"><title lang="es">Enlaces</title></programme>
+<programme start="20270103220000 +0000" stop="20270103223000 +0000" channel="RedPlus.co@SD"><title lang="es">Cultura 21</title></programme>
+<programme start="20270103223000 +0000" stop="20270103230000 +0000" channel="RedPlus.co@SD"><title lang="es">En Tenis Con Paula Garcia</title></programme>
+<programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="RedPlus.co@SD"><title lang="es">+Kotikas</title></programme>
+<programme start="20270104000000 +0000" stop="20270104010000 +0000" channel="RedPlus.co@SD"><title lang="es">Venezuela, Despues De Maduro</title></programme>
+<programme start="20270104010000 +0000" stop="20270104020000 +0000" channel="RedPlus.co@SD"><title lang="es">15 Minutos Tv</title></programme>
+<programme start="20270104020000 +0000" stop="20270104023000 +0000" channel="RedPlus.co@SD"><title lang="es">GENERACION ULTRAVIOLETA</title></programme>
+<programme start="20270104023000 +0000" stop="20270104030000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270104030000 +0000" stop="20270104033000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270104033000 +0000" stop="20270104040000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="RedPlus.co@SD"><title lang="es">Podcast Te Lo Dice Cuervo</title></programme>
+<programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="RedPlus.co@SD"><title lang="es">Podcast Te Lo Dice Cuervo</title></programme>
+<programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="RedPlus.co@SD"><title lang="es">Contenido Red+</title></programme>
+<programme start="20270104050000 +0000" stop="20270104100000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270104100000 +0000" stop="20270104150000 +0000" channel="RedPlus.co@SD"><title lang="es">ALIANZA RED+ LA FM</title></programme>
+<programme start="20270104150000 +0000" stop="20270104160000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270104160000 +0000" stop="20270104170000 +0000" channel="RedPlus.co@SD"><title lang="es">Red+Conecta</title></programme>
+<programme start="20270104170000 +0000" stop="20270104180000 +0000" channel="RedPlus.co@SD"><title lang="es">Red+noticias 12:00</title></programme>
+<programme start="20270104180000 +0000" stop="20270104183000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270104183000 +0000" stop="20270104190000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270104190000 +0000" stop="20270104200000 +0000" channel="RedPlus.co@SD"><title lang="es">Espacio Publicitario</title></programme>
+<programme start="20270104200000 +0000" stop="20270104210000 +0000" channel="RedPlus.co@SD"><title lang="es">Documental Parceros</title></programme>
+<programme start="20270104210000 +0000" stop="20270104220000 +0000" channel="RedPlus.co@SD"><title lang="es">El Peregrino</title></programme>
+<programme start="20270104220000 +0000" stop="20270104234500 +0000" channel="RedPlus.co@SD"><title lang="es">TARDE PERO LLEGO</title></programme>
+<programme start="20270104234500 +0000" stop="20270105000000 +0000" channel="RedPlus.co@SD"><title lang="es">AVANCES RED+ NOTICIAS INTERNACIONAL</title></programme>
+<programme start="20270105000000 +0000" stop="20270105013000 +0000" channel="RedPlus.co@SD"><title lang="es">Red+Noticias 19:00</title></programme>
+<programme start="20270105013000 +0000" stop="20270105020000 +0000" channel="RedPlus.co@SD"><title lang="es">El Aleph / Paula Garcia</title></programme>
+<programme start="20270105020000 +0000" stop="20270105030000 +0000" channel="RedPlus.co@SD"><title lang="es">Red+noticias 21:00</title></programme>
+<programme start="20270105030000 +0000" stop="20270105033000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270105033000 +0000" stop="20270105040000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270105040000 +0000" stop="20270105043000 +0000" channel="RedPlus.co@SD"><title lang="es">Alto Frontera</title></programme>
+<programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="SenalColombia.co@SD"><title lang="es">Revivamos Nuestra Historia</title></programme>
+<programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="SenalColombia.co@SD"><title lang="es">Documental</title></programme>
+<programme start="20270102060000 +0000" stop="20270102073000 +0000" channel="SenalColombia.co@SD"><title lang="es">Documental</title></programme>
+<programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="SenalColombia.co@SD"><title lang="es">De A Caballo</title></programme>
+<programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="SenalColombia.co@SD"><title lang="es">Danza Colombia</title></programme>
+<programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="SenalColombia.co@SD"><title lang="es">Historia Centra</title></programme>
+<programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="SenalColombia.co@SD"><title lang="es">País De Maravillas</title></programme>
+<programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="SenalColombia.co@SD"><title lang="es">Protectores De Vida</title></programme>
+<programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="SenalColombia.co@SD"><title lang="es">Akumaja</title></programme>
+<programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="SenalColombia.co@SD"><title lang="es">Ancestral Colombia</title></programme>
+<programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="SenalColombia.co@SD"><title lang="es">Lolalá Vamos A Cantar</title></programme>
+<programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="SenalColombia.co@SD"><title lang="es">Petit</title></programme>
+<programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="SenalColombia.co@SD"><title lang="es">Geniales Ninas Y Ninos En Accion</title></programme>
+<programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="SenalColombia.co@SD"><title lang="es">Doctor W</title></programme>
+<programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="SenalColombia.co@SD"><title lang="es">Cuatro Reinos</title></programme>
+<programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="SenalColombia.co@SD"><title lang="es">La Orquestita</title></programme>
+<programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="SenalColombia.co@SD"><title lang="es">Valientemente</title></programme>
+<programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="SenalColombia.co@SD"><title lang="es">Chambi Y Max Refugio Animal</title></programme>
+<programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="SenalColombia.co@SD"><title lang="es">Dino Exploradores</title></programme>
+<programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="SenalColombia.co@SD"><title lang="es">Qué Harías Tú?</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="SenalColombia.co@SD"><title lang="es">Todo Lo Que Vemos</title></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="SenalColombia.co@SD"><title lang="es">Dejémonos De Vainas</title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="SenalColombia.co@SD"><title lang="es">Dejémonos De Vainas</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="SenalColombia.co@SD"><title lang="es">Aislados</title></programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="SenalColombia.co@SD"><title lang="es">Extramuros</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="SenalColombia.co@SD"><title lang="es">Señal Literaria</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="SenalColombia.co@SD"><title lang="es">En Clave</title></programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="SenalColombia.co@SD"><title lang="es">Estudio 5</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="SenalColombia.co@SD"><title lang="es">Alma Caribe</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="SenalColombia.co@SD"><title lang="es">Alma Caribe</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="SenalColombia.co@SD"><title lang="es">Coronel En Su Laberinto</title></programme>
+<programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="SenalColombia.co@SD"><title lang="es">Docuserie</title></programme>
+<programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="SenalColombia.co@SD"><title lang="es">Suena La Tierra</title></programme>
+<programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="SenalColombia.co@SD"><title lang="es">Versión En Vivo</title></programme>
+<programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="SenalColombia.co@SD"><title lang="es">Festivaliando</title></programme>
+<programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="SenalColombia.co@SD"><title lang="es">El Espejo Amor Al Cine</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="SenalColombia.co@SD"><title lang="es">Revivamos Nuestra Historia</title></programme>
+<programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="SenalColombia.co@SD"><title lang="es">Revivamos Nuestra Historia</title></programme>
+<programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="SenalColombia.co@SD"><title lang="es">Aislados</title></programme>
+<programme start="20270103053000 +0000" stop="20270103063000 +0000" channel="SenalColombia.co@SD"><title lang="es">Estudio 5</title></programme>
+<programme start="20270103063000 +0000" stop="20270103073000 +0000" channel="SenalColombia.co@SD"><title lang="es">Extramuros</title></programme>
+<programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="SenalColombia.co@SD"><title lang="es">Señal Literaria</title></programme>
+<programme start="20270103080000 +0000" stop="20270103100000 +0000" channel="SenalColombia.co@SD"><title lang="es">En Clave</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="SenalColombia.co@SD"><title lang="es">Protectores De Vida</title></programme>
+<programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="SenalColombia.co@SD"><title lang="es">Akumaja</title></programme>
+<programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="SenalColombia.co@SD"><title lang="es">Ancestral Colombia</title></programme>
+<programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="SenalColombia.co@SD"><title lang="es">Lolalá Vamos A Cantar</title></programme>
+<programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="SenalColombia.co@SD"><title lang="es">Petit</title></programme>
+<programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="SenalColombia.co@SD"><title lang="es">Geniales Ninas Y Ninos En Accion</title></programme>
+<programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="SenalColombia.co@SD"><title lang="es">Doctor W</title></programme>
+<programme start="20270103140000 +0000" stop="20270103180000 +0000" channel="SenalColombia.co@SD"><title lang="es">Carnaval Negros Y Blancos</title></programme>
+<programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="SenalColombia.co@SD"><title lang="es">Dejémonos De Vainas</title></programme>
+<programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="SenalColombia.co@SD"><title lang="es">Aislados</title></programme>
+<programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="SenalColombia.co@SD"><title lang="es">Navegantes</title></programme>
+<programme start="20270103200000 +0000" stop="20270103210000 +0000" channel="SenalColombia.co@SD"><title lang="es">Neurópolis</title></programme>
+<programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="SenalColombia.co@SD"><title lang="es">Estudio 5</title></programme>
+<programme start="20270103220000 +0000" stop="20270103223000 +0000" channel="SenalColombia.co@SD"><title lang="es">Alma Caribe</title></programme>
+<programme start="20270103223000 +0000" stop="20270103230000 +0000" channel="SenalColombia.co@SD"><title lang="es">Alma Caribe</title></programme>
+<programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="SenalColombia.co@SD"><title lang="es">Coronel En Su Laberinto</title></programme>
+<programme start="20270104000000 +0000" stop="20270104003000 +0000" channel="SenalColombia.co@SD"><title lang="es">Docuserie</title></programme>
+<programme start="20270104003000 +0000" stop="20270104010000 +0000" channel="SenalColombia.co@SD"><title lang="es">Suena La Tierra</title></programme>
+<programme start="20270104010000 +0000" stop="20270104023000 +0000" channel="SenalColombia.co@SD"><title lang="es">Documental</title></programme>
+<programme start="20270104023000 +0000" stop="20270104030000 +0000" channel="SenalColombia.co@SD"><title lang="es">Festivaliando</title></programme>
+<programme start="20270104030000 +0000" stop="20270104040000 +0000" channel="SenalColombia.co@SD"><title lang="es">Documental</title></programme>
+<programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="SenalColombia.co@SD"><title lang="es">Revivamos Nuestra Historia</title></programme>
+<programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="SenalColombia.co@SD"><title lang="es">Revivamos Nuestra Historia</title></programme>
+<programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="SenalColombia.co@SD"><title lang="es">Aislados</title></programme>
+<programme start="20270104053000 +0000" stop="20270104063000 +0000" channel="SenalColombia.co@SD"><title lang="es">Estudio 5</title></programme>
+<programme start="20270104063000 +0000" stop="20270104073000 +0000" channel="SenalColombia.co@SD"><title lang="es">Navegantes</title></programme>
+<programme start="20270104073000 +0000" stop="20270104090000 +0000" channel="SenalColombia.co@SD"><title lang="es">Neurópolis</title></programme>
+<programme start="20270104090000 +0000" stop="20270104093000 +0000" channel="SenalColombia.co@SD"><title lang="es">Historia Centra</title></programme>
+<programme start="20270104093000 +0000" stop="20270104100000 +0000" channel="SenalColombia.co@SD"><title lang="es">País De Maravillas</title></programme>
+<programme start="20270104100000 +0000" stop="20270104110000 +0000" channel="SenalColombia.co@SD"><title lang="es">Ciudadanos Inteligentes</title></programme>
+<programme start="20270104110000 +0000" stop="20270104113000 +0000" channel="SenalColombia.co@SD"><title lang="es">Increiblemente</title></programme>
+<programme start="20270104113000 +0000" stop="20270104120000 +0000" channel="SenalColombia.co@SD"><title lang="es">Increiblemente</title></programme>
+<programme start="20270104120000 +0000" stop="20270104123000 +0000" channel="SenalColombia.co@SD"><title lang="es">Increiblemente</title></programme>
+<programme start="20270104123000 +0000" stop="20270104130000 +0000" channel="SenalColombia.co@SD"><title lang="es">Frailejón Ernesto Pérez</title></programme>
+<programme start="20270104130000 +0000" stop="20270104133000 +0000" channel="SenalColombia.co@SD"><title lang="es">El Show De Perico</title></programme>
+<programme start="20270104133000 +0000" stop="20270104140000 +0000" channel="SenalColombia.co@SD"><title lang="es">Tin Y Tan</title></programme>
+<programme start="20270104140000 +0000" stop="20270104143000 +0000" channel="SenalColombia.co@SD"><title lang="es">Omm Moo Yoga Para Ninos</title></programme>
+<programme start="20270104143000 +0000" stop="20270104150000 +0000" channel="SenalColombia.co@SD"><title lang="es">Guillermina Y Candelario</title></programme>
+<programme start="20270104150000 +0000" stop="20270104160000 +0000" channel="SenalColombia.co@SD"><title lang="es">Territorio Mágico</title></programme>
+<programme start="20270104160000 +0000" stop="20270104163000 +0000" channel="SenalColombia.co@SD"><title lang="es">Cápsula Presidencial</title></programme>
+<programme start="20270104163000 +0000" stop="20270104170000 +0000" channel="SenalColombia.co@SD"><title lang="es">La Lleva</title></programme>
+<programme start="20270104170000 +0000" stop="20270104173000 +0000" channel="SenalColombia.co@SD"><title lang="es">Renacer</title></programme>
+<programme start="20270104173000 +0000" stop="20270104180000 +0000" channel="SenalColombia.co@SD"><title lang="es">Denominación De Origen</title></programme>
+<programme start="20270104180000 +0000" stop="20270104183000 +0000" channel="SenalColombia.co@SD"><title lang="es">Cápsula Presidencial</title></programme>
+<programme start="20270104183000 +0000" stop="20270104190000 +0000" channel="SenalColombia.co@SD"><title lang="es">Gente Del Común Fuera De Lo Común</title></programme>
+<programme start="20270104190000 +0000" stop="20270104200000 +0000" channel="SenalColombia.co@SD"><title lang="es">El Juego De La Vida</title></programme>
+<programme start="20270104200000 +0000" stop="20270104210000 +0000" channel="SenalColombia.co@SD"><title lang="es">Entre Ellas Y El Gol</title></programme>
+<programme start="20270104210000 +0000" stop="20270104220000 +0000" channel="SenalColombia.co@SD"><title lang="es">Territorio Mágico</title></programme>
+<programme start="20270104220000 +0000" stop="20270104223000 +0000" channel="SenalColombia.co@SD"><title lang="es">Chica Cartón</title></programme>
+<programme start="20270104223000 +0000" stop="20270104230000 +0000" channel="SenalColombia.co@SD"><title lang="es">Puerto Papel</title></programme>
+<programme start="20270104230000 +0000" stop="20270104233000 +0000" channel="SenalColombia.co@SD"><title lang="es">Romeo Y Buseta</title></programme>
+<programme start="20270104233000 +0000" stop="20270105000000 +0000" channel="SenalColombia.co@SD"><title lang="es">La Posada</title></programme>
+<programme start="20270105000000 +0000" stop="20270105033000 +0000" channel="SenalColombia.co@SD"><title lang="es">Señal Deportes</title></programme>
+<programme start="20270105033000 +0000" stop="20270105040000 +0000" channel="SenalColombia.co@SD"><title lang="es">Noticiero Del Senado</title></programme>
+<programme start="20270105040000 +0000" stop="20270105050000 +0000" channel="SenalColombia.co@SD"><title lang="es">Revivamos Nuestra Historia</title></programme>
 </tv>
